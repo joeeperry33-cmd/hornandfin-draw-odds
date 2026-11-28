@@ -10,5 +10,9 @@
  "ut": {
   "label": "Utah DWR big game harvest report",
   "url": "https://wildlife.utah.gov/biggame/reports"
+ },
+ "co": {
+  "label": "Colorado Parks and Wildlife big game harvest statistics",
+  "url": "https://cpw.state.co.us/activities/hunting/big-game"
  }
 }

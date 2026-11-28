@@ -93,7 +93,31 @@ def ut(cfg):
     note = 'Over-the-counter general-season hunts. Success is hunters who took an animal. Unit buck deer hunts are drawn, so they are on the draw odds page.'
     return year, f'{year} Utah big game harvest report (Utah DWR)', note, rows
 
-STATES = {'ia': ia, 'id': id_, 'ut': ut}
+def co(cfg):
+    """Colorado over-the-counter (unlimited, 'U' season) hunt codes, taken from data/harvest/co.json (CPW reports by hunt code)."""
+    hv = json.load(open(os.path.join(REPO, 'data', 'harvest', 'co.json')))
+    SP = {'E': 'elk', 'D': 'deer', 'A': 'antelope', 'B': 'bear'}
+    SEX = {'M': 'antlered', 'F': 'antlerless', 'E': 'either sex'}
+    WPN = {'R': 'rifle', 'A': 'archery', 'M': 'muzzleloader'}
+    ORD = {'1': '1st', '2': '2nd', '3': '3rd', '4': '4th', '5': '5th', '6': '6th'}
+    rows = []
+    for code, v in hv['hunts'].items():
+        m = re.match(r'^([EDAB])-([MFE])-(\d{3})-U(\d)-([RAM])$', code)
+        if not m or v['h'] < 100: continue
+        sp, sex, unit, n, w = m.groups()
+        when = f'{ORD.get(n, n)} rifle season' if w == 'R' and sp == 'E' else WPN[w]
+        where = 'statewide OTC units' if unit == '000' else f'Unit {int(unit)}'
+        if sp == 'B': sex_t = ''
+        else: sex_t = SEX[sex] + ', '
+        lab = f'{sex_t}{when}, {where} ({code})'
+        rows.append({'sp': SP[sp], 'label': lab[0].upper() + lab[1:], 's': v['s'], 'h': v['h'], 'k': v['k']})
+    rows.sort(key=lambda r: (['elk', 'deer', 'antelope', 'bear'].index(r['sp']), 'statewide' not in r['label'], -r['s']))
+    rows = [r for i, r in enumerate(rows) if 'statewide' in r['label'] or sum(1 for x in rows[:i] if x['sp'] == r['sp'] and 'statewide' not in x['label']) < 12]
+    cfg['url'] = hv['sources'][0]['url'] if hv.get('sources') else cfg['url']
+    note = 'Over-the-counter (unlimited) licenses. Unit rows are the best units with at least 100 hunters.'
+    return hv['year'], f"{hv['year']} Colorado big game harvest statistics by hunt code (Colorado Parks and Wildlife)", note, rows
+
+STATES = {'ia': ia, 'id': id_, 'ut': ut, 'co': co}
 
 def write(st, year, survey, note, rows, src):
     path = os.path.join(REPO, 'data', 'resident', st + '.json')
