@@ -62,3 +62,6 @@ States with fees so far: AZ, CA, CO, ID, MT, NM, NV, OR, UT, WY (checked Nov 28 
 
 ### North Dakota hunter success (NDGF)
 `refresh.py nd` finds the newest "<year> Big 3 Harvest Statistics" news release and reads the elk and moose tables. NDGF reports by unit only, so any and antlerless licenses in a unit share one number (`unit: 1`), and the tool says so. ND does not publish deer or pronghorn success by unit.
+
+### Wisconsin bear success (WDNR)
+`refresh.py wi` reads the fall "<year> Bear Season ..." news release named in `data/harvest/wi_sources.json` (zone table: harvest, licenses issued, hunter success). The newsroom has no usable search, so put the new release URL and year in that file each fall.

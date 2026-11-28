@@ -1,0 +1,15 @@
+{
+ "state": "ar",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {"name": "AGFC hunting license descriptions and fees", "url": "https://www.agfc.com/resources/licensing/hunting-license-descriptions-and-fees/"},
+  {"name": "AGFC: Apply for a 2026 Arkansas elk hunting permit", "url": "https://www.agfc.com/news/apply-for-a-2026-arkansas-elk-hunting-permit/"}
+ ],
+ "base": [],
+ "app": null,
+ "note": "Public land elk permits are for Arkansas residents only and cost nothing beyond a Resident Sportsman's License.",
+ "species": {
+  "elk": {"res": 25, "nr": null, "label": "Resident Sportsman's License (public land elk permit is free)"}
+ }
+}
