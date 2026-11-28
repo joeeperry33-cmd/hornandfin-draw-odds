@@ -17,7 +17,7 @@ function getJSON(u){return fetch(u,{cache:'force-cache'}).then(function(r){if(!r
 function loadRules(){return rules?Promise.resolve(rules):getJSON(BASE+'data/rules.json').then(function(j){rules=j;return j})}
 function loadState(st){if(cache[st]!==undefined)return Promise.resolve(cache[st]);return getJSON(BASE+'data/'+st+'.json').then(function(j){cache[st]=j;return j}).catch(function(){cache[st]=null;return null})}
 function loadHarvest(st){if(hcache[st]!==undefined)return Promise.resolve(hcache[st]);return getJSON(BASE+'data/harvest/'+st+'.json').then(function(j){hcache[st]=j;return j}).catch(function(){hcache[st]=null;return null})}
-function hv(id){var H=hcache[S.st];return H&&H.hunts?H.hunts[id]||null:null}
+function hv(id){var H=hcache[S.st];return H&&H.hunts?H.hunts[S.sp+':'+id]||H.hunts[id]||null:null}
 function spct(v){return v==null?'—':Math.round(v)+'%'}
 function succCell(id){var x=hv(id);return x?'<b>'+spct(x.s)+'</b>'+(x.few?'<sup title="Few hunters reported">*</sup>':'')+'<br><span class="hfo-muted">'+x.k+' of '+x.h+'</span>':'<span class="hfo-muted">—</span>'}
 function stateName(st){for(var i=0;i<STATES.length;i++)if(STATES[i][0]==st)return STATES[i][1]}
@@ -80,7 +80,7 @@ function renderHunts(){var el=$('hfo-hunts'),data=cache[S.st],r=rules&&rules[S.s
   if(ql)list=list.filter(function(x){return (x.h.id+' '+x.h.name).toLowerCase().indexOf(ql)>=0});
   if(S.onlyMine)list=list.filter(function(x){return x.odds!=null&&x.odds>=0.75});
   var key=S.sort,d=S.dir;list.sort(function(a,b){var A=a[key],B=b[key];if(key=='id'){A=a.h.id;B=b.h.id;return A<B?-d:A>B?d:0}if(A==null)A=-1;if(B==null)B=-1;return (A-B)*d});
-  var pointsSys=gains(data);var HH=hcache[S.st],hasH=!!(HH&&HH.hunts&&list.some(function(x){return HH.hunts[x.h.id]}));
+  var pointsSys=gains(data);var HH=hcache[S.st],hasH=!!(HH&&HH.hunts&&list.some(function(x){return hv(x.h.id)}));
   var h='<h3>Every '+esc(nm)+' '+esc((spName(S.sp)).toLowerCase())+' hunt</h3><p class="hfo-muted">'+esc(spYear(data))+' draw results from '+srcLinks(data)+'. '+(hasH?'Hunter success is from the '+esc(HH.survey)+'. ':'')+esc((S.sp=='elk'||S.sp=='deer'||S.st=='ak')?(data.about||''):'')+'</p>';
   spNotes(data).forEach(function(n){h+='<div class="hfo-note">'+esc(n)+'</div>'});
   h+='<div class="hfo-searchrow"><input type="search" id="hfo-q" placeholder="Search hunt code, unit or area" value="'+esc(S.q)+'"><label class="hfo-check"><input type="checkbox" id="hfo-mine" '+(S.onlyMine?'checked':'')+'> Only hunts I\'d likely draw (75%+)</label></div>';
