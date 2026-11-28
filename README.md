@@ -20,6 +20,8 @@ Hunter success from each state's own post-season harvest survey, keyed by the sa
 - Utah: 2025 preliminary big game harvest (all hunts by hunt number) plus 2025 bighorn sheep records.
 - Idaho: 2025 controlled hunt harvest statistics from the IDFG Hunt Planner (HTML tables).
 - Nebraska: Big Game Recommendation Book (2026 book = 2025 season): elk by unit (general + landowner combined), antelope general permits by unit, deer by unit permit (resident and nonresident combined). outdoornebraska.gov blocks automated downloads, so the book is downloaded by hand each spring from the Wildlife Surveys page and run through `scripts/harvest/ne_build.py <book.pdf|txt> <book year>`, which also writes the general-season rows in `data/resident/ne.json`.
+- Michigan: DNR bear harvest survey (by bear management unit, all periods combined) and elk harvest survey (by hunt number). michigan.gov blocks automated downloads, so the two PDFs are downloaded by hand from the Wildlife publications page and run through `scripts/harvest/mi_build.py <bear.pdf> <elk.pdf>`.
+- New Hampshire, Maryland: one hunt each, entered by hand from the yearly NH Wildlife Harvest Summary and the MD DNR bear season news release.
 - Oregon: 2025 ODFW harvest summaries; rows for one hunt across several units are summed. Eastside deer hunts were renumbered for 2026, so few deer hunts match.
 
 ### Keeping it current
