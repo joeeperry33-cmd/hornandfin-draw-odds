@@ -198,7 +198,36 @@ def wy(cfg):
     cfg['url'] = 'https://wgfd.wyo.gov/hunting-trapping/harvest-reports-surveys'
     return int(y.group(1)), f'{y.group(1)} Wyoming Game and Fish harvest reports, general licenses', note, rows
 
-STATES = {'ia': ia, 'id': id_, 'ut': ut, 'co': co, 'or': or_, 'wy': wy}
+SD_SEASONS = [('ARCHERY DEER', 'deer', 'Archery deer (statewide, over the counter)'),
+              ('MENTORED YOUTH DEER', 'deer', 'Mentored youth deer (antlerless)'),
+              ('APPRENTICE DEER', 'deer', 'Apprentice deer (antlerless)'),
+              ('MUZZLELOADER DEER', 'deer', 'Muzzleloader deer (all licenses)'),
+              ('ARCHERY ANTELOPE', 'antelope', 'Archery antelope (statewide, over the counter)')]
+
+def sd(cfg):
+    """SD GFP harvest projection reports (gfp.sd.gov/hunt-surveys): statewide seasons the draw tool doesn't cover.
+    Reads the opening summary paragraph of each report (licenses issued, harvest, success rate)."""
+    base = 'https://gfp.sd.gov/images/Harvest_Reports/'
+    rows, years = [], []
+    for name, sp, lab in SD_SEASONS:
+        try: t = pdf_text(base + urllib.parse.quote(name) + '.pdf')
+        except Exception as e: print('SD skip', name, e); continue
+        head = re.sub(r'\s+', ' ', t[:2500])
+        if re.search(r'season was closed', head, re.I): continue
+        lic = re.search(r'There were ([\d,]+)', head); yr = re.search(r'\b(20\d\d)\b', head)
+        sc = re.search(r'success rate[^%]{0,80}?(\d+)%', head)
+        hv = re.search(r'(?:harvest for the [A-Za-z ]+? (?:season )?was|harvested for a total of|total harvest for the [A-Za-z ]+? was) ([\d,]+)', head)
+        if not (lic and yr and sc): print('SD skip (layout)', name); continue
+        tags = re.search(r'represented a total of ([\d,]+) tags', head)
+        r = {'sp': sp, 'label': lab, 's': float(sc.group(1)), 'h': num((tags or lic).group(1))}
+        if hv: r['k'] = num(hv.group(1))
+        rows.append(r); years.append(int(yr.group(1)))
+    if not years: raise RuntimeError('SD: no reports read')
+    cfg['url'] = 'https://gfp.sd.gov/hunt-surveys/'
+    note = 'Statewide seasons that are not part of the draw. Hunters is the number of licenses issued.'
+    return max(years), f'{max(years)} South Dakota Game, Fish and Parks harvest projections', note, rows
+
+STATES = {'ia': ia, 'id': id_, 'ut': ut, 'co': co, 'or': or_, 'wy': wy, 'sd': sd}
 
 def write(st, year, survey, note, rows, src):
     path = os.path.join(REPO, 'data', 'resident', st + '.json')

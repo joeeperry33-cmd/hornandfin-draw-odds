@@ -22,5 +22,9 @@
  "wy": {
   "label": "Wyoming Game and Fish harvest reports",
   "url": "https://wgfd.wyo.gov/hunting-trapping/harvest-reports-surveys"
+ },
+ "sd": {
+  "label": "South Dakota GFP harvest projections",
+  "url": "https://gfp.sd.gov/hunt-surveys/"
  }
 }
