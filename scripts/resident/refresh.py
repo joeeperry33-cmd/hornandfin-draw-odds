@@ -43,7 +43,37 @@ def ia(cfg):
     note = 'Success is the share of licenses that reported a harvested deer. Statewide; Iowa does not report success by zone.'
     return year, f'{year}-{year + 1} Iowa White-tailed Deer Program Report (Iowa DNR), Table 1.1', note, rows
 
-STATES = {'ia': ia}
+def get(url):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read().decode('utf-8', 'replace')
+
+def id_(cfg):
+    """IDFG Hunt Planner general-season harvest statistics (HTML), by unit and take method."""
+    base = 'https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=general&game={g}&yr={y}'
+    this = datetime.date.today().year
+    year = next(y for y in (this, this - 1, this - 2) if get(base.format(g='elk', y=y)).count('<tr') > 50)
+    rows = []
+    for g, sp in (('elk', 'elk'), ('deer', 'deer')):
+        t = get(base.format(g=g, y=year))
+        tot, units = {}, []
+        for r in re.findall(r'<tr.*?</tr>', t, re.S):
+            c = [re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', x)).strip() for x in re.findall(r'<td.*?</td>', r, re.S)]
+            if len(c) < 6 or not c[2].replace(',', '').isdigit() or not c[3].replace(',', '').isdigit(): continue
+            meth, unit, k, h = c[0], c[1], num(c[2]), num(c[3])
+            if meth == 'All Weapons Combined':
+                if h >= 150: units.append((round(100 * k / h, 1), unit, h, k))
+                continue
+            a = tot.setdefault(meth, [0, 0]); a[0] += h; a[1] += k
+        for meth in sorted(tot, key=lambda m: -tot[m][0]):
+            h, k = tot[meth]
+            if h >= 100: rows.append({'sp': sp, 'label': f'{meth}, statewide', 's': round(100 * k / h, 1), 'h': h, 'k': k})
+        for s, unit, h, k in sorted(units, reverse=True)[:12]:
+            rows.append({'sp': sp, 'label': f'Unit {unit}, all weapons', 's': s, 'h': h, 'k': k})
+    note = ('Statewide rows add up every unit for that weapon. Unit rows are the 12 general-season units with the '
+            'highest success (at least 150 hunters), all weapons combined.')
+    cfg['url'] = base.format(g='elk', y=year)
+    return year, f'{year} general season harvest statistics (Idaho Fish and Game Hunt Planner)', note, rows
+
+STATES = {'ia': ia, 'id': id_}
 
 def write(st, year, survey, note, rows, src):
     path = os.path.join(REPO, 'data', 'resident', st + '.json')

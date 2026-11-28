@@ -1,3 +1,10 @@
 {
- "ia": {"label": "Iowa DNR White-tailed Deer Program Report 2025-2026", "url": "https://www.iowadnr.gov/media/9773/download"}
+ "ia": {
+  "label": "Iowa DNR White-tailed Deer Program Report 2025-2026",
+  "url": "https://www.iowadnr.gov/media/9773/download"
+ },
+ "id": {
+  "label": "Idaho Fish and Game Hunt Planner general season harvest statistics",
+  "url": "https://idfg.idaho.gov/ifwis/huntplanner/stats/?season=general&game=elk"
+ }
 }
