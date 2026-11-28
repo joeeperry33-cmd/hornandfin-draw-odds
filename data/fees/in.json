@@ -1,0 +1,39 @@
+{
+ "state": "in",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Indiana DNR license fees",
+   "url": "https://secure.in.gov/dnr/fish-and-wildlife/licenses-and-permits/license-fees"
+  }
+ ],
+ "base": [
+  {
+   "label": "Annual hunting license",
+   "res": 20,
+   "nr": 90
+  }
+ ],
+ "app": null,
+ "note": "The deer license bundle is $91 resident, $550 nonresident. Deer licenses do not need the annual hunting license.",
+ "species": {
+  "deer": {
+   "label": "Deer license (archery, firearm or muzzleloader, each)",
+   "res": 39,
+   "nr": 240
+  },
+  "turkey": {
+   "label": "Spring turkey license",
+   "res": 32,
+   "nr": 175
+  }
+ },
+ "fishing": [
+  {
+   "label": "Annual fishing license",
+   "res": 23,
+   "nr": 60
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "state": "mo",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "MDC deer permits",
+   "url": "https://mdc.mo.gov/hunting-trapping/species/deer/deer-permits"
+  },
+  {
+   "name": "MDC fishing permits",
+   "url": "https://mdc.mo.gov/permits/fishing-permits"
+  }
+ ],
+ "base": [],
+ "app": null,
+ "note": "The archer's hunting permit is $22 resident, $360 nonresident. Missouri deer permits do not need a separate hunting license.",
+ "species": {
+  "deer": {
+   "label": "Firearms any-deer permit",
+   "res": 19.5,
+   "nr": 360
+  }
+ },
+ "fishing": [
+  {
+   "label": "Fishing permit",
+   "res": 14,
+   "nr": 57
+  }
+ ]
+}

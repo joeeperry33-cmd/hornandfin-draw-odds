@@ -85,10 +85,64 @@ CSS = """<style>
 .hf-guide .hf-sg-card p{margin:0 0 10px;font-size:15px;color:#4A4336}
 .hf-guide a.hf-sg-out{font:700 14px "Barlow Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#C4561A;text-decoration:none}
 .hf-guide h2[id]{scroll-margin-top:90px}
+.hf-guide .hf-fees{background:#fff;border:1px solid #E3D9C6;border-radius:14px;padding:12px 18px;margin:0 0 1.6em}
+.hf-guide .hf-fees table{width:100%;border-collapse:collapse;font-size:15px;margin:0}
+.hf-guide .hf-fees th{text-align:left;font:700 13px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6B6252;padding:6px 8px;border-bottom:1px solid #E3D9C6}
+.hf-guide .hf-fees td{padding:8px;border-bottom:1px solid #F0E9DB;vertical-align:top}
+.hf-guide .hf-fees td.n{white-space:nowrap;font-weight:700;color:#1A2312;text-align:right}
+.hf-guide .hf-fees th.n{text-align:right}
+.hf-guide .hf-fees tr.g td{font:700 13px "Barlow Condensed",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8A7F6A;background:#FBF8F2}
+.hf-guide .hf-fees p{margin:10px 0 0;font-size:13px;color:#6B6252}
 body:has(.hf-hub-hero) .page-header{display:none}
 @media (max-width:760px){.hf-guide .hf-hub-facts{grid-template-columns:1fr 1fr!important}.hf-guide .hf-hub-flag{grid-column:1/-1;border-right:0;border-bottom:1px solid #F0E9DB}.hf-guide .hf-hub-flagimg{max-width:160px}.hf-guide .hf-hub-fact{border-bottom:1px solid #F0E9DB}}
 @media (max-width:640px){.hf-guide .hf-sg-grid{grid-template-columns:1fr}.hf-guide .hf-hub-hero{flex-direction:column;align-items:flex-start;gap:14px;padding:20px}.hf-guide .hf-hub-map{width:130px;flex-basis:auto}.hf-guide .hf-hub-title{font-size:48px}}
 </style>"""
+
+
+SPN = {'elk': 'Elk', 'deer': 'Deer', 'antelope': 'Pronghorn', 'pronghorn': 'Pronghorn', 'moose': 'Moose', 'bear': 'Bear', 'sheep': 'Bighorn sheep',
+       'goat': 'Mountain goat', 'turkey': 'Turkey', 'bison': 'Bison', 'alligator': 'Alligator', 'javelina': 'Javelina', 'lion': 'Mountain lion'}
+
+
+def money(v):
+    if v is None:
+        return 'Not sold'
+    return f'${v:,.2f}'.replace('.00', '')
+
+
+def fees_ok(st):
+    f = load(f'data/fees/{st}.json')
+    return bool(f and (f.get('base') or f.get('species') or f.get('fishing')))
+
+
+def fees_section(st, name):
+    """Static table of what licenses cost, from data/fees/<st>.json."""
+    f = load(f'data/fees/{st}.json')
+    if not fees_ok(st):
+        return ''
+    rows = []
+    def row(item):
+        return f'<tr><td>{e(item["label"])}</td><td class="n">{money(item.get("res"))}</td><td class="n">{money(item.get("nr"))}</td></tr>'
+    if f.get('base'):
+        rows.append('<tr class="g"><td colspan="3">Hunting license (required first)</td></tr>')
+        rows += [row(b) for b in f['base']]
+    if f.get('species'):
+        rows.append('<tr class="g"><td colspan="3">Tags and permits</td></tr>')
+        for sp, item in f['species'].items():
+            lab = item.get('label') or SPN.get(sp, sp.title())
+            rows.append(row({**item, 'label': lab}))
+    if f.get('app'):
+        rows.append('<tr class="g"><td colspan="3">Draw application</td></tr>')
+        rows.append(row(f['app']))
+    if f.get('fishing'):
+        rows.append('<tr class="g"><td colspan="3">Fishing</td></tr>')
+        fl = f['fishing'] if isinstance(f['fishing'], list) else [f['fishing']]
+        rows += [row(x) for x in fl]
+    src = ' '.join(f'<a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["name"])}</a>.' for x in f.get('sources', []))
+    note = (e(f['note']) + ' ') if f.get('note') else ''
+    return (f'<h2 id="licenses">What licenses cost in {e(name)}</h2>'
+            f'<p>Resident and nonresident prices for the {e(f.get("year", ""))} season, straight from the state. Many tags need the hunting license (and any stamps) bought first.</p>'
+            f'<div class="hf-fees"><table><thead><tr><th>License</th><th class="n">Resident</th><th class="n">Nonresident</th></tr></thead><tbody>'
+            + ''.join(rows) + f'</tbody></table><p>{note}Prices can change, and some include vendor or processing fees. Check before you buy: {src}</p></div>')
 
 
 def hero(st, name, shape, sub):
@@ -165,6 +219,8 @@ def build(st, A, F, S, G, C):
         jump.append(('hunting', 'Hunting guides'))
     if draw:
         jump.append(('draw', 'Draw odds' + (' &amp; success' if hubd else '')))
+    if fees_ok(st):
+        jump.append(('licenses', 'License prices'))
     jump += [('fishing', 'Fishing'), ('outfitters', 'Find a guide'), ('official', 'Official links')]
     parts.append('<ul class="hf-hub-jump">' + ''.join(f'<li><a href="#{a}">{b}</a></li>' for a, b in jump) + '</ul>')
 
@@ -198,6 +254,10 @@ def build(st, A, F, S, G, C):
         parts.append(f'<h2 id="general-seasons">General-season hunter success in {e(name)}</h2>'
                      f'<p>How hunters did last season on {e(name)}\'s general (over-the-counter) licenses, the hunts most residents buy without a draw.</p>')
         parts.append(f'<div class="hf-hub-res" data-state="{st}"></div>')
+
+    lic = fees_section(st, name)
+    if lic:
+        parts.append(lic)
 
     if st in STOCK_STATES:
         parts.append(f'<div id="hf-stock-{st}"><h2 id="stocking">Recent fish stocking in {e(name)}</h2>'

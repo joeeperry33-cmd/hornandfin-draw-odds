@@ -1,0 +1,49 @@
+{
+ "state": "ne",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Nebraska Game and Parks permit pricing",
+   "url": "https://outdoornebraska.gov/permits/permit-pricing/"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunt permit (age 16 and up)",
+   "res": 20,
+   "nr": 128
+  }
+ ],
+ "app": null,
+ "note": "Most hunters also need a Nebraska habitat stamp. Draw permits add a $7 application fee. Prices shown are 2026; 2027 prices are a little higher.",
+ "species": {
+  "deer": {
+   "label": "Deer permit (firearm, muzzleloader or archery)",
+   "res": 42,
+   "nr": 372
+  },
+  "turkey": {
+   "label": "Annual turkey permit",
+   "res": 34,
+   "nr": 158
+  },
+  "antelope": {
+   "label": "Antelope draw permit",
+   "res": 49,
+   "nr": 267
+  },
+  "elk": {
+   "label": "Elk draw permit (residents only)",
+   "res": 210,
+   "nr": null
+  }
+ },
+ "fishing": [
+  {
+   "label": "Annual fish permit (includes aquatic habitat stamp)",
+   "res": 43,
+   "nr": 101
+  }
+ ]
+}

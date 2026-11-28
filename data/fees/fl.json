@@ -1,0 +1,43 @@
+{
+ "state": "fl",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "FWC hunting licenses and permits",
+   "url": "https://myfwc.com/license/recreational/hunting/"
+  },
+  {
+   "name": "FWC freshwater fishing licenses",
+   "url": "https://myfwc.com/license/recreational/freshwater-fishing/"
+  }
+ ],
+ "base": [
+  {
+   "label": "Annual hunting license",
+   "res": 17,
+   "nr": 151.5
+  }
+ ],
+ "app": null,
+ "note": "Hunting on a wildlife management area also needs the $26.50 management area permit.",
+ "species": {
+  "deer": {
+   "label": "Deer permit",
+   "res": 5,
+   "nr": 5
+  },
+  "turkey": {
+   "label": "Turkey permit",
+   "res": 10,
+   "nr": 125
+  }
+ },
+ "fishing": [
+  {
+   "label": "Annual freshwater fishing license",
+   "res": 17,
+   "nr": 47
+  }
+ ]
+}

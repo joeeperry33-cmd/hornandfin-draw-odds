@@ -1,0 +1,34 @@
+{
+ "state": "de",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "DNREC Fish and Wildlife license fees",
+   "url": "https://dnrec.delaware.gov/fish-wildlife/licenses/fees/"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting license",
+   "res": 39.5,
+   "nr": 199.5
+  }
+ ],
+ "app": null,
+ "note": "Delaware waterfowl stamp is $15. Extra antlerless deer tags are $20.",
+ "species": {
+  "deer": {
+   "label": "Deer tags (resident Hunter's Choice/Quality Buck combo; nonresident antlered tag)",
+   "res": 20,
+   "nr": 50
+  }
+ },
+ "fishing": [
+  {
+   "label": "Annual fishing license",
+   "res": 8.5,
+   "nr": 20
+  }
+ ]
+}

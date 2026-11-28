@@ -1,0 +1,44 @@
+{
+ "state": "ma",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "MassWildlife license types and fees",
+   "url": "https://www.mass.gov/info-details/fishing-and-hunting-license-types-and-fees"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting license (includes 2 antlered deer tags)",
+   "res": 40,
+   "nr": 112
+  },
+  {
+   "label": "Wildlands conservation stamp",
+   "res": 5,
+   "nr": 5
+  }
+ ],
+ "app": null,
+ "note": null,
+ "species": {
+  "deer": {
+   "label": "Archery or primitive firearms deer stamp (each)",
+   "res": 10,
+   "nr": 30
+  },
+  "turkey": {
+   "label": "Turkey permit",
+   "res": 10,
+   "nr": 30
+  }
+ },
+ "fishing": [
+  {
+   "label": "Freshwater fishing license",
+   "res": 40,
+   "nr": 50
+  }
+ ]
+}

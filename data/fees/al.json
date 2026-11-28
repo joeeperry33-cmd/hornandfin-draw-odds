@@ -1,0 +1,36 @@
+{
+ "state": "al",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Outdoor Alabama resident hunting licenses",
+   "url": "https://www.outdooralabama.com/hunting-licenses/hunt-rec-res"
+  },
+  {
+   "name": "Outdoor Alabama nonresident hunting licenses",
+   "url": "https://outdooralabama.com/hunting/hunting-rec-nr"
+  },
+  {
+   "name": "Outdoor Alabama nonresident freshwater fishing",
+   "url": "https://outdooralabama.com/freshwater-fishing-lic/fw-fish--nr"
+  }
+ ],
+ "base": [],
+ "app": null,
+ "note": "Small game only is $23.40 resident, $134.10 nonresident. Hunting a WMA needs the $23.40 WMA license. Prices run Sept 1, 2026 to Aug 31, 2027.",
+ "species": {
+  "deer": {
+   "label": "All game license (includes deer and turkey)",
+   "res": 35.3,
+   "nr": 411.95
+  }
+ },
+ "fishing": [
+  {
+   "label": "Annual freshwater fishing license",
+   "res": 17,
+   "nr": 68.2
+  }
+ ]
+}

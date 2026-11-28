@@ -1,0 +1,48 @@
+{
+ "state": "nh",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "NH Fish and Game license application (prices)",
+   "url": "https://www.wildlife.nh.gov/sites/g/files/ehbemt746/files/documents/printable-license-app.pdf"
+  },
+  {
+   "name": "NH license requirements",
+   "url": "https://wildlife.nh.gov/licenses-and-permits/nh-license-requirements"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting license (firearms, includes deer tag)",
+   "res": 32,
+   "nr": 113
+  },
+  {
+   "label": "Wildlife habitat fee",
+   "res": 2.5,
+   "nr": 2.5
+  }
+ ],
+ "app": null,
+ "note": "The archery license (with archery deer tag) is $32 resident, $83 nonresident. Prices are from the state's printed application and can lag online prices.",
+ "species": {
+  "turkey": {
+   "label": "Turkey permit",
+   "res": 16,
+   "nr": 31
+  },
+  "bear": {
+   "label": "Bear permit",
+   "res": 16,
+   "nr": 48
+  }
+ },
+ "fishing": [
+  {
+   "label": "Fishing license",
+   "res": 45,
+   "nr": 63
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "state": "ct",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "CT DEEP 2026 hunting and trapping licenses",
+   "url": "https://portal.ct.gov/deep/hunting/2026-connecticut-hunting-and-trapping-guide/hunting-and-trapping-licenses"
+  },
+  {
+   "name": "CT DEEP fishing licenses",
+   "url": "https://portal.ct.gov/deep/fishing/general-information/fisheries-licenses-and-permits"
+  }
+ ],
+ "base": [
+  {
+   "label": "Firearms hunting license",
+   "res": 19,
+   "nr": 91
+  }
+ ],
+ "app": null,
+ "note": "Bowhunters buy the small game and deer archery permit instead ($41 resident, $135 nonresident).",
+ "species": {
+  "deer": {
+   "label": "Firearms deer permit (private or state land)",
+   "res": 19,
+   "nr": 68
+  },
+  "turkey": {
+   "label": "Game bird conservation stamp (needed for turkey)",
+   "res": 28,
+   "nr": 28
+  }
+ },
+ "fishing": [
+  {
+   "label": "Inland waters fishing license",
+   "res": 28,
+   "nr": 55
+  },
+  {
+   "label": "All waters fishing license",
+   "res": 32,
+   "nr": 63
+  }
+ ]
+}

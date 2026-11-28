@@ -1,0 +1,43 @@
+{
+ "state": "tn",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "TWRA license structure and fees",
+   "url": "https://www.tn.gov/twra/license-sales.html"
+  },
+  {
+   "name": "TWRA nonresident hunting licenses",
+   "url": "https://www.tn.gov/twra/article/nonresident-hunting-licenses-j1"
+  }
+ ],
+ "base": [
+  {
+   "label": "Annual hunting license (resident price is the hunt and fish combo; nonresident is all game)",
+   "res": 33,
+   "nr": 305
+  },
+  {
+   "label": "WMA big game permit",
+   "res": 24,
+   "nr": 24
+  }
+ ],
+ "app": null,
+ "note": "Residents buy one hunt and fish combo license ($33). Nonresident all-game licenses already include big game. A processing fee is added to every purchase.",
+ "species": {
+  "deer": {
+   "label": "Supplemental big game license (gun, archery or muzzleloader, each, residents)",
+   "res": 33,
+   "nr": null
+  }
+ },
+ "fishing": [
+  {
+   "label": "Annual fishing license (resident price is the hunt and fish combo; nonresident includes trout, $49 without)",
+   "res": 33,
+   "nr": 98
+  }
+ ]
+}

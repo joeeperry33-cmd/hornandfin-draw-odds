@@ -1,0 +1,32 @@
+{
+ "state": "ny",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "NY.gov: get a New York State hunting license",
+   "url": "https://www.ny.gov/services/get-new-york-state-hunting-license"
+  },
+  {
+   "name": "NY.gov: get a freshwater fishing license",
+   "url": "https://www.ny.gov/services/get-freshwater-fishing-license"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting license (ages 16 to 69)",
+   "res": 22,
+   "nr": 100
+  }
+ ],
+ "app": null,
+ "note": "Bowhunting, muzzleloading and turkey privileges are added to the hunting license for an extra fee.",
+ "species": {},
+ "fishing": [
+  {
+   "label": "Freshwater fishing license (ages 16 to 69)",
+   "res": 25,
+   "nr": 50
+  }
+ ]
+}

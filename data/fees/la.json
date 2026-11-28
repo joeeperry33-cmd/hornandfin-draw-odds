@@ -1,0 +1,44 @@
+{
+ "state": "la",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "LDWF license and permit fee list",
+   "url": "https://www.wlf.louisiana.gov/page/license-and-permit-fee-list"
+  }
+ ],
+ "base": [
+  {
+   "label": "Basic hunting license",
+   "res": 20,
+   "nr": 200
+  }
+ ],
+ "app": null,
+ "note": "Using LDWF wildlife management areas also needs the $20 WMA access permit.",
+ "species": {
+  "deer": {
+   "label": "Big game license (deer)",
+   "res": 15,
+   "nr": 100
+  },
+  "turkey": {
+   "label": "Turkey license",
+   "res": 12,
+   "nr": 50
+  }
+ },
+ "fishing": [
+  {
+   "label": "Basic fishing license",
+   "res": 17,
+   "nr": 68
+  },
+  {
+   "label": "Saltwater license (basic fishing license also needed)",
+   "res": 15,
+   "nr": 60
+  }
+ ]
+}

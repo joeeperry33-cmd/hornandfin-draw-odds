@@ -1,0 +1,42 @@
+{
+ "state": "il",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Illinois DNR hunting licenses",
+   "url": "https://dnr.illinois.gov/lpr/huntinglicensesfees"
+  },
+  {
+   "name": "Illinois DNR deer permits",
+   "url": "https://dnr.illinois.gov/lpr/deerpermitsfees.html"
+  },
+  {
+   "name": "Illinois DNR fishing licenses",
+   "url": "https://dnr.illinois.gov/lpr/fishinglicensesfees.html"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting license",
+   "res": 12.5,
+   "nr": 57.75
+  }
+ ],
+ "app": null,
+ "note": "Illinois also requires a habitat stamp to hunt most game. Firearm deer permits are sold by county lottery.",
+ "species": {
+  "deer": {
+   "label": "Archery deer permit (resident either-sex; nonresident archery combo)",
+   "res": 17,
+   "nr": 410
+  }
+ },
+ "fishing": [
+  {
+   "label": "Fishing license",
+   "res": 15,
+   "nr": 31.5
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "state": "oh",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Ohio DNR license offerings (Pub 5113, updated Nov 2026)",
+   "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/laws-regs-licenses/Pub%205113%20License%20Offerings.pdf"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting license",
+   "res": 19,
+   "nr": 180.96
+  }
+ ],
+ "app": null,
+ "note": "Prices include Ohio's issuing fee. Antlerless-only deer permits are $15 for everyone.",
+ "species": {
+  "deer": {
+   "label": "Either-sex deer permit",
+   "res": 31.2,
+   "nr": 218.4
+  },
+  "turkey": {
+   "label": "Spring turkey permit",
+   "res": 31.2,
+   "nr": 38.48
+  }
+ },
+ "fishing": [
+  {
+   "label": "Fishing license",
+   "res": 25,
+   "nr": 76.96
+  }
+ ]
+}

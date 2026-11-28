@@ -1,0 +1,32 @@
+{
+ "state": "pa",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "PA Game Commission: 2026-27 licenses on sale",
+   "url": "https://www.pa.gov/agencies/pgc/newsroom/2026-27-hunting-licenses-to-go-on-sale-june-22"
+  },
+  {
+   "name": "PA Game Commission license types",
+   "url": "https://www.pa.gov/agencies/pgc/huntingandtrapping/licenses-and-permits/license-types.html"
+  }
+ ],
+ "base": [
+  {
+   "label": "Adult hunting license",
+   "res": 20.97,
+   "nr": 101.97
+  }
+ ],
+ "app": null,
+ "note": "Archery, muzzleloader and bear licenses are added on for an extra fee. Fishing licenses are sold by the PA Fish and Boat Commission.",
+ "species": {
+  "deer": {
+   "label": "Antlerless deer license",
+   "res": 6.97,
+   "nr": 26.97
+  }
+ },
+ "fishing": []
+}

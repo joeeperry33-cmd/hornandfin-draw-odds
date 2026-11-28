@@ -1,0 +1,57 @@
+{
+ "state": "wv",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "WV DNR hunting regulations: licenses and fees",
+   "url": "https://www.eregulations.com/westvirginia/hunting/licenses-fees"
+  },
+  {
+   "name": "WV DNR fishing regulations: licenses and fees",
+   "url": "https://www.eregulations.com/westvirginia/fishing/fishing-lincenses-and-fees"
+  },
+  {
+   "name": "WV DNR licenses FAQ",
+   "url": "https://wvdnr.gov/regulations-and-licenses"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting and trapping license (nonresident statewide Class E)",
+   "res": 19,
+   "nr": 119
+  },
+  {
+   "label": "Conservation stamp",
+   "res": 5,
+   "nr": 13
+  }
+ ],
+ "app": null,
+ "note": "Residents can buy a Sportsman license (hunt, fish and trap) for $35. Prices are from the state's regulation digests, which can lag a year.",
+ "species": {
+  "deer": {
+   "label": "Big game stamp (residents; nonresident archery or muzzleloader deer stamp $32)",
+   "res": 10,
+   "nr": 32
+  },
+  "turkey": {
+   "label": "Turkey stamp",
+   "res": 10,
+   "nr": 32
+  },
+  "bear": {
+   "label": "Bear (resident damage stamp; nonresident bear license)",
+   "res": 10,
+   "nr": 162
+  }
+ },
+ "fishing": [
+  {
+   "label": "Fishing license",
+   "res": 19,
+   "nr": 37
+  }
+ ]
+}

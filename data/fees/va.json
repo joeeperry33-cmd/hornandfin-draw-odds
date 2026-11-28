@@ -1,0 +1,43 @@
+{
+ "state": "va",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Virginia DWR hunting licenses",
+   "url": "https://dwr.virginia.gov/hunting/regulations/licenses/"
+  },
+  {
+   "name": "Virginia DWR fishing licenses",
+   "url": "https://dwr.virginia.gov/fishing/regulations/licenses/"
+  }
+ ],
+ "base": [
+  {
+   "label": "State hunting license",
+   "res": 28,
+   "nr": 136
+  }
+ ],
+ "app": null,
+ "note": null,
+ "species": {
+  "deer": {
+   "label": "Deer and turkey license",
+   "res": 28,
+   "nr": 136
+  },
+  "bear": {
+   "label": "Bear license",
+   "res": 26,
+   "nr": 176
+  }
+ },
+ "fishing": [
+  {
+   "label": "Freshwater fishing license",
+   "res": 28,
+   "nr": 72
+  }
+ ]
+}

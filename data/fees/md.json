@@ -1,0 +1,43 @@
+{
+ "state": "md",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Maryland DNR hunting licenses, stamps and permits",
+   "url": "https://dnr.maryland.gov/pages/service_hunting_license.aspx"
+  },
+  {
+   "name": "Maryland DNR fishing licenses",
+   "url": "https://dnr.maryland.gov/Pages/service_fishing_license.aspx"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting license",
+   "res": 35,
+   "nr": 160
+  }
+ ],
+ "app": null,
+ "note": "Nonresident freshwater fishing is $55 or your home state's fee, whichever is higher. The bonus antlered deer stamp is $10 resident, $25 nonresident.",
+ "species": {
+  "deer": {
+   "label": "Archery or muzzleloader deer stamp (each)",
+   "res": 6,
+   "nr": 25
+  }
+ },
+ "fishing": [
+  {
+   "label": "Nontidal (freshwater) fishing license",
+   "res": 32,
+   "nr": 55
+  },
+  {
+   "label": "Chesapeake Bay and coastal sport fishing license",
+   "res": 15,
+   "nr": 22.5
+  }
+ ]
+}

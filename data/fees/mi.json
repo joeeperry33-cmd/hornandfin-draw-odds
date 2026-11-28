@@ -1,0 +1,38 @@
+{
+ "state": "mi",
+ "checked": "2026-11-28",
+ "year": 2025,
+ "sources": [
+  {
+   "name": "Michigan DNR deer license types and fees",
+   "url": "https://www.michigan.gov/dnr/managing-resources/laws/regulations/deer/license-types-and-fees"
+  },
+  {
+   "name": "Michigan DNR fishing license info",
+   "url": "https://michigan.gov/dnr/things-to-do/fishing/license-info"
+  }
+ ],
+ "base": [
+  {
+   "label": "Base license",
+   "res": 11,
+   "nr": 151
+  }
+ ],
+ "app": null,
+ "note": "The deer combo license (two deer) is $40 resident, $190 nonresident, base license included in neither.",
+ "species": {
+  "deer": {
+   "label": "Single deer license",
+   "res": 20,
+   "nr": 20
+  }
+ },
+ "fishing": [
+  {
+   "label": "All-species fishing license",
+   "res": 26,
+   "nr": 76
+  }
+ ]
+}

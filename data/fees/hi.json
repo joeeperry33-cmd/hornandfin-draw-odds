@@ -1,0 +1,32 @@
+{
+ "state": "hi",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Hawaii hunting license (includes wildlife conservation stamp)",
+   "url": "https://hunting.ehawaii.gov/hunting/license.html"
+  },
+  {
+   "name": "Explore Outdoor Hawaii licensing",
+   "url": "https://outdoor.hawaii.gov/hunting/licensing/"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting license with wildlife conservation stamp",
+   "res": 20,
+   "nr": 105
+  }
+ ],
+ "app": null,
+ "note": "Game birds need the $10 game bird stamp. Some deer, pig and goat hunts need extra tags from the state tags portal.",
+ "species": {},
+ "fishing": [
+  {
+   "label": "Freshwater game fishing license (adult)",
+   "res": 5,
+   "nr": 25
+  }
+ ]
+}

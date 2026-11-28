@@ -1,0 +1,42 @@
+{
+ "state": "nj",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "NJ Fish and Wildlife 2026-27 hunting digest: licenses, permits and fees",
+   "url": "https://www.eregulations.com/newjersey/hunting/licenses-permits-fees"
+  },
+  {
+   "name": "NJ Fish and Wildlife license information",
+   "url": "https://dep.nj.gov/njfw/licenses-and-permits/fishing-and-hunting-license-and-permit-information/"
+  }
+ ],
+ "base": [
+  {
+   "label": "Firearm hunting license",
+   "res": 27.5,
+   "nr": 135.5
+  },
+  {
+   "label": "Bow and arrow hunting license",
+   "res": 31.5,
+   "nr": 135.5
+  }
+ ],
+ "app": null,
+ "note": null,
+ "species": {
+  "deer": {
+   "label": "Deer permit (per zone and season)",
+   "res": 28,
+   "nr": 28
+  },
+  "turkey": {
+   "label": "Spring turkey permit",
+   "res": 21,
+   "nr": 21
+  }
+ },
+ "fishing": []
+}

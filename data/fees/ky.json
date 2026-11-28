@@ -1,0 +1,48 @@
+{
+ "state": "ky",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Kentucky Fish and Wildlife license and permit fees",
+   "url": "https://fw.ky.gov/Licenses/Pages/Fees.aspx"
+  }
+ ],
+ "base": [
+  {
+   "label": "Annual hunting license",
+   "res": 28.54,
+   "nr": 169.12
+  }
+ ],
+ "app": {
+  "label": "Elk drawing application",
+  "res": 10,
+  "nr": 10
+ },
+ "note": "Elk drawing applications are $10. Cow elk permits are $63.42 resident, $422.80 nonresident.",
+ "species": {
+  "deer": {
+   "label": "Statewide deer permit (four deer)",
+   "res": 37,
+   "nr": 248.4
+  },
+  "turkey": {
+   "label": "Spring turkey permit",
+   "res": 31.71,
+   "nr": 116.27
+  },
+  "elk": {
+   "label": "Elk quota bull permit (if drawn)",
+   "res": 105.7,
+   "nr": 581.35
+  }
+ },
+ "fishing": [
+  {
+   "label": "Annual fishing license",
+   "res": 24.31,
+   "nr": 58.14
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "state": "me",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Maine IFW hunting licenses and permits",
+   "url": "https://www.maine.gov/ifw/hunting-trapping/hunting/laws-rules/licenses-permits.html"
+  },
+  {
+   "name": "Maine IFW fishing license fees",
+   "url": "https://www.maine.gov/ifw/fishing-boating/fishing/laws-rules/license-requirements.html"
+  }
+ ],
+ "base": [],
+ "app": null,
+ "note": "Small game only is $15 resident, $75 nonresident. Residents need the bear permit only before the deer firearms season.",
+ "species": {
+  "deer": {
+   "label": "Big game hunting license (includes deer)",
+   "res": 26,
+   "nr": 115
+  },
+  "moose": {
+   "label": "Moose permit (lottery winners)",
+   "res": 52,
+   "nr": 585
+  },
+  "bear": {
+   "label": "Bear permit",
+   "res": 10,
+   "nr": 74
+  }
+ },
+ "fishing": [
+  {
+   "label": "Season fishing license",
+   "res": 30,
+   "nr": 83
+  }
+ ]
+}

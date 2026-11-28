@@ -1,0 +1,43 @@
+{
+ "state": "sc",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "SC DNR resident prices",
+   "url": "https://dnr.sc.gov/licenses/pricingresident.html"
+  },
+  {
+   "name": "SC DNR nonresident prices",
+   "url": "https://dnr.sc.gov/licenses/pricingnonresident.html"
+  }
+ ],
+ "base": [
+  {
+   "label": "State hunting license",
+   "res": 12,
+   "nr": 125
+  },
+  {
+   "label": "WMA permit (to hunt state WMAs)",
+   "res": 30.5,
+   "nr": 76
+  }
+ ],
+ "app": null,
+ "note": null,
+ "species": {
+  "deer": {
+   "label": "Big game permit (deer and turkey)",
+   "res": 6,
+   "nr": 100
+  }
+ },
+ "fishing": [
+  {
+   "label": "Freshwater fishing license",
+   "res": 10,
+   "nr": 35
+  }
+ ]
+}

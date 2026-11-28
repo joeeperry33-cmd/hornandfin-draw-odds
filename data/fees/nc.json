@@ -1,0 +1,32 @@
+{
+ "state": "nc",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "NC Wildlife 2026 regulations digest: hunting and trapping licenses",
+   "url": "https://www.eregulations.com/northcarolina/hunting/hunting-trapping-licenses"
+  },
+  {
+   "name": "NC Wildlife license types and fees",
+   "url": "https://www.ncwildlife.gov/hunting/hunting-licenses"
+  }
+ ],
+ "base": [
+  {
+   "label": "State hunting license (no big game)",
+   "res": 32,
+   "nr": 124
+  }
+ ],
+ "app": null,
+ "note": "Nonresidents add a big game license to hunt deer, bear and turkey. A 10-day nonresident hunting license is $99.",
+ "species": {
+  "deer": {
+   "label": "Comprehensive hunting license (includes big game, residents)",
+   "res": 49,
+   "nr": null
+  }
+ },
+ "fishing": []
+}

@@ -1,0 +1,38 @@
+{
+ "state": "ms",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "MDWFP hunting and fishing license prices",
+   "url": "https://www.mdwfp.com/node/802"
+  },
+  {
+   "name": "MDWFP hunting licenses",
+   "url": "https://www.mdwfp.com/license/hunting"
+  }
+ ],
+ "base": [
+  {
+   "label": "All game hunting license (resident includes freshwater fishing)",
+   "res": 25,
+   "nr": 300
+  }
+ ],
+ "app": null,
+ "note": "Residents can buy the $45 Sportsman license instead. Hunting a WMA needs the WMA user permit ($15 resident, $30 nonresident). Resident fishing is part of the all game hunting/fishing license.",
+ "species": {
+  "deer": {
+   "label": "Nonresident deer permit",
+   "res": null,
+   "nr": 100
+  }
+ },
+ "fishing": [
+  {
+   "label": "Freshwater fishing license",
+   "res": 25,
+   "nr": 68
+  }
+ ]
+}

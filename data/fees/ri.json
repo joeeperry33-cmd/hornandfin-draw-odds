@@ -1,0 +1,26 @@
+{
+ "state": "ri",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "RI DEM freshwater fishing license fees",
+   "url": "https://dem.ri.gov/programs/managementservices/licenses/freshwater-fishing-license-fees.php"
+  },
+  {
+   "name": "RI DEM hunting license fees",
+   "url": "https://dem.ri.gov/office-divisions/fish-wildlife/wildlife-hunting/liscense-fees"
+  }
+ ],
+ "base": [],
+ "app": null,
+ "note": "Hunting license and deer permit prices are on the RI DEM hunting fees page linked below.",
+ "species": {},
+ "fishing": [
+  {
+   "label": "Freshwater fishing license",
+   "res": 21,
+   "nr": 38
+  }
+ ]
+}

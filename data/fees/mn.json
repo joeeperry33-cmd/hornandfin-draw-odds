@@ -1,0 +1,38 @@
+{
+ "state": "mn",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Minnesota DNR license fees",
+   "url": "https://files.dnr.state.mn.us/rlp/licenses/licensefees.pdf"
+  }
+ ],
+ "base": [],
+ "app": null,
+ "note": "Small game license is $23 resident, $103 nonresident. Prices include the $1 agent fee.",
+ "species": {
+  "deer": {
+   "label": "Firearms or archery deer license",
+   "res": 35,
+   "nr": 186
+  },
+  "turkey": {
+   "label": "Spring turkey license",
+   "res": 27,
+   "nr": 97
+  },
+  "bear": {
+   "label": "Bear license",
+   "res": 45,
+   "nr": 231
+  }
+ },
+ "fishing": [
+  {
+   "label": "Individual angling license",
+   "res": 26,
+   "nr": 52
+  }
+ ]
+}

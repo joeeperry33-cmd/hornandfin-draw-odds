@@ -1,0 +1,39 @@
+{
+ "state": "ok",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Oklahoma Wildlife Department license fees",
+   "url": "https://wildlifedepartment.com/licensing/regs/license-fees"
+  }
+ ],
+ "base": [
+  {
+   "label": "Annual hunting license",
+   "res": 36,
+   "nr": 209
+  }
+ ],
+ "app": null,
+ "note": null,
+ "species": {
+  "deer": {
+   "label": "Deer license (archery, gun or muzzleloader, each)",
+   "res": 36,
+   "nr": 501
+  },
+  "turkey": {
+   "label": "Turkey license",
+   "res": 20,
+   "nr": 40
+  }
+ },
+ "fishing": [
+  {
+   "label": "Annual fishing license",
+   "res": 31,
+   "nr": 81
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "state": "wa",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "WDFW big game license costs",
+   "url": "https://wdfw.wa.gov/licenses/hunting/big-game"
+  }
+ ],
+ "base": [],
+ "app": null,
+ "note": "Washington big game licenses include the hunting privilege. Add about $30 (resident) to bundle a small game license.",
+ "species": {
+  "deer": {
+   "label": "Deer license",
+   "res": 61.7,
+   "nr": 599.07
+  },
+  "elk": {
+   "label": "Elk license",
+   "res": 69.29,
+   "nr": 685.6
+  },
+  "combo": {
+   "label": "Deer and elk license",
+   "res": 116.85,
+   "nr": 1020.06
+  },
+  "bigfour": {
+   "label": "Deer, elk, bear and cougar license",
+   "res": 133.03,
+   "nr": 1188.04
+  }
+ },
+ "fishing": []
+}

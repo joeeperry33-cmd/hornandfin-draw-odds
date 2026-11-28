@@ -1,0 +1,44 @@
+{
+ "state": "vt",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {
+   "name": "Vermont Fish and Wildlife license information",
+   "url": "https://anrweb.vt.gov/FWD/FW/LicenseInformation.aspx"
+  }
+ ],
+ "base": [
+  {
+   "label": "Hunting license",
+   "res": 28,
+   "nr": 102
+  },
+  {
+   "label": "Hunting and fishing combination",
+   "res": 47,
+   "nr": 143
+  }
+ ],
+ "app": null,
+ "note": null,
+ "species": {
+  "deer": {
+   "label": "Archery or muzzleloader deer license (each; archery nonresident $38, muzzleloader $40)",
+   "res": 23,
+   "nr": 40
+  },
+  "turkey": {
+   "label": "Turkey license",
+   "res": 23,
+   "nr": 38
+  }
+ },
+ "fishing": [
+  {
+   "label": "Fishing license",
+   "res": 28,
+   "nr": 54
+  }
+ ]
+}
