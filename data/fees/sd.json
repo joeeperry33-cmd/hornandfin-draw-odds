@@ -1,0 +1,34 @@
+{
+ "state": "sd",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {"name": "SD GFP license types and costs", "url": "https://gfp.sd.gov/license-types/"},
+  {"name": "SD GFP habitat stamp FAQ", "url": "https://gfp.sd.gov/userdocs/docs/Habitat_Stamp_FAQ.pdf"}
+ ],
+ "base": [
+  {"res": 10, "nr": 25, "label": "Habitat stamp"}
+ ],
+ "app": null,
+ "note": "South Dakota big game licenses are sold on their own (no general hunting license needed), plus the yearly habitat stamp. Elk and bighorn sheep are resident only.",
+ "species": {
+  "deer": {"res": 45, "nr": 375, "label": "Deer license", "rules": [
+   {"m": "Custer State Park.*Antlerless", "res": 30, "nr": null, "label": "Custer State Park antlerless deer"},
+   {"m": "Custer State Park", "res": 156, "nr": null, "label": "Custer State Park deer"},
+   {"m": "East River Special Buck", "res": 200, "nr": null, "label": "East River special buck"},
+   {"m": "Special Buck", "res": 200, "nr": 650, "label": "West River special buck"},
+   {"m": "Any Deer \\+ 1 Antlerless", "res": 60, "nr": 425, "label": "Any deer + antlerless deer"},
+   {"m": "Antlerless", "res": 24, "nr": 100, "label": "Antlerless deer"}
+  ]},
+  "elk": {"res": 195, "nr": null, "label": "Any elk license", "rules": [
+   {"m": "Antlerless", "res": 127, "nr": null, "label": "Antlerless elk"},
+   {"m": "Custer", "res": 306, "nr": null, "label": "Custer State Park any elk"}
+  ]},
+  "antelope": {"res": 45, "nr": 375, "label": "Buck antelope license", "rules": [
+   {"m": "^Special", "res": 200, "nr": 650, "label": "Special antelope"}
+  ]},
+  "sheep": {"res": 300, "nr": null, "label": "Bighorn sheep license", "rules": [
+   {"m": "Custer", "res": 506, "nr": null, "label": "Custer State Park bighorn sheep"}
+  ]}
+ }
+}

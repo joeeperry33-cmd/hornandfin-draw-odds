@@ -1,0 +1,22 @@
+{
+ "state": "ak",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {"name": "ADF&G license, stamp and tag prices", "url": "https://www.adfg.alaska.gov/index.cfm?adfg=license.prices"}
+ ],
+ "base": [
+  {"res": 45, "nr": 160, "label": "Annual hunting license"}
+ ],
+ "app": null,
+ "note": "Residents need no tag for most species (brown bear needs a $25 tag in some areas). Nonresidents need a locking tag for each animal, and a licensed guide or resident relative for brown bear, Dall sheep and mountain goat; guide fees are not included.",
+ "species": {
+  "brown_bear": {"res": 25, "nr": 1000, "label": "Brown/grizzly bear tag"},
+  "moose": {"res": 0, "nr": 800, "label": "Moose locking tag"},
+  "sheep": {"res": 0, "nr": 850, "label": "Sheep locking tag"},
+  "goat": {"res": 0, "nr": 600, "label": "Mountain goat locking tag"},
+  "elk": {"res": 0, "nr": 600, "label": "Elk locking tag"},
+  "caribou": {"res": 0, "nr": 650, "label": "Caribou locking tag"},
+  "bison": {"res": 0, "nr": 900, "label": "Bison locking tag"}
+ }
+}

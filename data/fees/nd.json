@@ -1,0 +1,22 @@
+{
+ "state": "nd",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {"name": "NDGF resident licenses and fees", "url": "https://gf.nd.gov/licensing/resident"},
+  {"name": "NDGF nonresident licenses and fees", "url": "https://gf.nd.gov/licensing/nonresident"}
+ ],
+ "base": [
+  {"res": 2, "nr": 5, "label": "Fishing, hunting, furbearer certificate"},
+  {"res": 20, "nr": 20, "label": "General game and habitat license"}
+ ],
+ "app": {"res": 5, "nr": null, "label": "Moose, elk and bighorn application fee"},
+ "note": "Elk, moose and pronghorn lotteries are for residents only. The nonresident deer gun price includes its $5 application fee.",
+ "species": {
+  "deer": {"res": 35, "nr": 355, "label": "Deer gun license"},
+  "antelope": {"res": 35, "nr": null, "label": "Pronghorn license"},
+  "elk": {"res": 35, "nr": null, "label": "Elk license"},
+  "moose": {"res": 35, "nr": null, "label": "Moose license"},
+  "sheep": {"res": 35, "nr": 600, "label": "Bighorn sheep license"}
+ }
+}
