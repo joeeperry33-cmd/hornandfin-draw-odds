@@ -14,5 +14,9 @@
  "co": {
   "label": "Colorado Parks and Wildlife big game harvest statistics",
   "url": "https://cpw.state.co.us/activities/hunting/big-game"
+ },
+ "or": {
+  "label": "ODFW big game hunting harvest statistics",
+  "url": "https://myodfw.com/articles/big-game-hunting-harvest-statistics"
  }
 }
