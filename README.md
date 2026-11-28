@@ -19,6 +19,7 @@ Hunter success from each state's own post-season harvest survey, keyed by the sa
 - Colorado: 2025 CPW harvest reports, which since 2025 are published by hunt code (elk, deer, pronghorn, moose, sheep, goat, bear). Includes over-the-counter codes.
 - Utah: 2025 preliminary big game harvest (all hunts by hunt number) plus 2025 bighorn sheep records.
 - Idaho: 2025 controlled hunt harvest statistics from the IDFG Hunt Planner (HTML tables).
+- Nebraska: Big Game Recommendation Book (2026 book = 2025 season): elk by unit (general + landowner combined), antelope general permits by unit, deer by unit permit (resident and nonresident combined). outdoornebraska.gov blocks automated downloads, so the book is downloaded by hand each spring from the Wildlife Surveys page and run through `scripts/harvest/ne_build.py <book.pdf|txt> <book year>`, which also writes the general-season rows in `data/resident/ne.json`.
 - Oregon: 2025 ODFW harvest summaries; rows for one hunt across several units are summed. Eastside deer hunts were renumbered for 2026, so few deer hunts match.
 
 ### Keeping it current
