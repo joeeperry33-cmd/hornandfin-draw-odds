@@ -53,3 +53,12 @@ Both summaries are rebuilt by `hub-build.yml` and by the harvest refresh.
 The national build adds `c: [resident, nonresident]` (license + stamps + tag, whole dollars, no application or point fees) to each hunt, and the hub build adds it to the hub lists. The Compare hunts page uses it for the "Cheapest" sort and the "License + tag" column. Fees change about once a year: update the JSON and push; hub-build.yml rebuilds everything.
 
 States with fees so far: AZ, CA, CO, ID, MT, NM, NV, OR, UT, WY (checked Nov 28 2026).
+
+### California hunter success (CDFW)
+`refresh.py ca` reads the CDFW Deer, Elk and Pronghorn pages for the newest "<year> Deer Harvest Report", "<year> Elk Hunt Statistics" and "<year> Pronghorn Hunt Statistics" PDFs and parses them with `scripts/harvest/ca_build.py`. Hunt codes match the draw file ids. Elk and pronghorn statistics lag deer by a few years, so each row carries its own year (`y`), which the draw odds tool shows. Deer group-zone rows (B, C, D3-5) are skipped because their success is for the whole group. CDFW posts no bighorn sheep hunt statistics.
+
+### South Dakota hunter success (SD GFP)
+`refresh.py sd` downloads every deer, antelope and elk PDF linked from https://gfp.sd.gov/hunt-surveys/ (file names stay the same each year) and `sd_build.py` reads each "<year> <Season> Harvest Projections" table. Rows are matched to draw ids by unit/type code (01A-01 -> 01A01) plus the season named in the hunt (West River, Black Hills Archery, Refuge, and so on).
+
+### North Dakota hunter success (NDGF)
+`refresh.py nd` finds the newest "<year> Big 3 Harvest Statistics" news release and reads the elk and moose tables. NDGF reports by unit only, so any and antlerless licenses in a unit share one number (`unit: 1`), and the tool says so. ND does not publish deer or pronghorn success by unit.
