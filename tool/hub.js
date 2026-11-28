@@ -8,19 +8,19 @@ var BASE=(window.HFO_BASE||'https://cdn.jsdelivr.net/gh/joeeperry33-cmd/hornandf
 var NAMES={elk:'Elk',deer:'Deer',antelope:'Pronghorn',moose:'Moose',sheep:'Bighorn sheep',goat:'Mountain goat',bear:'Bear',bison:'Bison'};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function css(){if(document.getElementById('hf-hub-css'))return;var s=document.createElement('style');s.id='hf-hub-css';s.textContent=
-'.hf-hub-best{background:#fff;border:1px solid #E3D9C6;border-radius:14px;padding:16px 18px;margin:0 0 1.6em}'+
-'.hf-hub-best .hb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}'+
-'.hf-hub-best .hb-tab{border:1px solid #E3D9C6;background:#FBF8F2;color:#1A2312;border-radius:999px;padding:6px 14px;font:700 14px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}'+
-'.hf-hub-best .hb-modes .hb-tab{background:#fff;text-transform:none;letter-spacing:0;font:600 14px system-ui,sans-serif}.hf-hub-best .hb-modes .hb-tab[aria-pressed="true"]{background:#E8641B;border-color:#E8641B;color:#fff}.hf-hub-best .hb-tab[aria-pressed="true"]{background:#1A2312;color:#fff;border-color:#1A2312}'+
-'.hf-hub-best table{width:100%;border-collapse:collapse;font-size:15px}'+
-'.hf-hub-best th{text-align:left;font:700 13px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6B6252;padding:6px 8px;border-bottom:1px solid #E3D9C6}'+
-'.hf-hub-best td{padding:8px;border-bottom:1px solid #F0E9DB;vertical-align:top}'+
-'.hf-hub-best td.hb-s{font-weight:800;color:#2F5D2A;white-space:nowrap}'+
-'.hf-hub-best a.hb-h{color:#1A2312;font-weight:700;text-decoration:none}.hf-hub-best a.hb-h:hover{color:#E8641B}'+
-'.hf-hub-best .hb-m{color:#6B6252;font-size:13px}'+
-'.hf-hub-best .hb-pl{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:4px;background:#F3E6D3;color:#8A4B12;font-size:12px;font-weight:700}'+
-'.hf-hub-best .hb-foot{margin:10px 0 0;font-size:13px;color:#6B6252}'+
-'@media (max-width:640px){.hf-hub-best td,.hf-hub-best th{padding:6px 4px}}';
+'.hf-hub-best,.hf-hub-res{background:#fff;border:1px solid #E3D9C6;border-radius:14px;padding:16px 18px;margin:0 0 1.6em}'+
+'.hf-hub-best .hb-tabs,.hf-hub-res .hb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}'+
+'.hf-hub-best .hb-tab,.hf-hub-res .hb-tab{border:1px solid #E3D9C6;background:#FBF8F2;color:#1A2312;border-radius:999px;padding:6px 14px;font:700 14px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}'+
+'.hf-hub-best .hb-modes .hb-tab,.hf-hub-res .hb-modes .hb-tab{background:#fff;text-transform:none;letter-spacing:0;font:600 14px system-ui,sans-serif}.hf-hub-best .hb-modes .hb-tab[aria-pressed="true"]{background:#E8641B;border-color:#E8641B;color:#fff}.hf-hub-best .hb-tab[aria-pressed="true"]{background:#1A2312;color:#fff;border-color:#1A2312}'+
+'.hf-hub-best table,.hf-hub-res table{width:100%;border-collapse:collapse;font-size:15px}'+
+'.hf-hub-best th,.hf-hub-res th{text-align:left;font:700 13px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6B6252;padding:6px 8px;border-bottom:1px solid #E3D9C6}'+
+'.hf-hub-best td,.hf-hub-res td{padding:8px;border-bottom:1px solid #F0E9DB;vertical-align:top}'+
+'.hf-hub-best td.hb-s,.hf-hub-res td.hb-s{font-weight:800;color:#2F5D2A;white-space:nowrap}'+
+'.hf-hub-best a.hb-h,.hf-hub-res a.hb-h{color:#1A2312;font-weight:700;text-decoration:none}.hf-hub-best a.hb-h:hover{color:#E8641B}'+
+'.hf-hub-best .hb-m,.hf-hub-res .hb-m{color:#6B6252;font-size:13px}'+
+'.hf-hub-best .hb-pl,.hf-hub-res .hb-pl{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:4px;background:#F3E6D3;color:#8A4B12;font-size:12px;font-weight:700}'+
+'.hf-hub-best .hb-foot,.hf-hub-res .hb-foot{margin:10px 0 0;font-size:13px;color:#6B6252}'+
+'@media (max-width:640px){.hf-hub-best td,.hf-hub-best th,.hf-hub-res td,.hf-hub-res th{padding:6px 4px}}';
 document.head.appendChild(s)}
 function ptxt(v){v=String(v||'');var m=/^(\d+) Pref Points?$/.exec(v);if(m)return m[1]+(m[1]=='1'?' point':' points');if(/^Choice/.test(v))return '0 points ('+v.toLowerCase()+')';if(v=='Leftover')return 'leftover';return v.toLowerCase()}
 function unitOf(n){var m=/^(GMU|Unit|Area|HD|Hunt Area)\s*[\w-]+/i.exec(n||'');return m?m[0]:''}
@@ -46,7 +46,21 @@ function render(el,d){
   }
   draw();
 }
-function init(){css();Array.prototype.forEach.call(document.querySelectorAll('.hf-hub-best'),function(el){
+function renderRes(el,d){
+  var sps=[];d.rows.forEach(function(r){if(sps.indexOf(r.sp)<0)sps.push(r.sp)});var sp=sps[0];
+  function draw(){
+    var h='';if(sps.length>1){h+='<div class="hb-tabs" role="group" aria-label="Species">';sps.forEach(function(s){h+='<button type="button" class="hb-tab" data-sp="'+s+'" aria-pressed="'+(s==sp)+'">'+esc(NAMES[s]||s)+'</button>'});h+='</div>'}
+    h+='<table><thead><tr><th>Season</th><th>Hunter success</th></tr></thead><tbody>';
+    d.rows.filter(function(r){return r.sp==sp}).forEach(function(r){h+='<tr><td><b>'+esc(r.label)+'</b><div class="hb-m">'+(r.h!=null?r.h.toLocaleString()+' hunters':'')+(r.k!=null?' · '+r.k.toLocaleString()+' taken':'')+'</div></td><td class="hb-s">'+r.s.toFixed(0)+'%</td></tr>'});
+    h+='</tbody></table><p class="hb-foot">From the '+esc(d.survey)+'. '+esc(d.note||'')+(d.sources&&d.sources[0]?' <a href="'+esc(d.sources[0].url)+'" target="_blank" rel="noopener">Source</a>.':'')+'</p>';
+    el.innerHTML=h;Array.prototype.forEach.call(el.querySelectorAll('.hb-tab'),function(b){b.onclick=function(){sp=b.dataset.sp;draw()}});
+  }
+  draw();
+}
+function init(){css();Array.prototype.forEach.call(document.querySelectorAll('.hf-hub-res'),function(el){
+  var st=(el.getAttribute('data-state')||'').toLowerCase();if(!st)return;
+  fetch(BASE+'data/resident/'+st+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d.rows||!d.rows.length)throw 0;renderRes(el,d)}).catch(function(){el.style.display='none'})});
+  Array.prototype.forEach.call(document.querySelectorAll('.hf-hub-best'),function(el){
   var st=(el.getAttribute('data-state')||'').toLowerCase();if(!st)return;
   fetch(BASE+'data/hub/'+st+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){render(el,d)}).catch(function(){el.style.display='none'})})}
 if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',init);else init();
