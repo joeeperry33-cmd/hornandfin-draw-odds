@@ -65,7 +65,7 @@ function renderStock(el,d){
   var all=d.stockings,n=15;
   function draw(){
     var h='<table><thead><tr><th>Water</th><th>Stocked</th></tr></thead><tbody>';
-    all.slice(0,n).forEach(function(r){var m=[r.county?tc(r.county)+' County':'',tc(r.species),r.quantity?r.quantity.toLocaleString()+' fish':''].filter(Boolean).join(' · ');h+='<tr><td><b>'+esc(tc(r.water))+'</b>'+(m?'<div class="hb-m">'+esc(m)+'</div>':'')+'</td><td class="hb-d">'+esc(sdate(r.stocked_on))+'</td></tr>'});
+    all.slice(0,n).forEach(function(r){var m=[r.county?tc(r.county)+(/,/.test(r.county)?' counties':' County'):'',tc(r.species),r.quantity?r.quantity.toLocaleString()+' fish':''].filter(Boolean).join(' · ');h+='<tr><td><b>'+esc(tc(r.water))+'</b>'+(m?'<div class="hb-m">'+esc(m)+'</div>':'')+'</td><td class="hb-d">'+esc(sdate(r.stocked_on))+'</td></tr>'});
     h+='</tbody></table>';if(all.length>n)h+='<button type="button" class="hb-more">Show '+(all.length-n)+' more</button>';
     h+='<p class="hb-foot">From '+d.sources.map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>'}).join(' and ')+'. Updated twice a day. Planned dates can change with weather. <a href="/ultimate-hunting-fishing-resource/#stocking">Get an alert when your water is stocked</a>.</p>';
     el.innerHTML=h;var b=el.querySelector('.hb-more');if(b)b.onclick=function(){n=all.length;draw()};
