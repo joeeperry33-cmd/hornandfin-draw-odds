@@ -1,0 +1,16 @@
+{
+ "state": "wi",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {"name": "WDNR resident license fees", "url": "https://dnr.wisconsin.gov/GoWild/resident.html"},
+  {"name": "WDNR nonresident license fees", "url": "https://dnr.wisconsin.gov/GoWild/nonresident.html"}
+ ],
+ "base": [],
+ "app": {"res": 4.5, "nr": 4.5, "label": "Bear application"},
+ "note": "Bear hunters buy a Class A bear license after drawing a harvest permit.",
+ "species": {
+  "bear": {"res": 49, "nr": 251, "label": "Class A bear license"},
+  "sturgeon": {"res": 20, "nr": 65, "label": "Upriver Lakes sturgeon spearing license"}
+ }
+}

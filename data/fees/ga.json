@@ -1,0 +1,16 @@
+{
+ "state": "ga",
+ "checked": "2026-11-28",
+ "year": 2025,
+ "sources": [
+  {"name": "Georgia DNR license prices (updated May 2025)", "url": "https://gadnrle.org/sites/default/files/wrd/pdf/license-applications/License%20Prices.pdf"}
+ ],
+ "base": [
+  {"res": 15, "nr": 100, "label": "Annual hunting license"}
+ ],
+ "app": null,
+ "note": "Alligator hunters also need the quota alligator harvest permit. Lifetime license holders get the permit free.",
+ "species": {
+  "alligator": {"res": 75, "nr": 250, "label": "Quota alligator harvest permit"}
+ }
+}

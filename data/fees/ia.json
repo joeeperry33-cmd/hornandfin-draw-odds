@@ -1,0 +1,17 @@
+{
+ "state": "ia",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {"name": "Iowa DNR nonresident hunting licenses", "url": "https://www.iowadnr.gov/things-do/hunting-trapping/hunting-licenses-fees/nonresident-hunting-licenses"}
+ ],
+ "base": [
+  {"res": null, "nr": 131, "label": "Nonresident hunting license"},
+  {"res": null, "nr": 15, "label": "Nonresident habitat fee"}
+ ],
+ "app": null,
+ "note": "Nonresident deer tags are sold as an any-sex tag plus an antlerless tag. Iowa's draw is for nonresidents only.",
+ "species": {
+  "deer": {"res": null, "nr": 498, "label": "Nonresident any-sex + antlerless deer tags"}
+ }
+}

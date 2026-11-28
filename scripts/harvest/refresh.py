@@ -292,7 +292,23 @@ def nd():
     src = [{'label': f'NDGF {year} Big 3 Harvest Statistics', 'url': url}]
     return year, f'{year} North Dakota elk and moose harvest by unit (North Dakota Game and Fish), any and antlerless licenses combined', src, H
 
-STATES = {'ca': ca, 'sd': sd, 'nd': nd, 'wy': wy, 'ut': ut, 'id': id_, 'or': or_, 'co': co, 'nm': nm, 'nv': nv, 'az': az}
+def wi():
+    """WDNR posts a "<year> Bear Season ..." news release each fall with a zone table:
+    harvest target, harvest, licenses issued, hunter success. The newsroom has no working
+    search, so the release URL lives in data/harvest/wi_sources.json (add the new one each fall)."""
+    cfg = json.load(open(os.path.join(REPO, 'data', 'harvest', 'wi_sources.json')))
+    year, url = cfg['year'], cfg['bear']
+    page = get(url)
+    title = re.search(r'<title>([^<|]+)', page).group(1).strip()
+    text = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', page)))
+    n = lambda x: int(x.replace(',', ''))
+    H = {}
+    for m in re.finditer(r'\b([A-F]) ([\d,]+) ([\d,]+) ([\d,]+) (\d+)%', text):
+        H['Zone ' + m.group(1)] = {'s': float(m.group(5)), 'h': n(m.group(4)), 'k': n(m.group(3)), 'per_lic': True}
+    src = [{'label': f'WDNR: {title}', 'url': url}]
+    return year, f'{year} Wisconsin bear season results by zone (Wisconsin DNR, preliminary)', src, H
+
+STATES = {'ca': ca, 'sd': sd, 'nd': nd, 'wi': wi, 'wy': wy, 'ut': ut, 'id': id_, 'or': or_, 'co': co, 'nm': nm, 'nv': nv, 'az': az}
 
 # ---------- checks + write ----------
 def check_and_write(st, year, survey, sources, H):

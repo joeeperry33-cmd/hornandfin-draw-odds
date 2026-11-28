@@ -1,0 +1,16 @@
+{
+ "state": "ks",
+ "checked": "2026-11-28",
+ "year": 2026,
+ "sources": [
+  {"name": "KDWP hunting and furharvester license and permit fees", "url": "https://www.ksoutdoors.gov/licenses-permits-fees/hunting-furharvester-licenses-permit-fees-280"}
+ ],
+ "base": [
+  {"res": 25, "nr": 125, "label": "Annual hunting license"}
+ ],
+ "app": null,
+ "note": "The nonresident white-tailed deer permit price includes its $25 application fee. A mule deer stamp ($150, by draw) is extra.",
+ "species": {
+  "deer": {"res": null, "nr": 475, "label": "Nonresident white-tailed deer permit"}
+ }
+}
