@@ -60,11 +60,12 @@ function renderRes(el,d){
 }
 var STOCK='https://leftovertagalerts.com/api/hf/stocking/recent?state=';
 function tc(v){v=String(v||'');return v==v.toUpperCase()?v.toLowerCase().replace(/\b([a-z])/g,function(m){return m.toUpperCase()}).replace(/\b(Res|Lk|L|Fl|Cr|Pd|R)\b/g,function(m){return {Res:'Reservoir',Lk:'Lake',L:'Lake',Fl:'Fl',Cr:'Creek',Pd:'Pond',R:'River'}[m]}):v}
-function sdate(v){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(v||'');if(!m)return '';return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m[2]-1]+' '+(+m[3])}
+function sdate(v){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(v||'');if(!m)return '';var y=new Date().getFullYear();return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m[2]-1]+' '+(+m[3])+(+m[1]!=y?', '+m[1]:'')}
 function renderStock(el,d){
   var all=d.stockings,n=15;
   function draw(){
-    var h='<table><thead><tr><th>Water</th><th>Stocked</th></tr></thead><tbody>';
+    var h=d.older?'<p class="hb-m" style="margin:0 0 8px">No stockings reported in the last two months. These are the most recent.</p>':'';
+    h+='<table><thead><tr><th>Water</th><th>Stocked</th></tr></thead><tbody>';
     all.slice(0,n).forEach(function(r){var m=[r.county?tc(r.county)+(/,/.test(r.county)?' counties':' County'):'',tc(r.species),r.quantity?r.quantity.toLocaleString()+' fish':''].filter(Boolean).join(' · ');h+='<tr><td><b>'+esc(tc(r.water))+'</b>'+(m?'<div class="hb-m">'+esc(m)+'</div>':'')+'</td><td class="hb-d">'+esc(sdate(r.stocked_on))+'</td></tr>'});
     h+='</tbody></table>';if(all.length>n)h+='<button type="button" class="hb-more">Show '+(all.length-n)+' more</button>';
     h+='<p class="hb-foot">From '+d.sources.map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>'}).join(' and ')+'. Updated twice a day. Planned dates can change with weather. <a href="/ultimate-hunting-fishing-resource/#stocking">Get an alert when your water is stocked</a>.</p>';
