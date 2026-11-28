@@ -8,6 +8,7 @@ var BASE=(window.HFO_BASE||'https://cdn.jsdelivr.net/gh/joeeperry33-cmd/hornandf
 var NAMES={elk:'Elk',deer:'Deer',antelope:'Pronghorn',moose:'Moose',sheep:'Bighorn sheep',goat:'Mountain goat',bear:'Bear',bison:'Bison'};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function css(){if(document.getElementById('hf-hub-css'))return;var s=document.createElement('style');s.id='hf-hub-css';s.textContent=
+'.hf-hub-stock{background:#fff;border:1px solid #E3D9C6;border-radius:14px;padding:16px 18px;margin:0 0 1.6em}.hf-hub-stock table{width:100%;border-collapse:collapse;font-size:15px}.hf-hub-stock th{text-align:left;font:700 13px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6B6252;padding:6px 8px;border-bottom:1px solid #E3D9C6}.hf-hub-stock td{padding:8px;border-bottom:1px solid #F0E9DB;vertical-align:top}.hf-hub-stock td.hb-d{white-space:nowrap;color:#2F5D2A;font-weight:700}.hf-hub-stock .hb-m{color:#6B6252;font-size:13px}.hf-hub-stock .hb-foot{margin:10px 0 0;font-size:13px;color:#6B6252}.hf-hub-stock .hb-more{margin-top:10px;border:1px solid #E3D9C6;background:#FBF8F2;border-radius:999px;padding:6px 14px;font:600 14px system-ui,sans-serif;cursor:pointer}'+
 '.hf-hub-best,.hf-hub-res{background:#fff;border:1px solid #E3D9C6;border-radius:14px;padding:16px 18px;margin:0 0 1.6em}'+
 '.hf-hub-best .hb-tabs,.hf-hub-res .hb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}'+
 '.hf-hub-best .hb-tab,.hf-hub-res .hb-tab{border:1px solid #E3D9C6;background:#FBF8F2;color:#1A2312;border-radius:999px;padding:6px 14px;font:700 14px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}'+
@@ -57,7 +58,25 @@ function renderRes(el,d){
   }
   draw();
 }
-function init(){css();Array.prototype.forEach.call(document.querySelectorAll('.hf-hub-res'),function(el){
+var STOCK='https://leftovertagalerts.com/api/hf/stocking/recent?state=';
+function tc(v){v=String(v||'');return v==v.toUpperCase()?v.toLowerCase().replace(/\b([a-z])/g,function(m){return m.toUpperCase()}).replace(/\b(Res|Lk|L|Fl|Cr|Pd|R)\b/g,function(m){return {Res:'Reservoir',Lk:'Lake',L:'Lake',Fl:'Fl',Cr:'Creek',Pd:'Pond',R:'River'}[m]}):v}
+function sdate(v){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(v||'');if(!m)return '';return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m[2]-1]+' '+(+m[3])}
+function renderStock(el,d){
+  var all=d.stockings,n=15;
+  function draw(){
+    var h='<table><thead><tr><th>Water</th><th>Stocked</th></tr></thead><tbody>';
+    all.slice(0,n).forEach(function(r){var m=[r.county?tc(r.county)+' County':'',tc(r.species),r.quantity?r.quantity.toLocaleString()+' fish':''].filter(Boolean).join(' · ');h+='<tr><td><b>'+esc(tc(r.water))+'</b>'+(m?'<div class="hb-m">'+esc(m)+'</div>':'')+'</td><td class="hb-d">'+esc(sdate(r.stocked_on))+'</td></tr>'});
+    h+='</tbody></table>';if(all.length>n)h+='<button type="button" class="hb-more">Show '+(all.length-n)+' more</button>';
+    h+='<p class="hb-foot">From '+d.sources.map(function(s){return '<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>'}).join(' and ')+'. Updated twice a day. Planned dates can change with weather. <a href="/ultimate-hunting-fishing-resource/#stocking">Get an alert when your water is stocked</a>.</p>';
+    el.innerHTML=h;var b=el.querySelector('.hb-more');if(b)b.onclick=function(){n=all.length;draw()};
+  }
+  draw();
+}
+function init(){css();Array.prototype.forEach.call(document.querySelectorAll('.hf-hub-stock'),function(el){
+  var st=(el.getAttribute('data-state')||'').toUpperCase();if(!st)return;var sec=document.getElementById(el.getAttribute('data-hide')||'');
+  function hide(){el.style.display='none';if(sec)sec.style.display='none'}
+  fetch(STOCK+st).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d.stockings||!d.stockings.length)throw 0;renderStock(el,d)}).catch(hide)});
+Array.prototype.forEach.call(document.querySelectorAll('.hf-hub-res'),function(el){
   var st=(el.getAttribute('data-state')||'').toLowerCase();if(!st)return;
   fetch(BASE+'data/resident/'+st+'.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(!d.rows||!d.rows.length)throw 0;renderRes(el,d)}).catch(function(){el.style.display='none'})});
   Array.prototype.forEach.call(document.querySelectorAll('.hf-hub-best'),function(el){

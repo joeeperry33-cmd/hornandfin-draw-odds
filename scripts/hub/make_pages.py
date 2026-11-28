@@ -26,6 +26,10 @@ SPN = {'elk': 'elk', 'deer': 'deer', 'antelope': 'pronghorn', 'moose': 'moose', 
 ORDER = list(SPN)
 
 
+# States whose official stocking reports the Tag Alerts worker reads (see hornandfin-tag-alerts STOCKING_SEED).
+STOCK_STATES = {'wa', 'id', 'or', 'ut'}
+
+
 def load(p, default=None):
     p = os.path.join(REPO, p)
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else default
@@ -195,6 +199,11 @@ def build(st, A, F, S, G, C):
                      f'<p>How hunters did last season on {e(name)}\'s general (over-the-counter) licenses, the hunts most residents buy without a draw.</p>')
         parts.append(f'<div class="hf-hub-res" data-state="{st}"></div>')
 
+    if st in STOCK_STATES:
+        parts.append(f'<div id="hf-stock-{st}"><h2 id="stocking">Recent fish stocking in {e(name)}</h2>'
+                     f'<p>Lakes, ponds and streams {e(name)} has stocked (or plans to stock) in the last few weeks, newest first, from the state\'s own stocking reports.</p>'
+                     f'<div class="hf-hub-stock" data-state="{st}" data-hide="hf-stock-{st}"></div></div>')
+
     fish_n = cnt.get('fish')
     parts.append(f'<h2 id="fishing">Fishing in {e(name)}</h2><div class="hf-sg-grid">'
                  f'<div class="hf-sg-card"><h3>Where the fish are</h3><ul><li><a href="{e(ag["url"])}" target="_blank" rel="noopener">{e(ag["name"])}: fishing, licenses and stocking</a></li>'
@@ -213,7 +222,7 @@ def build(st, A, F, S, G, C):
     if draw:
         parts.append(f'<p style="font-size:14px;color:#6B6252">Draw results{" and hunter success" if hubd else ""} come from the {e(ag["name"])} and update automatically when new numbers are published.</p>')
     parts.append('</div>')
-    if hubd or (resd and resd.get('rows')):
+    if hubd or (resd and resd.get('rows')) or st in STOCK_STATES:
         parts.append(f'<script src="{CDN}tool/hub.js" defer></script>')
     parts.append('<!-- /wp:html -->')
     return '\n'.join(parts) + '\n'
