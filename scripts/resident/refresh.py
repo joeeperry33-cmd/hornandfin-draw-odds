@@ -158,7 +158,47 @@ def or_(cfg):
     note = 'General-season (over-the-counter) hunts only. Unit rows are the 12 best general hunts with at least 150 hunters.'
     return year, f'{year} ODFW big game harvest summaries, general seasons', note, rows
 
-STATES = {'ia': ia, 'id': id_, 'ut': ut, 'co': co, 'or': or_}
+def _wy_part(t, sp, who, rows):
+    gh = re.search(r'General Harvest\s+((?:[\d,]+\s+)+)', t); gs = re.search(r'Active General Success\s+((?:[\d.]+%\s+)+)', t)
+    if gh and gs:  # statewide figure from the ten-year summary table (counts each hunter once)
+        rows.append({'sp': sp, 'label': f'{who}general license, statewide'.capitalize(), 's': float(gs.group(1).split()[-1].rstrip('%')), 'k': num(gh.group(1).split()[-1])})
+    area, seen, units = None, set(), []
+    for l in t.splitlines():
+        m = re.match(r'^(\d{1,3}) ([A-Z][A-Za-z .\'/-]+?)\s*$', l)
+        if m: area = f'Area {m.group(1)} {m.group(2).strip()}'; continue
+        m = re.match(r'^\s+(?:\(\d+\)\s+)?GEN\s+(.*)$', l)
+        if not (m and area) or area in seen: continue
+        n = m.group(1).split()
+        i = next((j for j, x in enumerate(n) if re.fullmatch(r'\d+\.\d', x)), None)
+        if i is None or i < 3: continue
+        h, k = num(n[0]), num(n[i - 2]); seen.add(area)
+        if h >= 100: units.append((float(n[i]), area, h, k))
+    for s_, a, h, k in sorted(units, reverse=True)[:12]:
+        rows.append({'sp': sp, 'label': f'{a}, {who}general license', 's': s_, 'h': h, 'k': k})
+
+def wy(cfg):
+    """WGFD harvest reports: statewide general-license success (ten-year summary) and Table 'GEN' rows by hunt area.
+    Reads the PDFs scripts/harvest/refresh.py saved earlier in the same job (harvest-work/raw/wy_elk.txt, wy_deer.txt)."""
+    raw = os.path.join(os.environ.get('HF_WORK', os.path.join(REPO, 'harvest-work')), 'raw')
+    rows = []
+    elk = open(os.path.join(raw, 'wy_elk.txt')).read(); deer = open(os.path.join(raw, 'wy_deer.txt')).read()
+    y = re.search(r'for the (\d{4}) hunting season', elk)
+    if not y: raise RuntimeError('WY: season year not found')
+    _wy_part(elk, 'elk', '', rows)
+    T = {m.group(1): m.start() for m in re.finditer(r'Table \d+: ([A-Za-z -]+?)\s*\n', deer)}
+    def sec(name):
+        st = T[name]; nx = [v for v in T.values() if v > st]
+        return deer[st:min(nx) if nx else len(deer)]
+    try:
+        _wy_part(sec('Mule Deer Ten-year Comparison of Statewide Harvest Statistics') + sec('Mule Deer Harvest Statistics by Hunt Area'), 'deer', 'mule deer ', rows)
+        _wy_part(sec('White-Tailed Deer Ten-year Comparison of Statewide Harvest Statistics') + sec('White-Tailed Deer Harvest Statistics by Hunt Area'), 'deer', 'white-tailed deer ', rows)
+    except KeyError as e:
+        raise RuntimeError(f'WY: deer report table missing: {e}')
+    note = 'General licenses only (resident general and nonresident region licenses). Area rows are the 12 best hunt areas with at least 100 general hunters.'
+    cfg['url'] = 'https://wgfd.wyo.gov/hunting-trapping/harvest-reports-surveys'
+    return int(y.group(1)), f'{y.group(1)} Wyoming Game and Fish harvest reports, general licenses', note, rows
+
+STATES = {'ia': ia, 'id': id_, 'ut': ut, 'co': co, 'or': or_, 'wy': wy}
 
 def write(st, year, survey, note, rows, src):
     path = os.path.join(REPO, 'data', 'resident', st + '.json')
