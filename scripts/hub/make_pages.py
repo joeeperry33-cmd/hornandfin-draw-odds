@@ -189,6 +189,12 @@ def build(st, A, F, S, G, C):
                      f'<p class="hf-cta-btn-wrap"><a class="hf-cta-btn" href="/hunting-guides/draw-odds/?state={st}&amp;species={sps[0]}">Open {e(name)} draw odds</a></p></div>')
         parts.append('<p>Want to compare states? <a href="/hunting-guides/compare-hunts/">Compare hunts across the country</a> by draw odds and hunter success.</p>')
 
+    resd = load(f'data/resident/{st}.json')
+    if resd and resd.get('rows'):
+        parts.append(f'<h2 id="general-seasons">General-season hunter success in {e(name)}</h2>'
+                     f'<p>How hunters did last season on {e(name)}\'s general (over-the-counter) licenses, the hunts most residents buy without a draw.</p>')
+        parts.append(f'<div class="hf-hub-res" data-state="{st}"></div>')
+
     fish_n = cnt.get('fish')
     parts.append(f'<h2 id="fishing">Fishing in {e(name)}</h2><div class="hf-sg-grid">'
                  f'<div class="hf-sg-card"><h3>Where the fish are</h3><ul><li><a href="{e(ag["url"])}" target="_blank" rel="noopener">{e(ag["name"])}: fishing, licenses and stocking</a></li>'
@@ -207,7 +213,7 @@ def build(st, A, F, S, G, C):
     if draw:
         parts.append(f'<p style="font-size:14px;color:#6B6252">Draw results{" and hunter success" if hubd else ""} come from the {e(ag["name"])} and update automatically when new numbers are published.</p>')
     parts.append('</div>')
-    if hubd:
+    if hubd or (resd and resd.get('rows')):
         parts.append(f'<script src="{CDN}tool/hub.js" defer></script>')
     parts.append('<!-- /wp:html -->')
     return '\n'.join(parts) + '\n'

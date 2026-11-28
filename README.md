@@ -65,3 +65,6 @@ States with fees so far: AZ, CA, CO, ID, MT, NM, NV, OR, UT, WY (checked Nov 28 
 
 ### Wisconsin bear success (WDNR)
 `refresh.py wi` reads the fall "<year> Bear Season ..." news release named in `data/harvest/wi_sources.json` (zone table: harvest, licenses issued, hunter success). The newsroom has no usable search, so put the new release URL and year in that file each fall.
+
+### General-season (resident) hunter success
+`scripts/resident/refresh.py` fills `data/resident/<st>.json` with success for general, over-the-counter seasons the draw tool doesn't cover. Each state's report link lives in `data/resident/sources.json`; put the new link there when the agency posts a new year. State hub pages show it in a "General-season hunter success" section (`.hf-hub-res` in `tool/hub.js`). Runs in harvest-refresh.yml.

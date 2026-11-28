@@ -1,0 +1,69 @@
+"""Refresh general-season (mostly resident, over-the-counter) hunter success in data/resident/<st>.json.
+
+These are hunts the draw odds tool doesn't cover. Each state lists its report in
+data/resident/sources.json (agencies rename their report files every year, so the new
+link goes there; the parser then checks the year inside the report).
+Run from the repo root:  python3 scripts/resident/refresh.py [ia ...]
+Output rows: {sp, label, s (percent success), h (licenses or hunters), k (harvest)}.
+"""
+import os, re, sys, json, subprocess, urllib.request, datetime, tempfile
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
+UA = {'User-Agent': 'Mozilla/5.0 (compatible; HornAndFinDataBot/1.0)'}
+
+def pdf_text(url):
+    req = urllib.request.Request(url, headers=UA)
+    b = urllib.request.urlopen(req, timeout=120).read()
+    if not b.startswith(b'%PDF'): raise RuntimeError('not a PDF: ' + url)
+    with tempfile.TemporaryDirectory() as d:
+        p = os.path.join(d, 'r.pdf'); open(p, 'wb').write(b)
+        return subprocess.run(['pdftotext', '-layout', p, '-'], capture_output=True, text=True, check=True).stdout
+
+def num(t): return int(t.replace(',', ''))
+
+def ia(cfg):
+    """Iowa DNR White-tailed Deer Program Report, Table 1.1 (licenses, hunters, harvest, success by season)."""
+    t = pdf_text(cfg['url'])
+    m = re.search(r'(\d{4})-(\d{4}) HUNTING SEASON RESULTS', t)
+    if not m: raise RuntimeError('IA: season year not found')
+    year = int(m.group(1))
+    i = t.index('Table 1.1. A summary'); body = t[i:i + 12000]
+    rows, season = [], None
+    names = {'Youth': 'Youth season', 'Disabled': 'Disabled hunter season', 'Early Muzz.': 'Early muzzleloader',
+             'Gun 1': 'First shotgun season', 'Gun 2': 'Second shotgun season', 'Late Muzz.': 'Late muzzleloader',
+             'Archery': 'Archery', 'Nonresidents': 'Nonresident (all seasons)'}
+    for line in body.splitlines():
+        mm = re.match(r'^\s*(Disabled Veteran|Youth|Disabled|Early Muzz\.|Gun 1|Gun 2|Late Muzz\.|Special LOT|Archery|Nonresidents|Senior Crossbow|Special Hunts|Depredation|January Antlerless)(?=\s|$)', line)
+        if mm: season = mm.group(1)
+        r = re.search(r'\b(General|Zone)\s+(Either-sex|General)\s+([\d,]+)\s+([\d,]+)\s+(?:[\d,]+\s+){4}([\d,]+)\s+(\d+)%', line)
+        if r and season in names:
+            rows.append({'sp': 'deer', 'label': names[season] + ' (any-deer license)', 's': float(r.group(6)),
+                         'h': num(r.group(3)), 'k': num(r.group(5))})
+    note = 'Success is the share of licenses that reported a harvested deer. Statewide; Iowa does not report success by zone.'
+    return year, f'{year}-{year + 1} Iowa White-tailed Deer Program Report (Iowa DNR), Table 1.1', note, rows
+
+STATES = {'ia': ia}
+
+def write(st, year, survey, note, rows, src):
+    path = os.path.join(REPO, 'data', 'resident', st + '.json')
+    old = json.load(open(path)) if os.path.exists(path) else None
+    if not rows: print(f'{st}: NOT updated: no rows'); return
+    if old and (year < old['year'] or (year == old['year'] and len(rows) < 0.8 * len(old['rows']))):
+        print(f'{st}: NOT updated: {year} / {len(rows)} rows vs published {old["year"]} / {len(old["rows"])}'); return
+    if old and old['rows'] == rows and old['year'] == year: print(f'{st}: no change'); return
+    out = {'state': st.upper(), 'year': year, 'survey': survey, 'note': note, 'sources': src, 'rows': rows,
+           'checked': datetime.date.today().isoformat()}
+    json.dump(out, open(path, 'w'), separators=(',', ':'))
+    print(f'{st}: updated to {year}, {len(rows)} rows')
+
+if __name__ == '__main__':
+    cfgs = json.load(open(os.path.join(REPO, 'data', 'resident', 'sources.json')))
+    failed = []
+    for st in sys.argv[1:] or list(STATES):
+        try:
+            c = cfgs[st]; year, survey, note, rows = STATES[st](c)
+            write(st, year, survey, note, rows, [{'label': c['label'], 'url': c['url']}])
+        except Exception as e:
+            print(f'{st}: ERROR {e}'); failed.append(st)
+    if failed: sys.exit(1)
