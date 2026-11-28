@@ -73,7 +73,27 @@ def id_(cfg):
     cfg['url'] = base.format(g='elk', y=year)
     return year, f'{year} general season harvest statistics (Idaho Fish and Game Hunt Planner)', note, rows
 
-STATES = {'ia': ia, 'id': id_}
+def ut(cfg):
+    """Utah DWR big game harvest report (all hunts by hunt number): over-the-counter general-season elk and extended archery deer."""
+    idx = 'https://wildlife.utah.gov/biggame/reports'
+    urls = sorted(set(re.findall(r'href="(/pdf/bg/(\d{4})/[^"]+\.pdf)"', get(idx))), key=lambda x: x[1])
+    if not urls: raise RuntimeError('UT: no report link')
+    year = int(urls[-1][1]); url = 'https://wildlife.utah.gov' + urls[-1][0]
+    t = pdf_text(url); rows = []
+    for line in t.splitlines():
+        m = re.match(r'^((?:EB|DB)\d{4})\s+(Elk|Deer)\s+(.+?)\s{2,}General Season(?: [A-Za-z\' ]+?)?\s{2,}(.+?)\s{2,}(Male Only|Hunter\'s Choice|Antlerless)\s+([\d,]+)\s+([\d,]+)\s+([\d,]+)\s+([\d.]+)', line)
+        if not m: continue
+        code, sp, name, weapon = m.group(1), m.group(2).lower(), m.group(3).strip(), m.group(4).strip()
+        if sp == 'deer' and 'Extended' not in name: continue  # unit buck deer hunts are drawn; the draw tool covers them
+        if 'Draw-only' in name: continue
+        h, k = num(m.group(7)), num(m.group(8))
+        if h < 100: continue
+        rows.append({'sp': sp, 'label': f'{name}, {weapon} ({code})', 's': float(m.group(9)), 'h': h, 'k': k})
+    cfg['url'] = url
+    note = 'Over-the-counter general-season hunts. Success is hunters who took an animal. Unit buck deer hunts are drawn, so they are on the draw odds page.'
+    return year, f'{year} Utah big game harvest report (Utah DWR)', note, rows
+
+STATES = {'ia': ia, 'id': id_, 'ut': ut}
 
 def write(st, year, survey, note, rows, src):
     path = os.path.join(REPO, 'data', 'resident', st + '.json')
