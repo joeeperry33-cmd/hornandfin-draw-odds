@@ -6,7 +6,7 @@ link goes there; the parser then checks the year inside the report).
 Run from the repo root:  python3 scripts/resident/refresh.py [ia ...]
 Output rows: {sp, label, s (percent success), h (licenses or hunters), k (harvest)}.
 """
-import os, re, sys, json, subprocess, urllib.request, datetime, tempfile
+import os, re, sys, json, subprocess, urllib.request, urllib.parse, datetime, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -117,7 +117,48 @@ def co(cfg):
     note = 'Over-the-counter (unlimited) licenses. Unit rows are the best units with at least 100 hunters.'
     return hv['year'], f"{hv['year']} Colorado big game harvest statistics by hunt code (Colorado Parks and Wildlife)", note, rows
 
-STATES = {'ia': ia, 'id': id_, 'ut': ut, 'co': co}
+def _or_general(t):
+    lines = t.splitlines()
+    i = next((n for n, l in enumerate(lines) if re.match(r'^ General\s*$', l)), None)
+    if i is None: return 0, 0, []
+    rows, unit, zh, zk = [], None, 0, 0
+    for l in lines[i + 1:]:
+        if 'Grand Total' in l: break
+        m = re.match(r'^(.*?\S)\s{2,}([\d,]+)\s+([\d,]+)\s+([\d,]+)\s+([\d,]+)\s+([\d,]+)\s.*?(\d+)%\s*$', l)
+        if not m: continue
+        pre, h, k = m.group(1), num(m.group(2)), num(m.group(6))
+        if 'Zone Total' in pre: zh += h; zk += k; continue
+        parts = re.split(r'\s{2,}', pre.strip())
+        if len(parts) >= 2: unit = parts[0]
+        rows.append((unit, parts[-1], h, k))
+    return zh, zk, rows
+
+def or_(cfg):
+    """ODFW harvest summaries: the General season section of the archery and any-legal-weapon deer and elk reports."""
+    idx = 'https://myodfw.com/articles/big-game-hunting-harvest-statistics'
+    page = get(idx); found = {}
+    for u, x in re.findall(r'href="([^"]+\.pdf)"[^>]*>(.*?)</a>', page, re.S):
+        x = re.sub('<[^>]+>', '', x).strip()
+        m = re.match(r'^(\d{4}) (Archery Buck Deer|Any Legal Weapon Buck Deer|Archery Elk|Any Legal Weapon Elk) Harvest$', x)
+        if m: found.setdefault(m.group(2), []).append((int(m.group(1)), urllib.parse.urljoin(idx, u)))
+    if len(found) < 4: raise RuntimeError(f'OR: only found {list(found)}')
+    year = min(max(v)[0] for v in found.values())
+    rows = []
+    for sp, kinds in (('deer', ('Any Legal Weapon Buck Deer', 'Archery Buck Deer')), ('elk', ('Any Legal Weapon Elk', 'Archery Elk'))):
+        units = []
+        for kind in kinds:
+            url = dict(found[kind])[year]
+            zh, zk, r = _or_general(pdf_text(url))
+            w = 'archery' if kind.startswith('Archery') else 'rifle (any legal weapon)'
+            if zh: rows.append({'sp': sp, 'label': f'General {w}, all units', 's': round(100 * zk / zh, 1), 'h': zh, 'k': zk})
+            units += [(round(100 * k / h, 1), f'{u} unit, {hunt}', h, k) for u, hunt, h, k in r if h >= 150]
+        for s_, lab, h, k in sorted(units, reverse=True)[:12]:
+            rows.append({'sp': sp, 'label': lab, 's': s_, 'h': h, 'k': k})
+    cfg['url'] = idx
+    note = 'General-season (over-the-counter) hunts only. Unit rows are the 12 best general hunts with at least 150 hunters.'
+    return year, f'{year} ODFW big game harvest summaries, general seasons', note, rows
+
+STATES = {'ia': ia, 'id': id_, 'ut': ut, 'co': co, 'or': or_}
 
 def write(st, year, survey, note, rows, src):
     path = os.path.join(REPO, 'data', 'resident', st + '.json')
