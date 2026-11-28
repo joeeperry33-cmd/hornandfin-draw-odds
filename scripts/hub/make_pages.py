@@ -27,7 +27,7 @@ ORDER = list(SPN)
 
 
 # States whose official stocking reports the Tag Alerts worker reads (see hornandfin-tag-alerts STOCKING_SEED).
-STOCK_STATES = {'wa', 'id', 'or', 'ut', 'mt', 'co', 'ca', 'va'}
+STOCK_STATES = {'wa', 'id', 'or', 'ut', 'mt', 'co', 'ca', 'va', 'nm'}
 
 
 def load(p, default=None):

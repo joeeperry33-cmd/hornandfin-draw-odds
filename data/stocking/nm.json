@@ -1,0 +1,74 @@
+{
+ "state": "NM",
+ "source": "New Mexico Department of Wildlife weekly stocking report",
+ "url": "https://wildlife.dgf.nm.gov/fishing/weekly-report/",
+ "updated": "2026-11-28",
+ "rows": [
+  {
+   "water": "Rio Grande (Pilar To Cochiti Lake)",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 3001,
+   "stocked_on": "2026-11-25"
+  },
+  {
+   "water": "Rio Grande (Gorge- Abv Pilar)",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 1001,
+   "stocked_on": "2026-11-25"
+  },
+  {
+   "water": "Heron Reservoir",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 23990,
+   "stocked_on": "2026-11-24"
+  },
+  {
+   "water": "Peralta Drain",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 251,
+   "stocked_on": "2026-11-23"
+  },
+  {
+   "water": "Liam Knight Pond",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 50,
+   "stocked_on": "2026-11-23"
+  },
+  {
+   "water": "Lake Maloya",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 1399,
+   "stocked_on": "2026-11-23"
+  },
+  {
+   "water": "Lake Alice (Sugarite Canyon)",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 249,
+   "stocked_on": "2026-11-23"
+  },
+  {
+   "water": "Conservancy Park Lake (aka Tingley Beach)",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 2400,
+   "stocked_on": "2026-11-23"
+  },
+  {
+   "water": "Belen Riverside Drain",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 203,
+   "stocked_on": "2026-11-23"
+  },
+  {
+   "water": "Albuquerque Drain (South)",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 251,
+   "stocked_on": "2026-11-23"
+  },
+  {
+   "water": "Albuquerque Drain",
+   "species": "Triploid Rainbow Trout",
+   "quantity": 218,
+   "stocked_on": "2026-11-23"
+  }
+ ]
+}
