@@ -225,7 +225,29 @@ def co():
     src = [{'label': f'CPW {year} {CO_LABEL[n]} Harvest Report', 'url': u} for n, (y, u) in found.items()]
     return year, f'{year} Big Game Harvest Survey (Colorado Parks and Wildlife), by hunt code', src, H
 
-STATES = {'wy': wy, 'ut': ut, 'id': id_, 'or': or_, 'co': co, 'nm': nm, 'nv': nv, 'az': az}
+CA_PAGES = {'deer': ('https://wildlife.ca.gov/Hunting/Deer', 'Deer Harvest Report'),
+            'elk': ('https://wildlife.ca.gov/Hunting/Elk', 'Elk Hunt Statistics'),
+            'pronghorn': ('https://wildlife.ca.gov/Hunting/Pronghorn-Antelope', 'Pronghorn Hunt Statistics')}
+def ca():
+    """CDFW posts one PDF per species per year. Deer is yearly; elk and pronghorn
+    statistics lag, so each hunt row carries its own year (y)."""
+    found = {}
+    for k, (idx, title) in CA_PAGES.items():
+        for u, t in links(get(idx), idx):
+            m = re.match(r'(\d{4})\s+' + title + r'\b', t, re.I)
+            if m and 'FileHandler' in u and (k not in found or int(m.group(1)) > found[k][0]):
+                found[k] = (int(m.group(1)), u)
+    if 'deer' not in found: raise RuntimeError('no CA deer harvest report link found')
+    for k, (y, u) in found.items(): save_pdf(u, 'ca_' + k)
+    json.dump({k: y for k, (y, u) in found.items()}, open(os.path.join(RAW, 'ca_years.json'), 'w'))
+    run('ca_build.py')
+    H = json.load(open(os.path.join(WORK, 'ca_harvest_raw.json')))
+    year = found['deer'][0]
+    src = [{'label': f'CDFW {y} {CA_PAGES[k][1]}', 'url': u} for k, (y, u) in found.items()]
+    yrs = ', '.join(f'{k} {y}' for k, (y, u) in found.items())
+    return year, f'California Department of Fish and Wildlife harvest statistics ({yrs}), by hunt code', src, H
+
+STATES = {'ca': ca, 'wy': wy, 'ut': ut, 'id': id_, 'or': or_, 'co': co, 'nm': nm, 'nv': nv, 'az': az}
 
 # ---------- checks + write ----------
 def check_and_write(st, year, survey, sources, H):

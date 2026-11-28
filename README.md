@@ -53,3 +53,6 @@ Both summaries are rebuilt by `hub-build.yml` and by the harvest refresh.
 The national build adds `c: [resident, nonresident]` (license + stamps + tag, whole dollars, no application or point fees) to each hunt, and the hub build adds it to the hub lists. The Compare hunts page uses it for the "Cheapest" sort and the "License + tag" column. Fees change about once a year: update the JSON and push; hub-build.yml rebuilds everything.
 
 States with fees so far: AZ, CA, CO, ID, MT, NM, NV, OR, UT, WY (checked Nov 28 2026).
+
+### California hunter success (CDFW)
+`refresh.py ca` reads the CDFW Deer, Elk and Pronghorn pages for the newest "<year> Deer Harvest Report", "<year> Elk Hunt Statistics" and "<year> Pronghorn Hunt Statistics" PDFs and parses them with `scripts/harvest/ca_build.py`. Hunt codes match the draw file ids. Elk and pronghorn statistics lag deer by a few years, so each row carries its own year (`y`), which the draw odds tool shows. Deer group-zone rows (B, C, D3-5) are skipped because their success is for the whole group. CDFW posts no bighorn sheep hunt statistics.
