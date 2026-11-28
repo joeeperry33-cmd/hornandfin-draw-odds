@@ -247,7 +247,52 @@ def ca():
     yrs = ', '.join(f'{k} {y}' for k, (y, u) in found.items())
     return year, f'California Department of Fish and Wildlife harvest statistics ({yrs}), by hunt code', src, H
 
-STATES = {'ca': ca, 'wy': wy, 'ut': ut, 'id': id_, 'or': or_, 'co': co, 'nm': nm, 'nv': nv, 'az': az}
+def sd():
+    """SD GFP keeps one PDF per season under images/Harvest_Reports/ (same file names each year)."""
+    idx = 'https://gfp.sd.gov/hunt-surveys/'
+    us = sorted({u for u, t in links(get(idx), idx) if '/Harvest_Reports/' in u and u.lower().endswith('.pdf')
+                 and re.search(r'DEER|ANTELOPE|ELK|BIGHORN|LANDOWNER', u.upper())})
+    for f in os.listdir(RAW):
+        if f.startswith('sd_'): os.remove(os.path.join(RAW, f))
+    years, src = [], []
+    for u in us:
+        name = 'sd_' + re.sub(r'\W+', '_', urllib.parse.unquote(u.rsplit('/', 1)[1][:-4]))
+        try: save_pdf(urllib.parse.quote(u, safe=':/'), name)
+        except Exception as e: print('sd: skip', u, e); continue
+        years += [int(y) for y in re.findall(r'^\s*(20\d\d) .+ Harvest Projections', open(os.path.join(RAW, name + '.txt')).read(), re.M)]
+        src.append({'label': 'SD GFP ' + urllib.parse.unquote(u.rsplit('/', 1)[1][:-4]).title() + ' harvest report', 'url': urllib.parse.quote(u, safe=':/')})
+    if not years: raise RuntimeError('no SD harvest tables found')
+    year = max(years)
+    run('sd_build.py')
+    H = json.load(open(os.path.join(WORK, 'sd_harvest_raw.json')))
+    src.insert(0, {'label': 'SD GFP harvest reports and surveys', 'url': idx})
+    return year, f'{year} South Dakota harvest projections (South Dakota Game, Fish and Parks), by unit and license type', src, H
+
+def nd():
+    """NDGF posts elk, moose and bighorn harvest by unit in a yearly "<year> Big 3 Harvest Statistics"
+    news release. Units mix any and antlerless licenses, so each row is the whole unit (unit=1)."""
+    q = 'https://gf.nd.gov/search/node?keys=Big+3+Harvest+Statistics'
+    best = None
+    for u, t in links(get(q), q):
+        m = re.match(r'(\d{4}) Big 3 Harvest Statistics$', t)
+        if m and '/news/' in u and (not best or int(m.group(1)) > best[0]): best = (int(m.group(1)), u)
+    if not best: raise RuntimeError('no ND Big 3 Harvest Statistics release found')
+    year, url = best
+    text = html.unescape(re.sub(r'<[^>]+>', ' ', get(url))).replace('\xa0', ' ')
+    text = re.sub(r'\s+', ' ', text)
+    units = {m.group(1): (int(m.group(2)), int(m.group(3)) + int(m.group(4)), float(m.group(5)))
+             for m in re.finditer(r'\b((?:E|M)\d+[EW]?) (\d+) (\d+) (\d+) ([\d.]+)\b', text)}
+    draw = json.load(open(os.path.join(REPO, 'data', 'nd.json')))
+    H = {}
+    for h in draw['hunts']:
+        m = re.match(r'(?:Elk|Moose) (\S+) ', h['id'])
+        if m and m.group(1) in units:
+            n, k, s = units[m.group(1)]
+            H[h['id']] = {'s': round(s, 1), 'h': n, 'k': k, 'unit': 1}
+    src = [{'label': f'NDGF {year} Big 3 Harvest Statistics', 'url': url}]
+    return year, f'{year} North Dakota elk and moose harvest by unit (North Dakota Game and Fish), any and antlerless licenses combined', src, H
+
+STATES = {'ca': ca, 'sd': sd, 'nd': nd, 'wy': wy, 'ut': ut, 'id': id_, 'or': or_, 'co': co, 'nm': nm, 'nv': nv, 'az': az}
 
 # ---------- checks + write ----------
 def check_and_write(st, year, survey, sources, H):
