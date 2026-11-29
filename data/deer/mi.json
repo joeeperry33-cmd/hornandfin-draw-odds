@@ -1,0 +1,13 @@
+{
+ "season": "2024",
+ "total": 373300,
+ "hunters": 523926,
+ "hunters_label": "deer hunters",
+ "note": "From the Michigan DNR 2024 deer harvest survey, up 7.6% from 2023. The DNR report link is offline, so the source below is a news story quoting it.",
+ "sources": [
+  {
+   "name": "Michigan DNR survey results (WXYZ)",
+   "url": "https://www.wxyz.com/news/number-of-deer-killed-by-michigan-hunters-was-up-in-2024-survey-shows"
+  }
+ ]
+}
