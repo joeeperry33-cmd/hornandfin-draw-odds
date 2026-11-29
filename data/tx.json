@@ -1,22 +1,90 @@
 {
  "state": "TX",
  "year": 2026,
- "draw": "Texas Drawn Hunts: Gun Deer Either Sex (GDE) on WMAs and state parks, 2026-27",
+ "draw": "Texas Drawn Hunts on WMAs, state parks, refuges and leased ranches, 2026-27",
  "system": "random",
  "split": false,
  "choice_basis": "Permits are the 2026-27 count; applicants are TPWD's 'last year' figure for each area. Residents and nonresidents draw together. Areas without a published applicant count are left out.",
  "sources": [
   {
-   "label": "TPWD Drawn Hunts: Gun Deer Either Sex category",
+   "label": "TPWD Drawn Hunts categories",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-categories.phtml"
+  },
+  {
+   "label": "TPWD Drawn Hunts: gun deer either sex (GDE)",
    "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
-   "label": "TPWD Drawn Hunts categories",
-   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-categories.phtml"
+   "label": "TPWD Drawn Hunts: gun deer antlerless/spike (GDA)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "label": "TPWD Drawn Hunts: gun deer management (GDM)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "label": "TPWD Drawn Hunts: mule deer gun (MDG)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG"
+  },
+  {
+   "label": "TPWD Drawn Hunts: archery deer (ADE)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "label": "TPWD Drawn Hunts: archery mule deer (AMD)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=AMD"
+  },
+  {
+   "label": "TPWD Drawn Hunts: youth gun deer antlerless/spike (YDA)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "label": "TPWD Drawn Hunts: youth gun deer either sex (YDE)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "label": "TPWD Drawn Hunts: youth gun deer management (YDM)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "label": "TPWD Drawn Hunts: refuge gun deer either sex (NGE)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "label": "TPWD Drawn Hunts: refuge gun deer antlerless/spike (NGA)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGA"
+  },
+  {
+   "label": "TPWD Drawn Hunts: refuge archery deer (NAD)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "label": "TPWD Drawn Hunts: refuge youth deer (NYD)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NYD"
+  },
+  {
+   "label": "TPWD Drawn Hunts: refuge muzzleloader deer (NMD)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NMD"
+  },
+  {
+   "label": "TPWD Drawn Hunts: private lands deer either sex (PLE)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLE"
+  },
+  {
+   "label": "TPWD Drawn Hunts: private lands deer antlerless/spike (PLA)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLA"
+  },
+  {
+   "label": "TPWD Drawn Hunts: pronghorn (GAE)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GAE"
+  },
+  {
+   "label": "TPWD Drawn Hunts: private lands pronghorn (PLP)",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLP"
   }
  ],
  "notes": [
-  "Most Texas deer hunting needs no draw (license and tags over the counter). Drawn Hunts are guided-access hunts on public land, picked at random; you get a small preference bonus after unsuccessful years in some categories.",
+  "Most Texas deer and pronghorn hunting needs no draw (deer tags come with the license; pronghorn permits go to landowners). Drawn Hunts are public-access hunts picked at random.",
   "Desert bighorn: one guided package (category BXX), permits set after November surveys; applicant counts not published."
  ],
  "hunts": [
@@ -38,7 +106,8 @@
      8
     ]
    ],
-   "note": "Last year: 1,201 applicants. 2026-27: 8 permits, roughly 1 in 150."
+   "note": "Last year: 1,201 applicants. 2026-27: 8 permits, roughly 1 in 150.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-ABW",
@@ -58,7 +127,8 @@
      8
     ]
    ],
-   "note": "Last year: 622 applicants. 2026-27: 8 permits, roughly 1 in 78."
+   "note": "Last year: 622 applicants. 2026-27: 8 permits, roughly 1 in 78.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-BBS",
@@ -78,7 +148,8 @@
      30
     ]
    ],
-   "note": "Last year: 2,382 applicants. 2026-27: 30 permits, roughly 1 in 79."
+   "note": "Last year: 2,382 applicants. 2026-27: 30 permits, roughly 1 in 79.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-CW",
@@ -98,7 +169,8 @@
      20
     ]
    ],
-   "note": "Last year: 6,285 applicants. 2026-27: 20 permits, roughly 1 in 314."
+   "note": "Last year: 6,285 applicants. 2026-27: 20 permits, roughly 1 in 314.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-CCSNSU",
@@ -118,7 +190,8 @@
      3
     ]
    ],
-   "note": "Last year: 1,095 applicants. 2026-27: 3 permits (groups), roughly 1 in 365."
+   "note": "Last year: 1,095 applicants. 2026-27: 3 groups, roughly 1 in 365. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-ERS",
@@ -138,7 +211,8 @@
      25
     ]
    ],
-   "note": "Last year: 3,824 applicants. 2026-27: 25 permits, roughly 1 in 153."
+   "note": "Last year: 3,824 applicants. 2026-27: 25 permits, roughly 1 in 153.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-FBS",
@@ -158,7 +232,8 @@
      5
     ]
    ],
-   "note": "Last year: 447 applicants. 2026-27: 5 permits, roughly 1 in 89."
+   "note": "Last year: 447 applicants. 2026-27: 5 permits, roughly 1 in 89.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-GHW",
@@ -178,7 +253,8 @@
      8
     ]
    ],
-   "note": "Last year: 1,449 applicants. 2026-27: 8 permits, roughly 1 in 181."
+   "note": "Last year: 1,449 applicants. 2026-27: 8 permits, roughly 1 in 181.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-GCS",
@@ -198,7 +274,8 @@
      24
     ]
    ],
-   "note": "Last year: 1,995 applicants. 2026-27: 24 permits, roughly 1 in 83."
+   "note": "Last year: 1,995 applicants. 2026-27: 24 permits, roughly 1 in 83.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-GRS",
@@ -218,7 +295,8 @@
      8
     ]
    ],
-   "note": "Last year: 4,896 applicants. 2026-27: 8 permits, roughly 1 in 612."
+   "note": "Last year: 4,896 applicants. 2026-27: 8 permits, roughly 1 in 612.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-GEW",
@@ -238,7 +316,8 @@
      35
     ]
    ],
-   "note": "Last year: 1,375 applicants. 2026-27: 35 permits, roughly 1 in 39."
+   "note": "Last year: 1,375 applicants. 2026-27: 35 permits, roughly 1 in 39.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-HCS",
@@ -258,7 +337,8 @@
      5
     ]
    ],
-   "note": "Last year: 2,894 applicants. 2026-27: 5 permits, roughly 1 in 579."
+   "note": "Last year: 2,894 applicants. 2026-27: 5 permits, roughly 1 in 579.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-HS",
@@ -278,7 +358,8 @@
      6
     ]
    ],
-   "note": "Last year: 1,519 applicants. 2026-27: 6 permits, roughly 1 in 253."
+   "note": "Last year: 1,519 applicants. 2026-27: 6 permits, roughly 1 in 253.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-ILLCS",
@@ -298,7 +379,8 @@
      7
     ]
    ],
-   "note": "Last year: 3,239 applicants. 2026-27: 7 permits, roughly 1 in 463."
+   "note": "Last year: 3,239 applicants. 2026-27: 7 permits, roughly 1 in 463.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-JDW",
@@ -318,7 +400,8 @@
      10
     ]
    ],
-   "note": "Last year: 2,153 applicants. 2026-27: 10 permits, roughly 1 in 215."
+   "note": "Last year: 2,153 applicants. 2026-27: 10 permits, roughly 1 in 215.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-LMWS",
@@ -338,7 +421,8 @@
      8
     ]
    ],
-   "note": "Last year: 1,911 applicants. 2026-27: 8 permits, roughly 1 in 239."
+   "note": "Last year: 1,911 applicants. 2026-27: 8 permits, roughly 1 in 239.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-LPWACU",
@@ -358,7 +442,8 @@
      4
     ]
    ],
-   "note": "Last year: 682 applicants. 2026-27: 4 permits, roughly 1 in 170."
+   "note": "Last year: 682 applicants. 2026-27: 4 permits, roughly 1 in 170.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-MMW",
@@ -378,7 +463,8 @@
      8
     ]
    ],
-   "note": "Last year: 1,576 applicants. 2026-27: 8 permits, roughly 1 in 197."
+   "note": "Last year: 1,576 applicants. 2026-27: 8 permits, roughly 1 in 197.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-MW",
@@ -398,7 +484,8 @@
      16
     ]
    ],
-   "note": "Last year: 2,634 applicants. 2026-27: 16 permits, roughly 1 in 165."
+   "note": "Last year: 2,634 applicants. 2026-27: 16 permits, roughly 1 in 165.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-MIW",
@@ -418,7 +505,8 @@
      40
     ]
    ],
-   "note": "Last year: 1,240 applicants. 2026-27: 40 permits, roughly 1 in 31."
+   "note": "Last year: 1,240 applicants. 2026-27: 40 permits, roughly 1 in 31.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-OSBW",
@@ -438,7 +526,8 @@
      25
     ]
    ],
-   "note": "Last year: 520 applicants. 2026-27: 25 permits, roughly 1 in 21."
+   "note": "Last year: 520 applicants. 2026-27: 25 permits, roughly 1 in 21.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-PMW",
@@ -458,7 +547,8 @@
      60
     ]
    ],
-   "note": "Last year: 743 applicants. 2026-27: 60 permits, roughly 1 in 12."
+   "note": "Last year: 743 applicants. 2026-27: 60 permits, roughly 1 in 12.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-PFSA",
@@ -478,7 +568,8 @@
      6
     ]
    ],
-   "note": "Last year: 1,454 applicants. 2026-27: 6 permits, roughly 1 in 242."
+   "note": "Last year: 1,454 applicants. 2026-27: 6 permits, roughly 1 in 242.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-PW",
@@ -498,7 +589,8 @@
      16
     ]
    ],
-   "note": "Last year: 5,148 applicants. 2026-27: 16 permits, roughly 1 in 322."
+   "note": "Last year: 5,148 applicants. 2026-27: 16 permits, roughly 1 in 322.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-RCWSU",
@@ -518,7 +610,8 @@
      15
     ]
    ],
-   "note": "Last year: 1,192 applicants. 2026-27: 15 permits, roughly 1 in 79."
+   "note": "Last year: 1,192 applicants. 2026-27: 15 permits, roughly 1 in 79.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-SAS",
@@ -538,7 +631,8 @@
      20
     ]
    ],
-   "note": "Last year: 2,800 applicants. 2026-27: 20 permits, roughly 1 in 140."
+   "note": "Last year: 2,800 applicants. 2026-27: 20 permits, roughly 1 in 140.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-SCSH",
@@ -558,7 +652,8 @@
      8
     ]
    ],
-   "note": "Last year: 1,223 applicants. 2026-27: 8 permits, roughly 1 in 153."
+   "note": "Last year: 1,223 applicants. 2026-27: 8 permits, roughly 1 in 153.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-VCS",
@@ -578,7 +673,8 @@
      8
     ]
    ],
-   "note": "Last year: 719 applicants. 2026-27: 8 permits, roughly 1 in 90."
+   "note": "Last year: 719 applicants. 2026-27: 8 permits, roughly 1 in 90.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
   },
   {
    "id": "GDE-WOCW",
@@ -598,7 +694,4208 @@
      30
     ]
    ],
-   "note": "Last year: 590 applicants. 2026-27: 30 permits (groups), roughly 1 in 20."
+   "note": "Last year: 590 applicants. 2026-27: 30 groups, roughly 1 in 20. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
+  },
+  {
+   "id": "GDA-AS",
+   "sp": "deer",
+   "name": "Atlanta SP, gun deer antlerless/spike (Dec 28-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     364,
+     10
+    ]
+   ],
+   "note": "Last year: 364 applicants. 2026-27: 10 permits, roughly 1 in 36.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-BS",
+   "sp": "deer",
+   "name": "Bastrop SP, gun deer antlerless/spike (Jan 3-5, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 16
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1757,
+     16
+    ]
+   ],
+   "note": "Last year: 1,757 applicants. 2026-27: 16 permits, roughly 1 in 110.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-BBS",
+   "sp": "deer",
+   "name": "Brazos Bend SP, gun deer antlerless/spike (Dec 15-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1379,
+     30
+    ]
+   ],
+   "note": "Last year: 1,379 applicants. 2026-27: 30 permits, roughly 1 in 46.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-CBS",
+   "sp": "deer",
+   "name": "Colorado Bend SP, gun deer antlerless/spike (Nov 17-19, Dec 15-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 50
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2509,
+     50
+    ]
+   ],
+   "note": "Last year: 2,509 applicants. 2026-27: 50 permits, roughly 1 in 50.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-CW",
+   "sp": "deer",
+   "name": "Cooper WMA, gun deer antlerless/spike (Nov 28-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     514,
+     10
+    ]
+   ],
+   "note": "Last year: 514 applicants. 2026-27: 10 groups, roughly 1 in 51. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-CBS2",
+   "sp": "deer",
+   "name": "Copper Breaks SP, gun deer antlerless/spike (Dec 4-6, Dec 18-20, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     491,
+     6
+    ]
+   ],
+   "note": "Last year: 491 applicants. 2026-27: 6 groups, roughly 1 in 82. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-DSS",
+   "sp": "deer",
+   "name": "Devil's Sinkhole SNA, gun deer antlerless/spike (Jan 8-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1920,
+     4
+    ]
+   ],
+   "note": "Last year: 1,920 applicants. 2026-27: 4 permits, roughly 1 in 480.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-DVS",
+   "sp": "deer",
+   "name": "Dinosaur Valley SP, gun deer antlerless/spike (Dec 7-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     661,
+     10
+    ]
+   ],
+   "note": "Last year: 661 applicants. 2026-27: 10 permits, roughly 1 in 66.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-ERS",
+   "sp": "deer",
+   "name": "Enchanted Rock SNA, gun deer antlerless/spike (Dec 1-4, Jan 26-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 50
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2196,
+     50
+    ]
+   ],
+   "note": "Last year: 2,196 applicants. 2026-27: 50 permits, roughly 1 in 44.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-GHW",
+   "sp": "deer",
+   "name": "Gene Howe WMA, gun deer antlerless/spike (Dec 7-9, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     308,
+     4
+    ]
+   ],
+   "note": "Last year: 308 applicants. 2026-27: 4 permits, roughly 1 in 77.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-GEW",
+   "sp": "deer",
+   "name": "Gus Engeling WMA, gun deer antlerless/spike (Dec 1-3, Dec 8-10, Dec 15-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 150
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     578,
+     150
+    ]
+   ],
+   "note": "Last year: 578 applicants. 2026-27: 150 permits, roughly 1 in 4.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-HCS",
+   "sp": "deer",
+   "name": "Hill Country SNA, gun deer antlerless/spike (Nov 9-11, Dec 7-9, Jan 19-21, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 36
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1421,
+     36
+    ]
+   ],
+   "note": "Last year: 1,421 applicants. 2026-27: 36 permits, roughly 1 in 39.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-ILLCS",
+   "sp": "deer",
+   "name": "Inks Lake/Longhorn Caverns SP, gun deer antlerless/spike (Jan 12-14, Jan 19-21, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 14
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1907,
+     14
+    ]
+   ],
+   "note": "Last year: 1,907 applicants. 2026-27: 14 permits, roughly 1 in 136.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-LBS",
+   "sp": "deer",
+   "name": "Lake Brownwood SP, gun deer antlerless/spike (Jan 4-6, Jan 6-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     671,
+     8
+    ]
+   ],
+   "note": "Last year: 671 applicants. 2026-27: 8 permits, roughly 1 in 84.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-LSSBCU",
+   "sp": "deer",
+   "name": "Lake Somerville SP - Birch Creek Unit, gun deer antlerless/spike (Dec 2-4, Jan 6-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     952,
+     12
+    ]
+   ],
+   "note": "Last year: 952 applicants. 2026-27: 12 permits, roughly 1 in 79.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-LSSNCU",
+   "sp": "deer",
+   "name": "Lake Somerville SP - Nails Creek Unit, gun deer antlerless/spike (Jan 13-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1130,
+     4
+    ]
+   ],
+   "note": "Last year: 1,130 applicants. 2026-27: 4 permits, roughly 1 in 282.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-LWS",
+   "sp": "deer",
+   "name": "Lake Whitney SP, gun deer antlerless/spike (Dec 7-9, Dec 9-11, Jan 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     556,
+     30
+    ]
+   ],
+   "note": "Last year: 556 applicants. 2026-27: 30 permits, roughly 1 in 19.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-LMS",
+   "sp": "deer",
+   "name": "Lost Maples SNA, gun deer antlerless/spike (Jan 5-7, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1175,
+     5
+    ]
+   ],
+   "note": "Last year: 1,175 applicants. 2026-27: 5 permits, roughly 1 in 235.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-NSW",
+   "sp": "deer",
+   "name": "Nannie Stringfellow WMA, gun deer antlerless/spike (Dec 8-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 17
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     658,
+     17
+    ]
+   ],
+   "note": "Last year: 658 applicants. 2026-27: 17 permits, roughly 1 in 39.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-PORSP",
+   "sp": "deer",
+   "name": "Post Oak Ridge State Park, gun deer antlerless/spike (Nov 6-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 9
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1697,
+     9
+    ]
+   ],
+   "note": "Last year: 1,697 applicants. 2026-27: 9 permits, roughly 1 in 189.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-RCWCFU",
+   "sp": "deer",
+   "name": "Richland Creek WMA - Carl Frentress Unit, gun deer antlerless/spike (Oct 13-15, Oct 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     568,
+     20
+    ]
+   ],
+   "note": "Last year: 568 applicants. 2026-27: 20 permits, roughly 1 in 28.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-RCWSU",
+   "sp": "deer",
+   "name": "Richland Creek WMA - South Unit, gun deer antlerless/spike (Oct 13-15, Oct 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 50
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     518,
+     50
+    ]
+   ],
+   "note": "Last year: 518 applicants. 2026-27: 50 permits, roughly 1 in 10.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-SAS",
+   "sp": "deer",
+   "name": "San Angelo SP, gun deer antlerless/spike (Nov 3-5, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1410,
+     20
+    ]
+   ],
+   "note": "Last year: 1,410 applicants. 2026-27: 20 permits, roughly 1 in 70.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-SCSH",
+   "sp": "deer",
+   "name": "Seminole Canyon SP / HS, gun deer antlerless/spike (Jan 4-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     895,
+     8
+    ]
+   ],
+   "note": "Last year: 895 applicants. 2026-27: 8 permits, roughly 1 in 112.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDA-SLRS",
+   "sp": "deer",
+   "name": "South Llano River SP, gun deer antlerless/spike (Oct 20-22, Nov 3-5, Dec 15-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     4200,
+     30
+    ]
+   ],
+   "note": "Last year: 4,200 applicants. 2026-27: 30 permits, roughly 1 in 140.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDA"
+  },
+  {
+   "id": "GDM-CCSNSU",
+   "sp": "deer",
+   "name": "Choke Canyon SP - North Shore Unit, gun deer management (Dec 1-3, Dec 8-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     985,
+     6
+    ]
+   ],
+   "note": "Last year: 985 applicants. 2026-27: 6 permits, roughly 1 in 164.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "id": "GDM-CCSSSU",
+   "sp": "deer",
+   "name": "Choke Canyon SP - South Shore Unit, gun deer management (Dec 1-3, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     626,
+     2
+    ]
+   ],
+   "note": "Last year: 626 applicants. 2026-27: 2 permits, roughly 1 in 313.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "id": "GDM-CCSCU",
+   "sp": "deer",
+   "name": "Choke Canyon SP - Calliham Unit, gun deer management (Jan 5-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     881,
+     3
+    ]
+   ],
+   "note": "Last year: 881 applicants. 2026-27: 3 permits, roughly 1 in 294.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "id": "GDM-DRSDNU",
+   "sp": "deer",
+   "name": "Devils River SNA - Del Norte Unit, gun deer management (Dec 4-7, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2167,
+     10
+    ]
+   ],
+   "note": "Last year: 2,167 applicants. 2026-27: 10 permits, roughly 1 in 217.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "id": "GDM-EMW",
+   "sp": "deer",
+   "name": "Elephant Mountain WMA, gun deer management (Nov 18-20, Jan 13-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1477,
+     2
+    ]
+   ],
+   "note": "Last year: 1,477 applicants. 2026-27: 2 permits, roughly 1 in 738.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "id": "GDM-JDW",
+   "sp": "deer",
+   "name": "James Daughtrey WMA, gun deer management (Dec 1-3, Dec 8-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1459,
+     20
+    ]
+   ],
+   "note": "Last year: 1,459 applicants. 2026-27: 20 permits, roughly 1 in 73.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "id": "GDM-KW",
+   "sp": "deer",
+   "name": "Kerr WMA, gun deer management (Dec 15-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     3501,
+     20
+    ]
+   ],
+   "note": "Last year: 3,501 applicants. 2026-27: 20 permits, roughly 1 in 175.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "id": "GDM-MMW",
+   "sp": "deer",
+   "name": "Mason Mountain WMA, gun deer management (Nov 3-6, Jan 5-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     981,
+     30
+    ]
+   ],
+   "note": "Last year: 981 applicants. 2026-27: 30 permits, roughly 1 in 33.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "id": "GDM-SFAS",
+   "sp": "deer",
+   "name": "Stephen F. Austin SP, gun deer management (Nov 30-Dec 3, Jan 4-7, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 14
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1481,
+     14
+    ]
+   ],
+   "note": "Last year: 1,481 applicants. 2026-27: 14 permits, roughly 1 in 106.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDM"
+  },
+  {
+   "id": "MDG-BBRS",
+   "sp": "deer",
+   "name": "Big Bend Ranch SP, mule deer gun (Dec 14-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     7093,
+     12
+    ]
+   ],
+   "note": "Last year: 7,093 applicants. 2026-27: 12 permits, roughly 1 in 591.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG"
+  },
+  {
+   "id": "MDG-BGW",
+   "sp": "deer",
+   "name": "Black Gap WMA, mule deer gun (Dec 28-31, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     6138,
+     8
+    ]
+   ],
+   "note": "Last year: 6,138 applicants. 2026-27: 8 permits, roughly 1 in 767.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG"
+  },
+  {
+   "id": "MDG-CCS",
+   "sp": "deer",
+   "name": "Caprock Canyons SP, mule deer gun (Dec 15-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     5556,
+     8
+    ]
+   ],
+   "note": "Last year: 5,556 applicants. 2026-27: 8 permits, roughly 1 in 694.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG"
+  },
+  {
+   "id": "MDG-EMW",
+   "sp": "deer",
+   "name": "Elephant Mountain WMA, mule deer gun (Jan 5-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     4680,
+     4
+    ]
+   ],
+   "note": "Last year: 4,680 applicants. 2026-27: 4 permits, roughly 1 in 1170.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG"
+  },
+  {
+   "id": "MDG-GHW",
+   "sp": "deer",
+   "name": "Gene Howe WMA, mule deer gun (Nov 21-25, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2766,
+     1
+    ]
+   ],
+   "note": "Last year: 2,766 applicants. 2026-27: 1 permits, roughly 1 in 2766.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG"
+  },
+  {
+   "id": "MDG-MW",
+   "sp": "deer",
+   "name": "Matador WMA, mule deer gun (Dec 14-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     6962,
+     8
+    ]
+   ],
+   "note": "Last year: 6,962 applicants. 2026-27: 8 permits, roughly 1 in 870.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG"
+  },
+  {
+   "id": "MDG-SDW",
+   "sp": "deer",
+   "name": "Sierra Diablo WMA, mule deer gun (Jan 5-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     5972,
+     2
+    ]
+   ],
+   "note": "Last year: 5,972 applicants. 2026-27: 2 permits, roughly 1 in 2986.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG"
+  },
+  {
+   "id": "MDG-YDW",
+   "sp": "deer",
+   "name": "Yoakum Dunes WMA, mule deer gun (Dec 7-11, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     3917,
+     1
+    ]
+   ],
+   "note": "Last year: 3,917 applicants. 2026-27: 1 permits, roughly 1 in 3917.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=MDG"
+  },
+  {
+   "id": "ADE-AS",
+   "sp": "deer",
+   "name": "Abilene SP, archery deer (Nov 30-Dec 3, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     761,
+     8
+    ]
+   ],
+   "note": "Last year: 761 applicants. 2026-27: 8 permits, roughly 1 in 95.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-CW",
+   "sp": "deer",
+   "name": "Chaparral WMA, archery deer (Dec 1-4, Dec 8-11, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2980,
+     30
+    ]
+   ],
+   "note": "Last year: 2,980 applicants. 2026-27: 30 permits, roughly 1 in 99.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-CCSNSU",
+   "sp": "deer",
+   "name": "Choke Canyon SP - North Shore Unit, archery deer (Dec 15-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1067,
+     3
+    ]
+   ],
+   "note": "Last year: 1,067 applicants. 2026-27: 3 groups, roughly 1 in 356. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-CBS",
+   "sp": "deer",
+   "name": "Colorado Bend SP, archery deer (Oct 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2133,
+     25
+    ]
+   ],
+   "note": "Last year: 2,133 applicants. 2026-27: 25 permits, roughly 1 in 85.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-CBS2",
+   "sp": "deer",
+   "name": "Copper Breaks SP, archery deer (Nov 13-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     416,
+     3
+    ]
+   ],
+   "note": "Last year: 416 applicants. 2026-27: 3 groups, roughly 1 in 139. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-ERS",
+   "sp": "deer",
+   "name": "Enchanted Rock SNA, archery deer (Oct 13-16, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1996,
+     20
+    ]
+   ],
+   "note": "Last year: 1,996 applicants. 2026-27: 20 permits, roughly 1 in 100.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-FBS",
+   "sp": "deer",
+   "name": "Fort Boggy SP, archery deer (Nov 16-20, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     300,
+     5
+    ]
+   ],
+   "note": "Last year: 300 applicants. 2026-27: 5 permits, roughly 1 in 60.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-GS",
+   "sp": "deer",
+   "name": "Garner SP, archery deer (Jan 2-4, Jan 5-7, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2374,
+     8
+    ]
+   ],
+   "note": "Last year: 2,374 applicants. 2026-27: 8 permits, roughly 1 in 297.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-GHW",
+   "sp": "deer",
+   "name": "Gene Howe WMA, archery deer (Oct 26-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     490,
+     3
+    ]
+   ],
+   "note": "Last year: 490 applicants. 2026-27: 3 permits, roughly 1 in 163.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-GCS",
+   "sp": "deer",
+   "name": "Government Canyon SNA, archery deer (Nov 17-19, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     943,
+     8
+    ]
+   ],
+   "note": "Last year: 943 applicants. 2026-27: 8 permits, roughly 1 in 118.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-GEW",
+   "sp": "deer",
+   "name": "Gus Engeling WMA, archery deer (Oct 26-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 50
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     894,
+     50
+    ]
+   ],
+   "note": "Last year: 894 applicants. 2026-27: 50 permits, roughly 1 in 18.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-JDW",
+   "sp": "deer",
+   "name": "James Daughtrey WMA, archery deer (Dec 15-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1409,
+     10
+    ]
+   ],
+   "note": "Last year: 1,409 applicants. 2026-27: 10 permits, roughly 1 in 141.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-LBS",
+   "sp": "deer",
+   "name": "Lake Brownwood SP, archery deer (Dec 7-9, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     717,
+     5
+    ]
+   ],
+   "note": "Last year: 717 applicants. 2026-27: 5 permits, roughly 1 in 143.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-LMWS",
+   "sp": "deer",
+   "name": "Lake Mineral Wells SP, archery deer (Dec 7-9, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 7
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1178,
+     7
+    ]
+   ],
+   "note": "Last year: 1,178 applicants. 2026-27: 7 permits, roughly 1 in 168.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-LPWACU",
+   "sp": "deer",
+   "name": "Las Palomas WMA - Arroyo Colorado Unit, archery deer (Dec 11-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     517,
+     4
+    ]
+   ],
+   "note": "Last year: 517 applicants. 2026-27: 4 permits, roughly 1 in 129.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-MW",
+   "sp": "deer",
+   "name": "Matador WMA, archery deer (Oct 19-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     875,
+     15
+    ]
+   ],
+   "note": "Last year: 875 applicants. 2026-27: 15 permits, roughly 1 in 58.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-MW2",
+   "sp": "deer",
+   "name": "Muse WMA, archery deer (Oct 19-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     544,
+     8
+    ]
+   ],
+   "note": "Last year: 544 applicants. 2026-27: 8 permits, roughly 1 in 68.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-NSW",
+   "sp": "deer",
+   "name": "Nannie Stringfellow WMA, archery deer (Nov 30-Dec 4, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     506,
+     20
+    ]
+   ],
+   "note": "Last year: 506 applicants. 2026-27: 20 permits, roughly 1 in 25.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-PDCS",
+   "sp": "deer",
+   "name": "Palo Duro Canyon SP, archery deer (Dec 7-9, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     697,
+     3
+    ]
+   ],
+   "note": "Last year: 697 applicants. 2026-27: 3 permits, roughly 1 in 232.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-PCCBMA",
+   "sp": "deer",
+   "name": "Potter County - Cross Bar Mgt. Area, archery deer (Dec 5-Jan 3 (6 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 42
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     357,
+     42
+    ]
+   ],
+   "note": "Last year: 357 applicants. 2026-27: 42 permits, roughly 1 in 8.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-RCWCFU",
+   "sp": "deer",
+   "name": "Richland Creek WMA - Carl Frentress Unit, archery deer (Oct 5-9, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     681,
+     15
+    ]
+   ],
+   "note": "Last year: 681 applicants. 2026-27: 15 permits, roughly 1 in 45.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "ADE-RFW",
+   "sp": "deer",
+   "name": "Roger Fawcett WMA, archery deer (Oct 19-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     965,
+     12
+    ]
+   ],
+   "note": "Last year: 965 applicants. 2026-27: 12 permits, roughly 1 in 80.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=ADE"
+  },
+  {
+   "id": "AMD-BBRS",
+   "sp": "deer",
+   "name": "Big Bend Ranch SP, archery mule deer (Oct 5-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2093,
+     12
+    ]
+   ],
+   "note": "Last year: 2,093 applicants. 2026-27: 12 permits, roughly 1 in 174.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=AMD"
+  },
+  {
+   "id": "AMD-BGW",
+   "sp": "deer",
+   "name": "Black Gap WMA, archery mule deer (Nov 16-19, Dec 1-4, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 16
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2243,
+     16
+    ]
+   ],
+   "note": "Last year: 2,243 applicants. 2026-27: 16 groups, roughly 1 in 140. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=AMD"
+  },
+  {
+   "id": "AMD-EMW",
+   "sp": "deer",
+   "name": "Elephant Mountain WMA, archery mule deer (Nov 3-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1636,
+     6
+    ]
+   ],
+   "note": "Last year: 1,636 applicants. 2026-27: 6 permits, roughly 1 in 273.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=AMD"
+  },
+  {
+   "id": "AMD-MW",
+   "sp": "deer",
+   "name": "Matador WMA, archery mule deer (Oct 26-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2276,
+     4
+    ]
+   ],
+   "note": "Last year: 2,276 applicants. 2026-27: 4 permits, roughly 1 in 569.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=AMD"
+  },
+  {
+   "id": "AMD-PCCBMA",
+   "sp": "deer",
+   "name": "Potter County - Cross Bar Mgt. Area, archery mule deer (Nov 15-Dec 4 (4 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 28
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1405,
+     28
+    ]
+   ],
+   "note": "Last year: 1,405 applicants. 2026-27: 28 permits, roughly 1 in 50.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=AMD"
+  },
+  {
+   "id": "YDA-BBS",
+   "sp": "deer",
+   "name": "Brazos Bend SP, youth gun deer antlerless/spike (Oct 24-25, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     513,
+     15
+    ]
+   ],
+   "note": "Last year: 513 applicants. 2026-27: 15 permits, roughly 1 in 34.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-CW",
+   "sp": "deer",
+   "name": "Chaparral WMA, youth gun deer antlerless/spike (Nov 14-15, Nov 21-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     438,
+     30
+    ]
+   ],
+   "note": "Last year: 438 applicants. 2026-27: 30 permits, roughly 1 in 15.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-CCSNSU",
+   "sp": "deer",
+   "name": "Choke Canyon SP - North Shore Unit, youth gun deer antlerless/spike (Nov 7-8, Nov 14-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     159,
+     6
+    ]
+   ],
+   "note": "Last year: 159 applicants. 2026-27: 6 permits, roughly 1 in 26.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-CLSP",
+   "sp": "deer",
+   "name": "Cooper Lake State Park, youth gun deer antlerless/spike (Jan 9-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 11
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     263,
+     11
+    ]
+   ],
+   "note": "Last year: 263 applicants. 2026-27: 11 permits, roughly 1 in 24.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-GHW",
+   "sp": "deer",
+   "name": "Gene Howe WMA, youth gun deer antlerless/spike (Dec 5-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     36,
+     2
+    ]
+   ],
+   "note": "Last year: 36 applicants. 2026-27: 2 permits, roughly 1 in 18.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-GP",
+   "sp": "deer",
+   "name": "Granger PHL, youth gun deer antlerless/spike (Jan 1-3, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     125,
+     10
+    ]
+   ],
+   "note": "Last year: 125 applicants. 2026-27: 10 permits, roughly 1 in 12.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-GEW",
+   "sp": "deer",
+   "name": "Gus Engeling WMA, youth gun deer antlerless/spike (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 50
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     150,
+     50
+    ]
+   ],
+   "note": "Last year: 150 applicants. 2026-27: 50 permits, roughly 1 in 3.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-JDW",
+   "sp": "deer",
+   "name": "James Daughtrey WMA, youth gun deer antlerless/spike (Nov 7-8, Nov 14-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     252,
+     20
+    ]
+   ],
+   "note": "Last year: 252 applicants. 2026-27: 20 permits, roughly 1 in 13.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-JHW",
+   "sp": "deer",
+   "name": "Justin Hurst WMA, youth gun deer antlerless/spike (Oct 17-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 22
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     272,
+     22
+    ]
+   ],
+   "note": "Last year: 272 applicants. 2026-27: 22 permits, roughly 1 in 12.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-LMRA",
+   "sp": "deer",
+   "name": "Lake McClellan Recreation Area, youth gun deer antlerless/spike (Dec 11-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     90,
+     2
+    ]
+   ],
+   "note": "Last year: 90 applicants. 2026-27: 2 permits, roughly 1 in 45.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-MW",
+   "sp": "deer",
+   "name": "Muse WMA, youth gun deer antlerless/spike (Nov 21-22, Dec 12-13, Jan 9-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 24
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     119,
+     24
+    ]
+   ],
+   "note": "Last year: 119 applicants. 2026-27: 24 permits, roughly 1 in 5.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-NSW",
+   "sp": "deer",
+   "name": "Nannie Stringfellow WMA, youth gun deer antlerless/spike (Oct 17-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 17
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     170,
+     17
+    ]
+   ],
+   "note": "Last year: 170 applicants. 2026-27: 17 permits, roughly 1 in 10.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-PDCS",
+   "sp": "deer",
+   "name": "Palo Duro Canyon SP, youth gun deer antlerless/spike (Dec 5-6, Dec 12-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     175,
+     4
+    ]
+   ],
+   "note": "Last year: 175 applicants. 2026-27: 4 permits, roughly 1 in 44.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-PTFBW",
+   "sp": "deer",
+   "name": "Paul & Toni Fox Burns WMA, youth gun deer antlerless/spike (Nov 21-22, Dec 12-13, Jan 9-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 18
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     102,
+     18
+    ]
+   ],
+   "note": "Last year: 102 applicants. 2026-27: 18 permits, roughly 1 in 6.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-PKS",
+   "sp": "deer",
+   "name": "Possum Kingdom SP, youth gun deer antlerless/spike (Dec 5-6, Dec 12-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     290,
+     12
+    ]
+   ],
+   "note": "Last year: 290 applicants. 2026-27: 12 permits, roughly 1 in 24.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-RRLSPIDB",
+   "sp": "deer",
+   "name": "Ray Roberts Lake State Park - Isle du Bois, youth gun deer antlerless/spike (Jan 16-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     212,
+     10
+    ]
+   ],
+   "note": "Last year: 212 applicants. 2026-27: 10 permits, roughly 1 in 21.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-RFW",
+   "sp": "deer",
+   "name": "Roger Fawcett WMA, youth gun deer antlerless/spike (Nov 21-22, Dec 5-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 24
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     348,
+     24
+    ]
+   ],
+   "note": "Last year: 348 applicants. 2026-27: 24 permits, roughly 1 in 14.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDA-SAS",
+   "sp": "deer",
+   "name": "San Angelo SP, youth gun deer antlerless/spike (Oct 23-25, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     593,
+     20
+    ]
+   ],
+   "note": "Last year: 593 applicants. 2026-27: 20 permits, roughly 1 in 30.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDA"
+  },
+  {
+   "id": "YDE-AS",
+   "sp": "deer",
+   "name": "Abilene SP, youth gun deer either sex (Dec 5-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     153,
+     8
+    ]
+   ],
+   "note": "Last year: 153 applicants. 2026-27: 8 permits, roughly 1 in 19.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-ABW",
+   "sp": "deer",
+   "name": "Alazan Bayou WMA, youth gun deer either sex (Nov 21-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     58,
+     8
+    ]
+   ],
+   "note": "Last year: 58 applicants. 2026-27: 8 permits, roughly 1 in 7.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-AS2",
+   "sp": "deer",
+   "name": "Atlanta SP, youth gun deer either sex (Jan 16-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     59,
+     10
+    ]
+   ],
+   "note": "Last year: 59 applicants. 2026-27: 10 permits, roughly 1 in 6.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-BS",
+   "sp": "deer",
+   "name": "Bastrop SP, youth gun deer either sex (Jan 1-3, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 16
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     272,
+     16
+    ]
+   ],
+   "note": "Last year: 272 applicants. 2026-27: 16 permits, roughly 1 in 17.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-BBRS",
+   "sp": "deer",
+   "name": "Big Bend Ranch SP, youth gun deer either sex (Nov 22-25, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     311,
+     12
+    ]
+   ],
+   "note": "Last year: 311 applicants. 2026-27: 12 permits, roughly 1 in 26.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-CCS",
+   "sp": "deer",
+   "name": "Caprock Canyons SP, youth gun deer either sex (Dec 19-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     281,
+     8
+    ]
+   ],
+   "note": "Last year: 281 applicants. 2026-27: 8 permits, roughly 1 in 35.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-CW",
+   "sp": "deer",
+   "name": "Chaparral WMA, youth gun deer either sex (Dec 27-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     827,
+     15
+    ]
+   ],
+   "note": "Last year: 827 applicants. 2026-27: 15 permits, roughly 1 in 55.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-CCSNSU",
+   "sp": "deer",
+   "name": "Choke Canyon SP - North Shore Unit, youth gun deer either sex (Dec 27-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     120,
+     3
+    ]
+   ],
+   "note": "Last year: 120 applicants. 2026-27: 3 permits, roughly 1 in 40.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-CBS",
+   "sp": "deer",
+   "name": "Colorado Bend SP, youth gun deer either sex (Nov 6-8, Dec 4-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 50
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     366,
+     50
+    ]
+   ],
+   "note": "Last year: 366 applicants. 2026-27: 50 permits, roughly 1 in 7.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-CW2",
+   "sp": "deer",
+   "name": "Cooper WMA, youth gun deer either sex (Nov 7-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     86,
+     10
+    ]
+   ],
+   "note": "Last year: 86 applicants. 2026-27: 10 groups, roughly 1 in 9. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-DSS",
+   "sp": "deer",
+   "name": "Devil's Sinkhole SNA, youth gun deer either sex (Nov 21-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     255,
+     4
+    ]
+   ],
+   "note": "Last year: 255 applicants. 2026-27: 4 permits, roughly 1 in 64.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-DRSDAH",
+   "sp": "deer",
+   "name": "Devils River SNA - Dan Allen Hughes, youth gun deer either sex (Nov 20-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     331,
+     10
+    ]
+   ],
+   "note": "Last year: 331 applicants. 2026-27: 10 permits, roughly 1 in 33.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-ESSF",
+   "sp": "deer",
+   "name": "E.O. Siecke State Forest, youth gun deer either sex (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 7
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     70,
+     7
+    ]
+   ],
+   "note": "Last year: 70 applicants. 2026-27: 7 permits, roughly 1 in 10.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-ERS",
+   "sp": "deer",
+   "name": "Enchanted Rock SNA, youth gun deer either sex (Dec 19-21, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     373,
+     10
+    ]
+   ],
+   "note": "Last year: 373 applicants. 2026-27: 10 permits, roughly 1 in 37.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-GS",
+   "sp": "deer",
+   "name": "Garner SP, youth gun deer either sex (Dec 27-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     302,
+     8
+    ]
+   ],
+   "note": "Last year: 302 applicants. 2026-27: 8 permits, roughly 1 in 38.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-GHW",
+   "sp": "deer",
+   "name": "Gene Howe WMA, youth gun deer either sex (Nov 14-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     66,
+     1
+    ]
+   ],
+   "note": "Last year: 66 applicants. 2026-27: 1 permits, roughly 1 in 66.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-GCS",
+   "sp": "deer",
+   "name": "Government Canyon SNA, youth gun deer either sex (Dec 4-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 7
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     80,
+     7
+    ]
+   ],
+   "note": "Last year: 80 applicants. 2026-27: 7 permits, roughly 1 in 11.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-GRS",
+   "sp": "deer",
+   "name": "Guadalupe River SP, youth gun deer either sex (Nov 21-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     331,
+     8
+    ]
+   ],
+   "note": "Last year: 331 applicants. 2026-27: 8 permits, roughly 1 in 41.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-GEW",
+   "sp": "deer",
+   "name": "Gus Engeling WMA, youth gun deer either sex (Nov 21-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 40
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     175,
+     40
+    ]
+   ],
+   "note": "Last year: 175 applicants. 2026-27: 40 permits, roughly 1 in 4.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-HCS",
+   "sp": "deer",
+   "name": "Hill Country SNA, youth gun deer either sex (Nov 23-25, Dec 21-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 24
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     120,
+     24
+    ]
+   ],
+   "note": "Last year: 120 applicants. 2026-27: 24 permits, roughly 1 in 5.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-HCS2",
+   "sp": "deer",
+   "name": "Honey Creek SNA, youth gun deer either sex (Nov 21-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     100,
+     5
+    ]
+   ],
+   "note": "Last year: 100 applicants. 2026-27: 5 permits, roughly 1 in 20.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-HS",
+   "sp": "deer",
+   "name": "Huntsville SP, youth gun deer either sex (Dec 5-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     141,
+     6
+    ]
+   ],
+   "note": "Last year: 141 applicants. 2026-27: 6 permits, roughly 1 in 24.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-IFSF",
+   "sp": "deer",
+   "name": "I.D. Fairchild State Forest, youth gun deer either sex (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     78,
+     12
+    ]
+   ],
+   "note": "Last year: 78 applicants. 2026-27: 12 permits, roughly 1 in 6.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-ILLCS",
+   "sp": "deer",
+   "name": "Inks Lake/Longhorn Caverns SP, youth gun deer either sex (Dec 4-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 7
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     178,
+     7
+    ]
+   ],
+   "note": "Last year: 178 applicants. 2026-27: 7 permits, roughly 1 in 25.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-JDW",
+   "sp": "deer",
+   "name": "James Daughtrey WMA, youth gun deer either sex (Dec 27-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     261,
+     10
+    ]
+   ],
+   "note": "Last year: 261 applicants. 2026-27: 10 permits, roughly 1 in 26.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-JHKSF",
+   "sp": "deer",
+   "name": "John Henry Kirby State Forest, youth gun deer either sex (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     57,
+     6
+    ]
+   ],
+   "note": "Last year: 57 applicants. 2026-27: 6 permits, roughly 1 in 10.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-JHW",
+   "sp": "deer",
+   "name": "Justin Hurst WMA, youth gun deer either sex (Oct 3-4, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     174,
+     15
+    ]
+   ],
+   "note": "Last year: 174 applicants. 2026-27: 15 permits, roughly 1 in 12.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-KW",
+   "sp": "deer",
+   "name": "Kerr WMA, youth gun deer either sex (Nov 23-25, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     250,
+     10
+    ]
+   ],
+   "note": "Last year: 250 applicants. 2026-27: 10 permits, roughly 1 in 25.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-LBS",
+   "sp": "deer",
+   "name": "Lake Brownwood SP, youth gun deer either sex (Dec 4-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     117,
+     6
+    ]
+   ],
+   "note": "Last year: 117 applicants. 2026-27: 6 permits, roughly 1 in 20.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-LMRA",
+   "sp": "deer",
+   "name": "Lake McClellan Recreation Area, youth gun deer either sex (Dec 11-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     104,
+     6
+    ]
+   ],
+   "note": "Last year: 104 applicants. 2026-27: 6 permits, roughly 1 in 17.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-LMWS",
+   "sp": "deer",
+   "name": "Lake Mineral Wells SP, youth gun deer either sex (Dec 5-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     200,
+     8
+    ]
+   ],
+   "note": "Last year: 200 applicants. 2026-27: 8 permits, roughly 1 in 25.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-LSSNCU",
+   "sp": "deer",
+   "name": "Lake Somerville SP - Nails Creek Unit, youth gun deer either sex (Dec 5-6, Jan 9-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     187,
+     12
+    ]
+   ],
+   "note": "Last year: 187 applicants. 2026-27: 12 permits, roughly 1 in 16.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-MSF",
+   "sp": "deer",
+   "name": "Masterson State Forest, youth gun deer either sex (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     37,
+     5
+    ]
+   ],
+   "note": "Last year: 37 applicants. 2026-27: 5 permits, roughly 1 in 7.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-MIW",
+   "sp": "deer",
+   "name": "Matagorda Island WMA, youth gun deer either sex (Dec 19-21, Dec 28-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 24
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     86,
+     24
+    ]
+   ],
+   "note": "Last year: 86 applicants. 2026-27: 24 permits, roughly 1 in 4.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-NSW",
+   "sp": "deer",
+   "name": "Nannie Stringfellow WMA, youth gun deer either sex (Oct 3-4, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 17
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     83,
+     17
+    ]
+   ],
+   "note": "Last year: 83 applicants. 2026-27: 17 permits, roughly 1 in 5.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-OSBW",
+   "sp": "deer",
+   "name": "Old Sabine Bottom WMA, youth gun deer either sex (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     53,
+     25
+    ]
+   ],
+   "note": "Last year: 53 applicants. 2026-27: 25 permits, roughly 1 in 2.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-PFS",
+   "sp": "deer",
+   "name": "Pedernales Falls SP, youth gun deer either sex (Nov 22-24, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     185,
+     12
+    ]
+   ],
+   "note": "Last year: 185 applicants. 2026-27: 12 permits, roughly 1 in 15.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-PSP",
+   "sp": "deer",
+   "name": "Powderhorn State Park, youth gun deer either sex (Nov 21-23, Jan 2-3, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     461,
+     8
+    ]
+   ],
+   "note": "Last year: 461 applicants. 2026-27: 8 permits, roughly 1 in 58.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-PW",
+   "sp": "deer",
+   "name": "Powderhorn WMA, youth gun deer either sex (Nov 21-23, Jan 2-3, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 32
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     807,
+     32
+    ]
+   ],
+   "note": "Last year: 807 applicants. 2026-27: 32 permits, roughly 1 in 25.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-RCWCFU",
+   "sp": "deer",
+   "name": "Richland Creek WMA - Carl Frentress Unit, youth gun deer either sex (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     108,
+     15
+    ]
+   ],
+   "note": "Last year: 108 applicants. 2026-27: 15 permits, roughly 1 in 7.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-RCWSU",
+   "sp": "deer",
+   "name": "Richland Creek WMA - South Unit, youth gun deer either sex (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     152,
+     25
+    ]
+   ],
+   "note": "Last year: 152 applicants. 2026-27: 25 permits, roughly 1 in 6.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-SAS",
+   "sp": "deer",
+   "name": "San Angelo SP, youth gun deer either sex (Nov 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     229,
+     20
+    ]
+   ],
+   "note": "Last year: 229 applicants. 2026-27: 20 permits, roughly 1 in 11.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-SLRS",
+   "sp": "deer",
+   "name": "South Llano River SP, youth gun deer either sex (Nov 23-25, Dec 28-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     576,
+     20
+    ]
+   ],
+   "note": "Last year: 576 applicants. 2026-27: 20 permits, roughly 1 in 29.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-TLPLW",
+   "sp": "deer",
+   "name": "Taylor Lakes, Playa Lakes WMA, youth gun deer either sex (Nov 27-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     13,
+     1
+    ]
+   ],
+   "note": "Last year: 13 applicants. 2026-27: 1 permits, roughly 1 in 13.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-VCS",
+   "sp": "deer",
+   "name": "Village Creek SP, youth gun deer either sex (Jan 9-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     19,
+     8
+    ]
+   ],
+   "note": "Last year: 19 applicants. 2026-27: 8 permits, roughly 1 in 2.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDE-WOCW",
+   "sp": "deer",
+   "name": "White Oak Creek WMA, youth gun deer either sex (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     48,
+     15
+    ]
+   ],
+   "note": "Last year: 48 applicants. 2026-27: 15 groups, roughly 1 in 3. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDE"
+  },
+  {
+   "id": "YDM-CCSNSU",
+   "sp": "deer",
+   "name": "Choke Canyon SP - North Shore Unit, youth gun deer management (Nov 21-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     521,
+     3
+    ]
+   ],
+   "note": "Last year: 521 applicants. 2026-27: 3 permits, roughly 1 in 174.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "id": "YDM-EMW",
+   "sp": "deer",
+   "name": "Elephant Mountain WMA, youth gun deer management (Nov 27-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     532,
+     5
+    ]
+   ],
+   "note": "Last year: 532 applicants. 2026-27: 5 permits, roughly 1 in 106.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "id": "YDM-GP",
+   "sp": "deer",
+   "name": "Granger PHL, youth gun deer management (Dec 29-30, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     467,
+     4
+    ]
+   ],
+   "note": "Last year: 467 applicants. 2026-27: 4 permits, roughly 1 in 117.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "id": "YDM-JDW",
+   "sp": "deer",
+   "name": "James Daughtrey WMA, youth gun deer management (Nov 21-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     629,
+     10
+    ]
+   ],
+   "note": "Last year: 629 applicants. 2026-27: 10 permits, roughly 1 in 63.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "id": "YDM-LPWACU",
+   "sp": "deer",
+   "name": "Las Palomas WMA - Arroyo Colorado Unit, youth gun deer management (Oct 31-Dec 30 (5 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     392,
+     20
+    ]
+   ],
+   "note": "Last year: 392 applicants. 2026-27: 20 permits, roughly 1 in 20.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "id": "YDM-MMW",
+   "sp": "deer",
+   "name": "Mason Mountain WMA, youth gun deer management (Oct 31-Nov 1, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     498,
+     15
+    ]
+   ],
+   "note": "Last year: 498 applicants. 2026-27: 15 permits, roughly 1 in 33.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "id": "YDM-PDCS",
+   "sp": "deer",
+   "name": "Palo Duro Canyon SP, youth gun deer management (Dec 4-5, Dec 6-7, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     322,
+     4
+    ]
+   ],
+   "note": "Last year: 322 applicants. 2026-27: 4 permits, roughly 1 in 80.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "id": "YDM-SDW",
+   "sp": "deer",
+   "name": "Sierra Diablo WMA, youth gun deer management (Dec 15-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     710,
+     1
+    ]
+   ],
+   "note": "Last year: 710 applicants. 2026-27: 1 permits, roughly 1 in 710.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "id": "YDM-YDW",
+   "sp": "deer",
+   "name": "Yoakum Dunes WMA, youth gun deer management (Dec 5-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     777,
+     1
+    ]
+   ],
+   "note": "Last year: 777 applicants. 2026-27: 1 permits, roughly 1 in 777.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=YDM"
+  },
+  {
+   "id": "GAE-RBNG",
+   "sp": "antelope",
+   "name": "Rita Blanca National Grasslands, pronghorn (Oct 3-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     8888,
+     8
+    ]
+   ],
+   "note": "Last year: 8,888 applicants. 2026-27: 8 permits, roughly 1 in 1111.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GAE"
+  },
+  {
+   "id": "PLP-CRC",
+   "sp": "antelope",
+   "name": "Canadian River Complex, private lands pronghorn (Oct 3-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2352,
+     4
+    ]
+   ],
+   "note": "Last year: 2,352 applicants. 2026-27: 4 permits, roughly 1 in 588.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLP"
+  },
+  {
+   "id": "PLP-LAHCR",
+   "sp": "antelope",
+   "name": "Lipscomb and Hemphill County Ranch, private lands pronghorn (Oct 17-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2166,
+     1
+    ]
+   ],
+   "note": "Last year: 2,166 applicants. 2026-27: 1 permits, roughly 1 in 2166.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLP"
+  },
+  {
+   "id": "PLP-LCR",
+   "sp": "antelope",
+   "name": "Lipscomb County Ranch, private lands pronghorn (Oct 6-7, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1772,
+     1
+    ]
+   ],
+   "note": "Last year: 1,772 applicants. 2026-27: 1 permits, roughly 1 in 1772.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLP"
+  },
+  {
+   "id": "NGE-AN",
+   "sp": "deer",
+   "name": "Aransas NWR, refuge gun deer either sex (Nov 7-11, Nov 21-25, Dec 5-9, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 300
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1106,
+     300
+    ]
+   ],
+   "note": "Last year: 1,106 applicants. 2026-27: 300 permits, roughly 1 in 4.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-BCN",
+   "sp": "deer",
+   "name": "Balcones Canyonlands NWR, refuge gun deer either sex (Nov 20-22, Dec 4-6, Dec 11-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 144
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2131,
+     144
+    ]
+   ],
+   "note": "Last year: 2,131 applicants. 2026-27: 144 permits, roughly 1 in 15.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-CLN",
+   "sp": "deer",
+   "name": "Caddo Lake NWR, refuge gun deer either sex (Nov 27-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     508,
+     10
+    ]
+   ],
+   "note": "Last year: 508 applicants. 2026-27: 10 permits, roughly 1 in 51.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-LAN",
+   "sp": "deer",
+   "name": "Laguna Atascosa NWR, refuge gun deer either sex (Nov 13-15, Nov 20-22, Dec 4-6, Jan 15-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 140
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     4176,
+     140
+    ]
+   ],
+   "note": "Last year: 4,176 applicants. 2026-27: 140 permits, roughly 1 in 30.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-LRGVNEL",
+   "sp": "deer",
+   "name": "Lower Rio Grande Valley NWR - East Lake, refuge gun deer either sex (Nov 5-Jan 10 (6 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 36
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2994,
+     36
+    ]
+   ],
+   "note": "Last year: 2,994 applicants. 2026-27: 36 permits, roughly 1 in 83.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-NRNDWU",
+   "sp": "deer",
+   "name": "Neches River NWR - Dead Water Unit, refuge gun deer either sex (Dec 4-6, Dec 11-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 16
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     483,
+     16
+    ]
+   ],
+   "note": "Last year: 483 applicants. 2026-27: 16 permits, roughly 1 in 30.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-NRNRPU",
+   "sp": "deer",
+   "name": "Neches River NWR - Rocky Point Unit, refuge gun deer either sex (Dec 4-6, Dec 11-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     299,
+     4
+    ]
+   ],
+   "note": "Last year: 299 applicants. 2026-27: 4 permits, roughly 1 in 75.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-NRNSBU",
+   "sp": "deer",
+   "name": "Neches River NWR - Sandy Bluff Unit, refuge gun deer either sex (Dec 4-6, Dec 11-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     342,
+     6
+    ]
+   ],
+   "note": "Last year: 342 applicants. 2026-27: 6 permits, roughly 1 in 57.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-NRNWBU",
+   "sp": "deer",
+   "name": "Neches River NWR - Walnut Branch Unit, refuge gun deer either sex (Dec 4-6, Dec 11-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     358,
+     8
+    ]
+   ],
+   "note": "Last year: 358 applicants. 2026-27: 8 permits, roughly 1 in 45.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-TRNBD",
+   "sp": "deer",
+   "name": "Trinity River NWR - Boars Den, refuge gun deer either sex (Nov 7-15, Nov 21-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 36
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     370,
+     36
+    ]
+   ],
+   "note": "Last year: 370 applicants. 2026-27: 36 groups, roughly 1 in 10. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-TRNB",
+   "sp": "deer",
+   "name": "Trinity River NWR - Brierwood, refuge gun deer either sex (Nov 7-15, Nov 21-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 32
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     289,
+     32
+    ]
+   ],
+   "note": "Last year: 289 applicants. 2026-27: 32 groups, roughly 1 in 9. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-TRNB2",
+   "sp": "deer",
+   "name": "Trinity River NWR - Butler, refuge gun deer either sex (Nov 7-15, Nov 21-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     217,
+     4
+    ]
+   ],
+   "note": "Last year: 217 applicants. 2026-27: 4 groups, roughly 1 in 54. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-TRNH",
+   "sp": "deer",
+   "name": "Trinity River NWR - Hirsch, refuge gun deer either sex (Nov 7-15, Nov 21-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 18
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     204,
+     18
+    ]
+   ],
+   "note": "Last year: 204 applicants. 2026-27: 18 groups, roughly 1 in 11. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-TRNM",
+   "sp": "deer",
+   "name": "Trinity River NWR - Mcguire, refuge gun deer either sex (Nov 7-15, Nov 21-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     210,
+     10
+    ]
+   ],
+   "note": "Last year: 210 applicants. 2026-27: 10 groups, roughly 1 in 21. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGE-TRNP",
+   "sp": "deer",
+   "name": "Trinity River NWR - Page, refuge gun deer either sex (Nov 7-15, Nov 21-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 36
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     309,
+     36
+    ]
+   ],
+   "note": "Last year: 309 applicants. 2026-27: 36 groups, roughly 1 in 9. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGE"
+  },
+  {
+   "id": "NGA-NRNDWU",
+   "sp": "deer",
+   "name": "Neches River NWR - Dead Water Unit, refuge gun deer antlerless/spike (Nov 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     617,
+     8
+    ]
+   ],
+   "note": "Last year: 617 applicants. 2026-27: 8 permits, roughly 1 in 77.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGA"
+  },
+  {
+   "id": "NGA-NRNRPU",
+   "sp": "deer",
+   "name": "Neches River NWR - Rocky Point Unit, refuge gun deer antlerless/spike (Nov 13-15, Nov 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     422,
+     4
+    ]
+   ],
+   "note": "Last year: 422 applicants. 2026-27: 4 permits, roughly 1 in 106.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGA"
+  },
+  {
+   "id": "NGA-NRNSBU",
+   "sp": "deer",
+   "name": "Neches River NWR - Sandy Bluff Unit, refuge gun deer antlerless/spike (Nov 13-15, Nov 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     465,
+     6
+    ]
+   ],
+   "note": "Last year: 465 applicants. 2026-27: 6 permits, roughly 1 in 78.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGA"
+  },
+  {
+   "id": "NGA-NRNWBU",
+   "sp": "deer",
+   "name": "Neches River NWR - Walnut Branch Unit, refuge gun deer antlerless/spike (Nov 13-15, Nov 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     467,
+     8
+    ]
+   ],
+   "note": "Last year: 467 applicants. 2026-27: 8 permits, roughly 1 in 58.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NGA"
+  },
+  {
+   "id": "NAD-AN",
+   "sp": "deer",
+   "name": "Aransas NWR, refuge archery deer (Oct 3-11, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 300
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     594,
+     300
+    ]
+   ],
+   "note": "Last year: 594 applicants. 2026-27: 300 permits, roughly 1 in 2.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-BLN",
+   "sp": "deer",
+   "name": "Buffalo Lake NWR, refuge archery deer (Oct 6-9, Oct 20-23, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     398,
+     8
+    ]
+   ],
+   "note": "Last year: 398 applicants. 2026-27: 8 permits, roughly 1 in 50.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-HN",
+   "sp": "deer",
+   "name": "Hagerman NWR, refuge archery deer (Nov 7-9, Nov 20-22, Dec 4-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 233
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1975,
+     233
+    ]
+   ],
+   "note": "Last year: 1,975 applicants. 2026-27: 233 permits, roughly 1 in 8.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-LAN",
+   "sp": "deer",
+   "name": "Laguna Atascosa NWR, refuge archery deer (Nov 6-10, Dec 11-15, Dec 18-22, Jan 8-12, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 800
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2352,
+     800
+    ]
+   ],
+   "note": "Last year: 2,352 applicants. 2026-27: 800 permits, roughly 1 in 3.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-LRGNS",
+   "sp": "deer",
+   "name": "Lower Rio Grande NWR - Schaleben, refuge archery deer (Nov 5-Jan 10 (6 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 48
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1681,
+     48
+    ]
+   ],
+   "note": "Last year: 1,681 applicants. 2026-27: 48 permits, roughly 1 in 35.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-LRGVNT",
+   "sp": "deer",
+   "name": "Lower Rio Grande Valley NWR - Teniente, refuge archery deer (Nov 5-Jan 10 (6 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 240
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2198,
+     240
+    ]
+   ],
+   "note": "Last year: 2,198 applicants. 2026-27: 240 permits, roughly 1 in 9.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-MN",
+   "sp": "deer",
+   "name": "Muleshoe NWR, refuge archery deer (Dec 8-11, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     823,
+     4
+    ]
+   ],
+   "note": "Last year: 823 applicants. 2026-27: 4 permits, roughly 1 in 206.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-NRNDWU",
+   "sp": "deer",
+   "name": "Neches River NWR - Dead Water Unit, refuge archery deer (Oct 16-Nov 5 (3 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 60
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     312,
+     60
+    ]
+   ],
+   "note": "Last year: 312 applicants. 2026-27: 60 permits, roughly 1 in 5.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-NRNRPU",
+   "sp": "deer",
+   "name": "Neches River NWR - Rocky Point Unit, refuge archery deer (Oct 16-Nov 5 (3 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 9
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     229,
+     9
+    ]
+   ],
+   "note": "Last year: 229 applicants. 2026-27: 9 permits, roughly 1 in 25.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-NRNSBU",
+   "sp": "deer",
+   "name": "Neches River NWR - Sandy Bluff Unit, refuge archery deer (Oct 16-Nov 5 (3 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 21
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     248,
+     21
+    ]
+   ],
+   "note": "Last year: 248 applicants. 2026-27: 21 permits, roughly 1 in 12.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-NRNWBU",
+   "sp": "deer",
+   "name": "Neches River NWR - Walnut Branch Unit, refuge archery deer (Oct 16-Nov 5 (3 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     237,
+     30
+    ]
+   ],
+   "note": "Last year: 237 applicants. 2026-27: 30 permits, roughly 1 in 8.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-TRNB",
+   "sp": "deer",
+   "name": "Trinity River NWR - Brierwood, refuge archery deer (Oct 3-25, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 26
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     247,
+     26
+    ]
+   ],
+   "note": "Last year: 247 applicants. 2026-27: 26 groups, roughly 1 in 10. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-TRNH",
+   "sp": "deer",
+   "name": "Trinity River NWR - Hirsch, refuge archery deer (Oct 3-25, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 18
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     201,
+     18
+    ]
+   ],
+   "note": "Last year: 201 applicants. 2026-27: 18 groups, roughly 1 in 11. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NAD-TRNM",
+   "sp": "deer",
+   "name": "Trinity River NWR - Mcguire, refuge archery deer (Oct 3-25, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     190,
+     12
+    ]
+   ],
+   "note": "Last year: 190 applicants. 2026-27: 12 groups, roughly 1 in 16. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NAD"
+  },
+  {
+   "id": "NYD-BCN",
+   "sp": "deer",
+   "name": "Balcones Canyonlands NWR, refuge youth deer (Nov 13-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 48
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     834,
+     48
+    ]
+   ],
+   "note": "Last year: 834 applicants. 2026-27: 48 permits, roughly 1 in 17.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NYD"
+  },
+  {
+   "id": "NYD-BLN",
+   "sp": "deer",
+   "name": "Buffalo Lake NWR, refuge youth deer (Nov 7-8, Dec 5-6, Jan 16-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     643,
+     3
+    ]
+   ],
+   "note": "Last year: 643 applicants. 2026-27: 3 permits, roughly 1 in 214.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NYD"
+  },
+  {
+   "id": "NYD-CLN",
+   "sp": "deer",
+   "name": "Caddo Lake NWR, refuge youth deer (Nov 5-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     387,
+     10
+    ]
+   ],
+   "note": "Last year: 387 applicants. 2026-27: 10 permits, roughly 1 in 39.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NYD"
+  },
+  {
+   "id": "NYD-LRGVNT",
+   "sp": "deer",
+   "name": "Lower Rio Grande Valley NWR - Teniente, refuge youth deer (Nov 20-22, Nov 27-29, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     687,
+     20
+    ]
+   ],
+   "note": "Last year: 687 applicants. 2026-27: 20 permits, roughly 1 in 34.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NYD"
+  },
+  {
+   "id": "NMD-TRNBD",
+   "sp": "deer",
+   "name": "Trinity River NWR - Boars Den, refuge muzzleloader deer (Jan 4-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 22
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     348,
+     22
+    ]
+   ],
+   "note": "Last year: 348 applicants. 2026-27: 22 groups, roughly 1 in 16. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NMD"
+  },
+  {
+   "id": "NMD-TRNB",
+   "sp": "deer",
+   "name": "Trinity River NWR - Brierwood, refuge muzzleloader deer (Jan 4-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 22
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     239,
+     22
+    ]
+   ],
+   "note": "Last year: 239 applicants. 2026-27: 22 groups, roughly 1 in 11. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NMD"
+  },
+  {
+   "id": "NMD-TRNB2",
+   "sp": "deer",
+   "name": "Trinity River NWR - Butler, refuge muzzleloader deer (Jan 4-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     256,
+     2
+    ]
+   ],
+   "note": "Last year: 256 applicants. 2026-27: 2 groups, roughly 1 in 128. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NMD"
+  },
+  {
+   "id": "NMD-TRNH",
+   "sp": "deer",
+   "name": "Trinity River NWR - Hirsch, refuge muzzleloader deer (Jan 4-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 14
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     172,
+     14
+    ]
+   ],
+   "note": "Last year: 172 applicants. 2026-27: 14 groups, roughly 1 in 12. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NMD"
+  },
+  {
+   "id": "NMD-TRNM",
+   "sp": "deer",
+   "name": "Trinity River NWR - Mcguire, refuge muzzleloader deer (Jan 4-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     196,
+     10
+    ]
+   ],
+   "note": "Last year: 196 applicants. 2026-27: 10 groups, roughly 1 in 20. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NMD"
+  },
+  {
+   "id": "NMD-TRNP",
+   "sp": "deer",
+   "name": "Trinity River NWR - Page, refuge muzzleloader deer (Jan 4-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     225,
+     20
+    ]
+   ],
+   "note": "Last year: 225 applicants. 2026-27: 20 groups, roughly 1 in 11. Groups apply together, so the odds per person are a rough guide.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=NMD"
+  },
+  {
+   "id": "PLE-BCTNC",
+   "sp": "deer",
+   "name": "Bandera County - The Nature Conservancy, private lands deer either sex (Nov 9-11, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1465,
+     3
+    ]
+   ],
+   "note": "Last year: 1,465 applicants. 2026-27: 3 permits, roughly 1 in 488.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLE"
+  },
+  {
+   "id": "PLE-CCRTNC",
+   "sp": "deer",
+   "name": "Comal County Ranch - The Nature Conservancy, private lands deer either sex (Nov 12-14, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     813,
+     2
+    ]
+   ],
+   "note": "Last year: 813 applicants. 2026-27: 2 permits, roughly 1 in 406.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLE"
+  },
+  {
+   "id": "PLE-DCR",
+   "sp": "deer",
+   "name": "DeWitt County Ranch, private lands deer either sex (Oct 30-Nov 1, Nov 20-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     604,
+     4
+    ]
+   ],
+   "note": "Last year: 604 applicants. 2026-27: 4 permits, roughly 1 in 151.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLE"
+  },
+  {
+   "id": "PLE-LSCR",
+   "sp": "deer",
+   "name": "La Salle County Ranch, private lands deer either sex (Dec 8-10, Dec 15-17, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     754,
+     2
+    ]
+   ],
+   "note": "Last year: 754 applicants. 2026-27: 2 permits, roughly 1 in 377.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLE"
+  },
+  {
+   "id": "PLE-LCR",
+   "sp": "deer",
+   "name": "Lipscomb County Ranch, private lands deer either sex (Nov 14-22, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1082,
+     2
+    ]
+   ],
+   "note": "Last year: 1,082 applicants. 2026-27: 2 permits, roughly 1 in 541.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLE"
+  },
+  {
+   "id": "PLE-PCR",
+   "sp": "deer",
+   "name": "Pecos County Ranch, private lands deer either sex (Nov 2-4, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1540,
+     4
+    ]
+   ],
+   "note": "Last year: 1,540 applicants. 2026-27: 4 permits, roughly 1 in 385.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLE"
+  },
+  {
+   "id": "PLE-TCR",
+   "sp": "deer",
+   "name": "Travis County Ranch, private lands deer either sex (Nov 9-11, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1098,
+     6
+    ]
+   ],
+   "note": "Last year: 1,098 applicants. 2026-27: 6 permits, roughly 1 in 183.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLE"
+  },
+  {
+   "id": "PLA-BCTNC",
+   "sp": "deer",
+   "name": "Bandera County - The Nature Conservancy, private lands deer antlerless/spike (Nov 21-23, Jan 4-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     897,
+     6
+    ]
+   ],
+   "note": "Last year: 897 applicants. 2026-27: 6 permits, roughly 1 in 150.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLA"
+  },
+  {
+   "id": "PLA-CCRTNC",
+   "sp": "deer",
+   "name": "Comal County Ranch - The Nature Conservancy, private lands deer antlerless/spike (Nov 18-20, Nov 30-Dec 2, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     329,
+     4
+    ]
+   ],
+   "note": "Last year: 329 applicants. 2026-27: 4 permits, roughly 1 in 82.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLA"
+  },
+  {
+   "id": "PLA-DCR",
+   "sp": "deer",
+   "name": "DeWitt County Ranch, private lands deer antlerless/spike (Nov 6-8, Nov 13-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     224,
+     8
+    ]
+   ],
+   "note": "Last year: 224 applicants. 2026-27: 8 permits, roughly 1 in 28.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLA"
+  },
+  {
+   "id": "PLA-TCR",
+   "sp": "deer",
+   "name": "Travis County Ranch, private lands deer antlerless/spike (Nov 12-Dec 12 (7 hunts), 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 42
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     667,
+     42
+    ]
+   ],
+   "note": "Last year: 667 applicants. 2026-27: 42 permits, roughly 1 in 16.",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=PLA"
   }
  ]
 }

@@ -1,0 +1,230 @@
+cat	area	dates	permits	last_year_applicants	last_year_success
+GDE	Abilene SP	Dec 8-10	8	1201	62
+GDE	Alazan Bayou WMA	Nov 11-15	8	622	
+GDE	Brazos Bend SP	Nov 17-19	30	2382	86
+GDE	Chaparral WMA	Dec 14-18	20	6285	71
+GDE	Choke Canyon SP - North Shore Unit	Jan 5-8	3 groups	1095	
+GDE	Enchanted Rock SNA	Nov 3-6	25	3824	69
+GDE	Fort Boggy SP	Nov 30-Dec 4	5	447	40
+GDE	Gene Howe WMA	Nov 9-13	8	1449	80
+GDE	Government Canyon SNA	Dec 1-3, Jan 5-7, Jan 12-14	24	1995	51
+GDE	Guadalupe River SP	Jan 12-14	8	4896	87
+GDE	Gus Engeling WMA	Nov 9-13	35	1375	26
+GDE	Honey Creek SNA	Jan 12-14	5	2894	100
+GDE	Huntsville SP	Jan 12-14	6	1519	50
+GDE	Inks Lake/Longhorn Caverns SP	Jan 5-7	7	3239	50
+GDE	James Daughtrey WMA	Jan 5-8	10	2153	
+GDE	Lake Mineral Wells SP	Dec 9-11	8	1911	50
+GDE	Las Palomas WMA - Arroyo Colorado Unit	Jan 8-10	4	682	
+GDE	Mason Mountain WMA	Nov 17-20	8	1576	
+GDE	Matador WMA	Nov 16-20, Dec 7-11	16	2634	58
+GDE	Matagorda Island WMA	Nov 16-18, Nov 30-Dec 2	40	1240	72
+GDE	Old Sabine Bottom WMA	Nov 7-9	25	520	
+GDE	Pat Mayse WMA	Nov 14-16, Nov 21-23, Dec 5-7	60	743	13
+GDE	Pedernales Falls SP Annex	Dec 15-17, Jan 19-21	6	1454	20
+GDE	Powderhorn WMA	Dec 7-10	16	5148	91
+GDE	Richland Creek WMA - South Unit	Nov 2-6	15	1192	
+GDE	San Angelo SP	Dec 1-3	20	2800	
+GDE	Seminole Canyon SP / HS	Nov 30-Dec 4	8	1223	
+GDE	Village Creek SP	Jan 11-13	8	719	
+GDE	White Oak Creek WMA	Nov 7-9, Nov 16-18	30 groups	590	
+GDA	Atlanta SP	Dec 28-30	10	364	80
+GDA	Bastrop SP	Jan 3-5	16	1757	45
+GDA	Brazos Bend SP	Dec 15-17	30	1379	96
+GDA	Colorado Bend SP	Nov 17-19, Dec 15-17	50	2509	40
+GDA	Cooper WMA	Nov 28-30	10 groups	514	35
+GDA	Copper Breaks SP	Dec 4-6, Dec 18-20	6 groups	491	80
+GDA	Devil's Sinkhole SNA	Jan 8-10	4	1920	
+GDA	Dinosaur Valley SP	Dec 7-10	10	661	50
+GDA	Enchanted Rock SNA	Dec 1-4, Jan 26-29	50	2196	50
+GDA	Gene Howe WMA	Dec 7-9	4	308	66
+GDA	Gus Engeling WMA	Dec 1-3, Dec 8-10, Dec 15-17	150	578	23
+GDA	Hill Country SNA	Nov 9-11, Dec 7-9, Jan 19-21	36	1421	39
+GDA	Inks Lake/Longhorn Caverns SP	Jan 12-14, Jan 19-21	14	1907	86
+GDA	Lake Brownwood SP	Jan 4-6, Jan 6-8	8	671	70
+GDA	Lake Somerville SP - Birch Creek Unit	Dec 2-4, Jan 6-8	12	952	86
+GDA	Lake Somerville SP - Nails Creek Unit	Jan 13-15	4	1130	100
+GDA	Lake Whitney SP	Dec 7-9, Dec 9-11, Jan 20-22	30	556	
+GDA	Lost Maples SNA	Jan 5-7	5	1175	60
+GDA	Nannie Stringfellow WMA	Dec 8-10	17	658	43
+GDA	Post Oak Ridge State Park	Nov 6-8	9	1697	50
+GDA	Richland Creek WMA - Carl Frentress Unit	Oct 13-15, Oct 20-22	20	568	
+GDA	Richland Creek WMA - South Unit	Oct 13-15, Oct 20-22	50	518	
+GDA	San Angelo SP	Nov 3-5	20	1410	
+GDA	Seminole Canyon SP / HS	Jan 4-8	8	895	
+GDA	South Llano River SP	Oct 20-22, Nov 3-5, Dec 15-17	30	4200	88
+GDM	Choke Canyon SP - North Shore Unit	Dec 1-3, Dec 8-10	6	985	
+GDM	Choke Canyon SP - South Shore Unit	Dec 1-3	2	626	
+GDM	Choke Canyon SP - Calliham Unit	Jan 5-8	3	881	
+GDM	Devils River SNA - Del Norte Unit	Dec 4-7	10	2167	70
+GDM	Elephant Mountain WMA	Nov 18-20, Jan 13-15	2	1477	
+GDM	James Daughtrey WMA	Dec 1-3, Dec 8-10	20	1459	
+GDM	Kerr WMA	Dec 15-18	20	3501	74
+GDM	Mason Mountain WMA	Nov 3-6, Jan 5-8	30	981	
+GDM	Stephen F. Austin SP	Nov 30-Dec 3, Jan 4-7	14	1481	61
+MDG	Big Bend Ranch SP	Dec 14-17	12	7093	16
+MDG	Black Gap WMA	Dec 28-31	8	6138	
+MDG	Caprock Canyons SP	Dec 15-18	8	5556	
+MDG	Elephant Mountain WMA	Jan 5-8	4	4680	
+MDG	Gene Howe WMA	Nov 21-25	1	2766	100
+MDG	Matador WMA	Dec 14-18	8	6962	20
+MDG	Sierra Diablo WMA	Jan 5-8	2	5972	
+MDG	Yoakum Dunes WMA	Dec 7-11	1	3917	100
+ADE	Abilene SP	Nov 30-Dec 3	8	761	10
+ADE	Chaparral WMA	Dec 1-4, Dec 8-11	30	2980	28
+ADE	Choke Canyon SP - North Shore Unit	Dec 15-18	3 groups	1067	
+ADE	Colorado Bend SP	Oct 20-22	25	2133	83
+ADE	Copper Breaks SP	Nov 13-15	3 groups	416	
+ADE	Enchanted Rock SNA	Oct 13-16	20	1996	25
+ADE	Fort Boggy SP	Nov 16-20	5	300	
+ADE	Garner SP	Jan 2-4, Jan 5-7	8	2374	14
+ADE	Gene Howe WMA	Oct 26-30	3	490	25
+ADE	Government Canyon SNA	Nov 17-19	8	943	18
+ADE	Gus Engeling WMA	Oct 26-30	50	894	13
+ADE	James Daughtrey WMA	Dec 15-18	10	1409	
+ADE	Lake Brownwood SP	Dec 7-9	5	717	60
+ADE	Lake Mineral Wells SP	Dec 7-9	7	1178	33
+ADE	Las Palomas WMA - Arroyo Colorado Unit	Dec 11-15	4	517	25
+ADE	Matador WMA	Oct 19-23	15	875	15
+ADE	Muse WMA	Oct 19-23	8	544	25
+ADE	Nannie Stringfellow WMA	Nov 30-Dec 4	20	506	34
+ADE	Palo Duro Canyon SP	Dec 7-9	3	697	
+ADE	Potter County - Cross Bar Mgt. Area	Dec 5-Jan 3 (6 hunts)	42	357	
+ADE	Richland Creek WMA - Carl Frentress Unit	Oct 5-9	15	681	
+ADE	Roger Fawcett WMA	Oct 19-23	12	965	
+AMD	Big Bend Ranch SP	Oct 5-8	12	2093	
+AMD	Black Gap WMA	Nov 16-19, Dec 1-4	16 groups	2243	
+AMD	Elephant Mountain WMA	Nov 3-6	6	1636	
+AMD	Matador WMA	Oct 26-30	4	2276	
+AMD	Potter County - Cross Bar Mgt. Area	Nov 15-Dec 4 (4 hunts)	28	1405	
+YDA	Brazos Bend SP	Oct 24-25	15	513	
+YDA	Chaparral WMA	Nov 14-15, Nov 21-22	30	438	61
+YDA	Choke Canyon SP - North Shore Unit	Nov 7-8, Nov 14-15	6	159	
+YDA	Cooper Lake State Park	Jan 9-10	11	263	
+YDA	Gene Howe WMA	Dec 5-6	2	36	
+YDA	Granger PHL	Jan 1-3	10	125	
+YDA	Gus Engeling WMA	Oct 31-Nov 1	50	150	30
+YDA	James Daughtrey WMA	Nov 7-8, Nov 14-15	20	252	
+YDA	Justin Hurst WMA	Oct 17-18	22	272	52
+YDA	Lake McClellan Recreation Area	Dec 11-13	2	90	100
+YDA	Muse WMA	Nov 21-22, Dec 12-13, Jan 9-10	24	119	25
+YDA	Nannie Stringfellow WMA	Oct 17-18	17	170	
+YDA	Palo Duro Canyon SP	Dec 5-6, Dec 12-13	4	175	50
+YDA	Paul & Toni Fox Burns WMA	Nov 21-22, Dec 12-13, Jan 9-10	18	102	66
+YDA	Possum Kingdom SP	Dec 5-6, Dec 12-13	12	290	84
+YDA	Ray Roberts Lake State Park - Isle du Bois	Jan 16-17	10	212	
+YDA	Roger Fawcett WMA	Nov 21-22, Dec 5-6	24	348	34
+YDA	San Angelo SP	Oct 23-25	20	593	
+YDE	Abilene SP	Dec 5-6	8	153	66
+YDE	Alazan Bayou WMA	Nov 21-23	8	58	
+YDE	Atlanta SP	Jan 16-18	10	59	25
+YDE	Bastrop SP	Jan 1-3	16	272	44
+YDE	Big Bend Ranch SP	Nov 22-25	12	311	54
+YDE	Caprock Canyons SP	Dec 19-23	8	281	
+YDE	Chaparral WMA	Dec 27-30	15	827	46
+YDE	Choke Canyon SP - North Shore Unit	Dec 27-30	3	120	
+YDE	Colorado Bend SP	Nov 6-8, Dec 4-6	50	366	44
+YDE	Cooper WMA	Nov 7-8	10 groups	86	83
+YDE	Devil's Sinkhole SNA	Nov 21-23	4	255	100
+YDE	Devils River SNA - Dan Allen Hughes	Nov 20-23	10	331	92
+YDE	E.O. Siecke State Forest	Oct 31-Nov 1	7	70	42
+YDE	Enchanted Rock SNA	Dec 19-21	10	373	50
+YDE	Garner SP	Dec 27-29	8	302	27
+YDE	Gene Howe WMA	Nov 14-15	1	66	
+YDE	Government Canyon SNA	Dec 4-6	7	80	25
+YDE	Guadalupe River SP	Nov 21-23	8	331	75
+YDE	Gus Engeling WMA	Nov 21-23	40	175	20
+YDE	Hill Country SNA	Nov 23-25, Dec 21-23	24	120	33
+YDE	Honey Creek SNA	Nov 21-23	5	100	66
+YDE	Huntsville SP	Dec 5-6	6	141	20
+YDE	I.D. Fairchild State Forest	Oct 31-Nov 1	12	78	75
+YDE	Inks Lake/Longhorn Caverns SP	Dec 4-6	7	178	71
+YDE	James Daughtrey WMA	Dec 27-30	10	261	
+YDE	John Henry Kirby State Forest	Oct 31-Nov 1	6	57	75
+YDE	Justin Hurst WMA	Oct 3-4	15	174	47
+YDE	Kerr WMA	Nov 23-25	10	250	77
+YDE	Lake Brownwood SP	Dec 4-6	6	117	60
+YDE	Lake McClellan Recreation Area	Dec 11-13	6	104	100
+YDE	Lake Mineral Wells SP	Dec 5-6	8	200	83
+YDE	Lake Somerville SP - Nails Creek Unit	Dec 5-6, Jan 9-10	12	187	63
+YDE	Masterson State Forest	Oct 31-Nov 1	5	37	80
+YDE	Matagorda Island WMA	Dec 19-21, Dec 28-30	24	86	58
+YDE	Nannie Stringfellow WMA	Oct 3-4	17	83	62
+YDE	Old Sabine Bottom WMA	Oct 31-Nov 1	25	53	
+YDE	Pedernales Falls SP	Nov 22-24	12	185	58
+YDE	Powderhorn State Park	Nov 21-23, Jan 2-3	8	461	75
+YDE	Powderhorn WMA	Nov 21-23, Jan 2-3	32	807	54
+YDE	Richland Creek WMA - Carl Frentress Unit	Oct 31-Nov 1	15	108	
+YDE	Richland Creek WMA - South Unit	Oct 31-Nov 1	25	152	
+YDE	San Angelo SP	Nov 20-22	20	229	
+YDE	South Llano River SP	Nov 23-25, Dec 28-30	20	576	73
+YDE	Taylor Lakes, Playa Lakes WMA	Nov 27-29	1	13	100
+YDE	Village Creek SP	Jan 9-10	8	19	50
+YDE	White Oak Creek WMA	Oct 31-Nov 1	15 groups	48	
+YDM	Choke Canyon SP - North Shore Unit	Nov 21-22	3	521	
+YDM	Elephant Mountain WMA	Nov 27-29	5	532	
+YDM	Granger PHL	Dec 29-30	4	467	
+YDM	James Daughtrey WMA	Nov 21-22	10	629	
+YDM	Las Palomas WMA - Arroyo Colorado Unit	Oct 31-Dec 30 (5 hunts)	20	392	27
+YDM	Mason Mountain WMA	Oct 31-Nov 1	15	498	
+YDM	Palo Duro Canyon SP	Dec 4-5, Dec 6-7	4	322	66
+YDM	Sierra Diablo WMA	Dec 15-18	1	710	
+YDM	Yoakum Dunes WMA	Dec 5-6	1	777	100
+GAE	Rita Blanca National Grasslands	Oct 3-18	8	8888	
+PLP	Canadian River Complex	Oct 3-15	4	2352	
+PLP	Lipscomb and Hemphill County Ranch	Oct 17-18	1	2166	
+PLP	Lipscomb County Ranch	Oct 6-7	1	1772	
+NGE	Aransas NWR	Nov 7-11, Nov 21-25, Dec 5-9	300	1106	
+NGE	Balcones Canyonlands NWR	Nov 20-22, Dec 4-6, Dec 11-13	144	2131	
+NGE	Caddo Lake NWR	Nov 27-29	10	508	
+NGE	Laguna Atascosa NWR	Nov 13-15, Nov 20-22, Dec 4-6, Jan 15-17	140	4176	
+NGE	Lower Rio Grande Valley NWR - East Lake	Nov 5-Jan 10 (6 hunts)	36	2994	
+NGE	Neches River NWR - Dead Water Unit	Dec 4-6, Dec 11-13	16	483	
+NGE	Neches River NWR - Rocky Point Unit	Dec 4-6, Dec 11-13	4	299	
+NGE	Neches River NWR - Sandy Bluff Unit	Dec 4-6, Dec 11-13	6	342	
+NGE	Neches River NWR - Walnut Branch Unit	Dec 4-6, Dec 11-13	8	358	
+NGE	Trinity River NWR - Boars Den	Nov 7-15, Nov 21-29	36 groups	370	
+NGE	Trinity River NWR - Brierwood	Nov 7-15, Nov 21-29	32 groups	289	
+NGE	Trinity River NWR - Butler	Nov 7-15, Nov 21-29	4 groups	217	
+NGE	Trinity River NWR - Hirsch	Nov 7-15, Nov 21-29	18 groups	204	
+NGE	Trinity River NWR - Mcguire	Nov 7-15, Nov 21-29	10 groups	210	
+NGE	Trinity River NWR - Page	Nov 7-15, Nov 21-29	36 groups	309	
+NGA	Neches River NWR - Dead Water Unit	Nov 20-22	8	617	
+NGA	Neches River NWR - Rocky Point Unit	Nov 13-15, Nov 20-22	4	422	
+NGA	Neches River NWR - Sandy Bluff Unit	Nov 13-15, Nov 20-22	6	465	
+NGA	Neches River NWR - Walnut Branch Unit	Nov 13-15, Nov 20-22	8	467	
+NAD	Aransas NWR	Oct 3-11	300	594	
+NAD	Buffalo Lake NWR	Oct 6-9, Oct 20-23	8	398	
+NAD	Hagerman NWR	Nov 7-9, Nov 20-22, Dec 4-6	233	1975	
+NAD	Laguna Atascosa NWR	Nov 6-10, Dec 11-15, Dec 18-22, Jan 8-12	800	2352	
+NAD	Lower Rio Grande NWR - Schaleben	Nov 5-Jan 10 (6 hunts)	48	1681	
+NAD	Lower Rio Grande Valley NWR - Teniente	Nov 5-Jan 10 (6 hunts)	240	2198	
+NAD	Muleshoe NWR	Dec 8-11	4	823	
+NAD	Neches River NWR - Dead Water Unit	Oct 16-Nov 5 (3 hunts)	60	312	
+NAD	Neches River NWR - Rocky Point Unit	Oct 16-Nov 5 (3 hunts)	9	229	
+NAD	Neches River NWR - Sandy Bluff Unit	Oct 16-Nov 5 (3 hunts)	21	248	
+NAD	Neches River NWR - Walnut Branch Unit	Oct 16-Nov 5 (3 hunts)	30	237	
+NAD	Trinity River NWR - Brierwood	Oct 3-25	26 groups	247	
+NAD	Trinity River NWR - Hirsch	Oct 3-25	18 groups	201	
+NAD	Trinity River NWR - Mcguire	Oct 3-25	12 groups	190	
+NYD	Balcones Canyonlands NWR	Nov 13-15	48	834	
+NYD	Buffalo Lake NWR	Nov 7-8, Dec 5-6, Jan 16-17	3	643	
+NYD	Caddo Lake NWR	Nov 5-8	10	387	
+NYD	Lower Rio Grande Valley NWR - Teniente	Nov 20-22, Nov 27-29	20	687	
+NMD	Trinity River NWR - Boars Den	Jan 4-17	22 groups	348	
+NMD	Trinity River NWR - Brierwood	Jan 4-17	22 groups	239	
+NMD	Trinity River NWR - Butler	Jan 4-17	2 groups	256	
+NMD	Trinity River NWR - Hirsch	Jan 4-17	14 groups	172	
+NMD	Trinity River NWR - Mcguire	Jan 4-17	10 groups	196	
+NMD	Trinity River NWR - Page	Jan 4-17	20 groups	225	
+PLE	Bandera County - The Nature Conservancy	Nov 9-11	3	1465	
+PLE	Comal County Ranch - The Nature Conservancy	Nov 12-14	2	813	
+PLE	DeWitt County Ranch	Oct 30-Nov 1, Nov 20-22	4	604	
+PLE	La Salle County Ranch	Dec 8-10, Dec 15-17	2	754	
+PLE	Lipscomb County Ranch	Nov 14-22	2	1082	
+PLE	Pecos County Ranch	Nov 2-4	4	1540	
+PLE	Travis County Ranch	Nov 9-11	6	1098	
+PLA	Bandera County - The Nature Conservancy	Nov 21-23, Jan 4-6	6	897	
+PLA	Comal County Ranch - The Nature Conservancy	Nov 18-20, Nov 30-Dec 2	4	329	
+PLA	DeWitt County Ranch	Nov 6-8, Nov 13-15	8	224	
+PLA	Travis County Ranch	Nov 12-Dec 12 (7 hunts)	42	667	

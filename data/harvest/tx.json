@@ -1,0 +1,650 @@
+{
+"state": "TX",
+"year": 2025,
+"survey": "TPWD Drawn Hunts 'last year' success rate by area",
+"sources": [
+{
+"label": "TPWD Drawn Hunts categories",
+"url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-categories.phtml"
+}
+],
+"checked": "2026-11-29",
+"hunts": {
+"GDE-AS": {
+"s": 62.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-BBS": {
+"s": 86.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-CW": {
+"s": 71.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-ERS": {
+"s": 69.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-FBS": {
+"s": 40.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-GHW": {
+"s": 80.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-GCS": {
+"s": 51.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-GRS": {
+"s": 87.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-GEW": {
+"s": 26.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-HCS": {
+"s": 100.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-HS": {
+"s": 50.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-ILLCS": {
+"s": 50.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-LMWS": {
+"s": 50.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-MW": {
+"s": 58.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-MIW": {
+"s": 72.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-PMW": {
+"s": 13.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-PFSA": {
+"s": 20.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDE-PW": {
+"s": 91.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-AS": {
+"s": 80.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-BS": {
+"s": 45.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-BBS": {
+"s": 96.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-CBS": {
+"s": 40.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-CW": {
+"s": 35.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-CBS2": {
+"s": 80.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-DVS": {
+"s": 50.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-ERS": {
+"s": 50.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-GHW": {
+"s": 66.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-GEW": {
+"s": 23.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-HCS": {
+"s": 39.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-ILLCS": {
+"s": 86.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-LBS": {
+"s": 70.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-LSSBCU": {
+"s": 86.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-LSSNCU": {
+"s": 100.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-LMS": {
+"s": 60.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-NSW": {
+"s": 43.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-PORSP": {
+"s": 50.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDA-SLRS": {
+"s": 88.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDM-DRSDNU": {
+"s": 70.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDM-KW": {
+"s": 74.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"GDM-SFAS": {
+"s": 61.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"MDG-BBRS": {
+"s": 16.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"MDG-GHW": {
+"s": 100.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"MDG-MW": {
+"s": 20.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"MDG-YDW": {
+"s": 100.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-AS": {
+"s": 10.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-CW": {
+"s": 28.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-CBS": {
+"s": 83.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-ERS": {
+"s": 25.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-GS": {
+"s": 14.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-GHW": {
+"s": 25.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-GCS": {
+"s": 18.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-GEW": {
+"s": 13.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-LBS": {
+"s": 60.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-LMWS": {
+"s": 33.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-LPWACU": {
+"s": 25.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-MW": {
+"s": 15.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-MW2": {
+"s": 25.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"ADE-NSW": {
+"s": 34.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDA-CW": {
+"s": 61.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDA-GEW": {
+"s": 30.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDA-JHW": {
+"s": 52.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDA-LMRA": {
+"s": 100.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDA-MW": {
+"s": 25.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDA-PDCS": {
+"s": 50.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDA-PTFBW": {
+"s": 66.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDA-PKS": {
+"s": 84.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDA-RFW": {
+"s": 34.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-AS": {
+"s": 66.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-AS2": {
+"s": 25.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-BS": {
+"s": 44.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-BBRS": {
+"s": 54.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-CW": {
+"s": 46.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-CBS": {
+"s": 44.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-CW2": {
+"s": 83.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-DSS": {
+"s": 100.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-DRSDAH": {
+"s": 92.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-ESSF": {
+"s": 42.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-ERS": {
+"s": 50.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-GS": {
+"s": 27.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-GCS": {
+"s": 25.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-GRS": {
+"s": 75.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-GEW": {
+"s": 20.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-HCS": {
+"s": 33.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-HCS2": {
+"s": 66.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-HS": {
+"s": 20.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-IFSF": {
+"s": 75.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-ILLCS": {
+"s": 71.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-JHKSF": {
+"s": 75.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-JHW": {
+"s": 47.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-KW": {
+"s": 77.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-LBS": {
+"s": 60.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-LMRA": {
+"s": 100.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-LMWS": {
+"s": 83.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-LSSNCU": {
+"s": 63.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-MSF": {
+"s": 80.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-MIW": {
+"s": 58.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-NSW": {
+"s": 62.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-PFS": {
+"s": 58.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-PSP": {
+"s": 75.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-PW": {
+"s": 54.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-SLRS": {
+"s": 73.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-TLPLW": {
+"s": 100.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDE-VCS": {
+"s": 50.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDM-LPWACU": {
+"s": 27.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDM-PDCS": {
+"s": 66.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+},
+"YDM-YDW": {
+"s": 100.0,
+"h": null,
+"k": null,
+"lbl": "last year, per TPWD"
+}
+}
+}
