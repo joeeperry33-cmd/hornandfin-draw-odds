@@ -1,0 +1,16 @@
+{
+ "season": "2025",
+ "total": 131226,
+ "bucks": 62876,
+ "hunters": 201802,
+ "hunters_label": "hunters afield (estimate)",
+ "success": 44,
+ "success_label": "of resident license buyers checked in a deer",
+ "note": "Fourth-highest harvest on record. Nonresident license success: 38%.",
+ "sources": [
+  {
+   "name": "Indiana DNR 2025 deer summary report",
+   "url": "https://www.in.gov/dnr/fish-and-wildlife/files/fw-deer-summary-report-2025.pdf"
+  }
+ ]
+}
