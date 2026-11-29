@@ -1,0 +1,29 @@
+{
+ "state": "AR",
+ "year": 2024,
+ "survey": "2024 Arkansas elk harvest (AGFC, via KTLO)",
+ "sources": [
+  {
+   "label": "Twenty elk harvested during 2024 hunting season (KTLO, AGFC figures)",
+   "url": "https://www.ktlo.com/?p=935244"
+  }
+ ],
+ "about": "Public-land elk harvest, all hunts combined.",
+ "checked": "2026-11-28",
+ "hunts": {
+  "ELK-ONLINE": {
+   "s": 33.3,
+   "h": 18,
+   "k": 6,
+   "few": true,
+   "note": "statewide public land, 2024: 6 elk taken on 18 permits (14 more taken on private land)"
+  },
+  "ELK-ONSITE": {
+   "s": 33.3,
+   "h": 18,
+   "k": 6,
+   "few": true,
+   "note": "statewide public land, 2024: 6 elk taken on 18 permits (14 more taken on private land)"
+  }
+ }
+}

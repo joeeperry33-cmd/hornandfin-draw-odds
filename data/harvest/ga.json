@@ -1,0 +1,85 @@
+{
+ "state": "GA",
+ "year": 2024,
+ "survey": "Georgia Alligator Hunting Season Summary 2024 (Georgia DNR)",
+ "sources": [
+  {
+   "label": "Georgia DNR alligator hunting season report 2024",
+   "url": "https://gadnrle.org/sites/default/files/wrd/pdf/game-management/ALLIGATOR%20HUNTING%20SEASON%20REPORT%202024.pdf"
+  }
+ ],
+ "about": "Georgia prints harvest by zone but not permits by zone, so success is statewide.",
+ "checked": "2026-11-28",
+ "hunts": {
+  "Zone 01": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits; 29 taken in this zone"
+  },
+  "Zone 01A": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits"
+  },
+  "Zone 02": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits; 111 taken in this zone"
+  },
+  "Zone 03": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits; 16 taken in this zone"
+  },
+  "Zone 04": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits; 18 taken in this zone"
+  },
+  "Zone 05": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits; 25 taken in this zone"
+  },
+  "Zone 06": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits; 30 taken in this zone"
+  },
+  "Zone 07": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits; 67 taken in this zone"
+  },
+  "Zone 08": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits; 80 taken in this zone"
+  },
+  "Zone 09": {
+   "s": 39.6,
+   "h": 1030,
+   "k": 408,
+   "few": false,
+   "note": "statewide 2024: 408 alligators taken on 1,030 permits; 32 taken in this zone"
+  }
+ }
+}
