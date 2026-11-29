@@ -1,0 +1,15 @@
+{
+ "season": "2025",
+ "total": 9187,
+ "hunters": 30314,
+ "hunters_label": "draw-tag deer hunters",
+ "success": 30,
+ "success_label": "took a deer",
+ "note": "Every draw deer hunt in our draw odds tool added together. Open the draw odds tool for hunt-by-hunt success.",
+ "sources": [
+  {
+   "name": "NMDGF 2025-2026 Deer Harvest Report",
+   "url": "https://wildlife.dgf.nm.gov/download/2025-2026-deer-harvest-report/?wpdmdl=55156&refresh=6b09f476050a21795814518"
+  }
+ ]
+}

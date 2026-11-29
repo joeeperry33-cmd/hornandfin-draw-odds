@@ -1,0 +1,15 @@
+{
+ "season": "2025",
+ "total": 5409,
+ "hunters": 11835,
+ "hunters_label": "draw-tag deer hunters",
+ "success": 46,
+ "success_label": "took a deer",
+ "note": "Every draw deer hunt in our draw odds tool added together. Open the draw odds tool for hunt-by-hunt success.",
+ "sources": [
+  {
+   "name": "NDOW 2025 Mule Deer Harvest by Unit Group",
+   "url": "https://www.ndow.org/wp-content/uploads/2026/03/2025-Mule-Deer-Harvest-by-Unit-Group.pdf"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "season": "2025",
+ "total": 9557,
+ "hunters": 27173,
+ "hunters_label": "draw-tag deer hunters",
+ "success": 35,
+ "success_label": "took a deer",
+ "note": "Every draw deer hunt in our draw odds tool added together (over-the-counter archery hunts are not included). Open the draw odds tool for hunt-by-hunt success.",
+ "sources": [
+  {
+   "name": "AZGFD 2025 Deer Harvest Summary",
+   "url": "https://www.azgfd.com/wp-content/uploads/2026/03/20153150/2025-AZ-Deer-Harvest-Summary.pdf"
+  }
+ ]
+}
