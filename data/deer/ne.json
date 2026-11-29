@@ -1,18 +1,20 @@
 {
  "season": "2024",
- "hunters": 81700,
- "hunters_label": "deer permit holders (about)",
+ "total": 39324,
+ "bucks": 26664,
+ "hunters": 113704,
+ "hunters_label": "deer permits sold",
  "success": 39.6,
  "success_label": "hunters who took a deer",
- "note": "From check station and permit records: 38.6% of residents and 45.2% of nonresidents took a deer. In the November firearm season, 40% of permits filled.",
+ "note": "White-tailed deer: 21,415 bucks and 11,930 antlerless. Mule deer: 5,249 bucks and 730 antlerless. The lowest total since 1993. Residents 38.6% and nonresidents 45.2% took a deer.",
  "sources": [
+  {
+   "name": "Nebraska Game and Parks 2025 Big Game Recommendation Book",
+   "url": "https://outdoornebraska.gov/wp-content/uploads/2025/04/2025-Big-Game-Recommendation-Book.pdf"
+  },
   {
    "name": "Nebraska Game and Parks 2025 Deer Hunter Survey Report",
    "url": "https://outdoornebraska.gov/wp-content/uploads/2025/07/2025-Deer-Hunter-Survey-Report.pdf"
-  },
-  {
-   "name": "NGPC: Firearm deer harvest down 2% statewide",
-   "url": "https://outdoornebraska.gov/about/press-events/news/firearm-deer-harvest-down-2-statewide"
   }
  ]
 }
