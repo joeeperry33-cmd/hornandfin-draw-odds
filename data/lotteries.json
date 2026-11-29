@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "intro": "These draws have no preference or bonus points: every application has the same chance each year, so there's nothing to build up. Odds below are last year's tags divided by applicants.",
  "draws": [
   {
@@ -174,6 +174,48 @@
    "cost": "See state page",
    "how": "Random lottery for five antlered elk licenses in southwest Virginia, plus one raffled conservation license. No landowner set-aside.",
    "url": "https://dwr.virginia.gov/wildlife/elk/hunting/elk-lottery/"
+  },
+  {
+   "st": "wv",
+   "name": "West Virginia state park deer lottery hunts",
+   "sp": "Deer",
+   "tags": 211,
+   "apps": null,
+   "tags_txt": "211 permits (Beech Fork 26, Pipestem 75, Stonewall 90, Twin Falls 20)",
+   "apps_txt": "Not published",
+   "year": "2026",
+   "window": "Through Aug 31 (2026) at WVhunt.com; drawing early Sept.",
+   "cost": "$15 per application (1 or 2 hunters)",
+   "how": "Random drawing for archery and muzzleloader hunts in four resort state parks; antlerless deer first. Deer taken here do not count toward the season bag limit.",
+   "url": "https://wvdnr.gov/hunting/wv-lottery-hunts/"
+  },
+  {
+   "st": "wv",
+   "name": "West Virginia Class N/NN limited-permit antlerless deer lottery",
+   "sp": "Deer",
+   "tags": null,
+   "apps": null,
+   "tags_txt": "Permits by area (13 areas in Boone, Fayette, Greenbrier, Kanawha, Nicholas, Pocahontas, Raleigh, Randolph, Webster counties and state forests/WMAs)",
+   "apps_txt": "Not published",
+   "year": "2026",
+   "window": "Through Sept 4 (2026) at WVhunt.com; results from Sept 15",
+   "cost": "Class N stamp (residents) or Class NN (nonresidents) plus hunting license",
+   "how": "Random drawing, no points. Individuals or groups may apply. 2026 hunt dates: Oct 22-25, Nov 23-Dec 6, Dec 10-13, Dec 28-31.",
+   "url": "https://wvdnr.gov/hunting/wv-lottery-hunts/"
+  },
+  {
+   "st": "nc",
+   "name": "North Carolina elk permit raffle (first season 2027)",
+   "sp": "Elk",
+   "tags": 1,
+   "apps": null,
+   "tags_txt": "2 permits: 1 by raffle, 1 by auction",
+   "apps_txt": "First drawing not held yet",
+   "year": "2027",
+   "window": "Raffle ahead of the October 2027 season",
+   "cost": "$20 per raffle ticket, up to 30 tickets",
+   "how": "Not a points draw: each $20 ticket is one chance in the raffle. A second permit is auctioned by a conservation nonprofit. First elk season since reintroduction is October 2027.",
+   "url": "https://www.ncwildlife.gov/hunting/license-types-and-fees/permit-hunting-opportunities"
   }
  ]
 }

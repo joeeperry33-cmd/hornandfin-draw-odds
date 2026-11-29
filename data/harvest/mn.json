@@ -1,0 +1,114 @@
+{
+ "state": "MN",
+ "year": 2025,
+ "survey": "2025 Minnesota bear and elk harvest (DNR)",
+ "sources": [
+  {
+   "label": "MN DNR: Status of Minnesota Black Bears, 2025 (bear lottery tables)",
+   "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf?v=2025.03.14-07.01.22"
+  },
+  {
+   "label": "MN DNR: 2025 elk harvest report",
+   "url": "https://files.dnr.state.mn.us/wildlife/elk/2025_elk_harvest.pdf"
+  }
+ ],
+ "checked": "2026-11-29",
+ "hunts": {
+  "bear:BMU12": {
+   "s": 62,
+   "h": 100,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU13": {
+   "s": 57,
+   "h": 300,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU14": {
+   "s": 30,
+   "h": 10,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU22": {
+   "s": 1,
+   "h": 75,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU24": {
+   "s": 65,
+   "h": 100,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU25": {
+   "s": 64,
+   "h": 375,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU27": {
+   "s": 51,
+   "h": 375,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU28": {
+   "s": 55,
+   "h": 60,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU31": {
+   "s": 53,
+   "h": 400,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU41": {
+   "s": 40,
+   "h": 250,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU45": {
+   "s": 37,
+   "h": 500,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU46": {
+   "s": 47,
+   "h": 750,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU47": {
+   "s": 63,
+   "h": 40,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "bear:BMU51": {
+   "s": 35,
+   "h": 1250,
+   "k": null,
+   "lbl": "bears taken per license sold"
+  },
+  "elk:30A": {
+   "s": 100,
+   "h": 2,
+   "k": 2,
+   "few": true
+  },
+  "elk:30B": {
+   "s": 0,
+   "h": 2,
+   "k": 0,
+   "few": true
+  }
+ }
+}

@@ -20,7 +20,7 @@ function loadState(st){if(cache[st]!==undefined)return Promise.resolve(cache[st]
 function loadHarvest(st){if(hcache[st]!==undefined)return Promise.resolve(hcache[st]);return getJSON(BASE+'data/harvest/'+st+'.json').then(function(j){hcache[st]=j;return j}).catch(function(){hcache[st]=null;return null})}
 function hv(id){var H=hcache[S.st];return H&&H.hunts?H.hunts[S.sp+':'+id]||H.hunts[id]||null:null}
 function spct(v){return v==null?'—':Math.round(v)+'%'}
-function succCell(id){var x=hv(id);return x?'<b>'+spct(x.s)+'</b>'+(x.few?'<sup title="Few hunters reported">*</sup>':'')+(x.k!=null?'<br><span class="hfo-muted">'+x.k+' of '+x.h+'</span>':'<br><span class="hfo-muted">statewide</span>'):'<span class="hfo-muted">—</span>'}
+function succCell(id){var x=hv(id);return x?'<b>'+spct(x.s)+'</b>'+(x.few?'<sup title="Few hunters reported">*</sup>':'')+(x.k!=null?'<br><span class="hfo-muted">'+x.k+' of '+x.h+'</span>':'<br><span class="hfo-muted">'+esc(x.lbl||'statewide')+'</span>'):'<span class="hfo-muted">—</span>'}
 function stateName(st){for(var i=0;i<STATES.length;i++)if(STATES[i][0]==st)return STATES[i][1]}
 // ---------- odds math ----------
 function poolsFor(h,data){var keys=[];if(!data.split||h.all){if(h.all)keys.push('all')}
@@ -47,7 +47,7 @@ function oddsAt(h,k,data,p){var rows=rowsFor(h,k,data);var r;var nz=rows.filter(
   if(nz.length&&p<Math.min.apply(null,nz.map(function(x){return x[0]}))){var q=h.q||{},tags=q[k]!=null?q[k]:q.all,dr=rows.reduce(function(a,x){return a+(x[2]||0)},0),ap=rows.reduce(function(a,x){return a+(x[1]||0)},0);
     if(tags!=null&&dr<tags-0.5&&dr>=ap-0.5&&!(data.combine&&data.combine[k]))r=1;else if(/pref|hybrid/.test(h.system||data.system||''))r=0;else r=rateAt(rows,p)}else r=rateAt(rows,p);var c=data.combine&&data.combine[k];if(c&&h[c]&&h[c].length&&r!=null){var pr=rateAt(h[c],p);if(pr!=null)r=r+(1-r)*pr}return r}
 function cumulative(fn,p,years,gain){var miss=1;for(var y=0;y<years;y++){var r=fn(p+(gain?y:0));if(r==null)return null;miss*=(1-r)}return 1-miss}
-function gains(data,h){var s=(h&&h.system)||(data&&data.system);return !!s&&s!='random'&&s!='none'}
+function gains(data,h){var s=(h&&h.system)||(data&&data.sp_system&&data.sp_system[S.sp])||(data&&data.system);return !!s&&s!='random'&&s!='none'}
 function primary(h,data){var ks=poolsFor(h,data);return ks.length?ks[0]:null}
 // ---------- render ----------
 function renderControls(){var st=$('hfo-st');if(!st.options.length){STATES.forEach(function(s){st.add(new Option(s[1],s[0]))})}st.value=S.st;
@@ -69,9 +69,9 @@ function renderRules(){var el=$('hfo-rules'),r=rules&&rules[S.st];if(!r){el.inne
   if(r.page_slug)h+='<p><a class="hfo-btn alt" href="/hunting-guides/'+esc(r.page_slug)+'/">Full '+esc(nm)+' points guide</a></p>';else h+=srcList(v);el.innerHTML=h}
 function srcList(v){var L=(v&&v.sources)||[];return L.length?'<p class="hfo-muted">Source: '+L.slice(0,2).map(function(x){var u=typeof x=='string'?x:x.url,l=typeof x=='string'?x.replace(/^https?:\/\/(www\.)?/,'').split('/')[0]:x.label;return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(l)+'</a>'}).join(', ')+'</p>':''}
 function weaponOf(n){n=n||'';if(/archery|\bbow|bowhunt/i.test(n))return 'archery';if(/muzzle/i.test(n))return 'muzzle';if(/rifle|any legal|\balw\b|any weapon|centerfire/i.test(n))return 'rifle';return 'other'}
-function oddsOnly(h){var o=h.odds;if(!o)return null;var k=S.res=='nr'&&(o.nr!=null||o.nr_txt)?'nr':'res';return {p:o[k]!=null?o[k]:null,t:o[k+'_txt']||null}}
+function oddsOnly(h){var o=h.odds;if(!o)return null;if(o.pts){var pp=o.pts[Math.min(S.pts,o.pts.length-1)];return {p:pp,t:null,lv:Math.min(S.pts+1,o.pts.length)+(S.pts+1>=o.pts.length?'+':'')}}var k=S.res=='nr'&&(o.nr!=null||o.nr_txt)?'nr':'res';return {p:o[k]!=null?o[k]:null,t:o[k+'_txt']||null}}
 function huntRows(data){var hs=data.hunts.filter(function(h){return h.sp==S.sp&&(S.weapon=='all'||weaponOf(h.name)==S.weapon)});var out=[];
-  hs.forEach(function(h){var k=primary(h,data);if(!k){var oo=oddsOnly(h);if(oo)out.push({h:h,k:null,rows:[],n:null,odds:oo.p,otxt:oo.t,full:null,low:null,tags:(h.q||{}).all,apps:null,succ:(hv(h.id)||{}).s});return}var rows=rowsFor(h,k,data);
+  hs.forEach(function(h){var k=primary(h,data);if(!k){var oo=oddsOnly(h);if(oo)var fp=h.odds.pts?h.odds.pts.indexOf(1):-1;out.push({h:h,k:null,rows:[],n:null,odds:oo.p,otxt:oo.t,full:fp>=0?fp:null,low:null,tags:(h.q||{}).all,apps:h.apps!=null?h.apps:null,succ:(hv(h.id)||{}).s});return}var rows=rowsFor(h,k,data);
     var q=h.q||{};var tags=k=='all'?q.all:(q[k]!=null?q[k]:(q.all!=null?q.all:null));
     var lv=levelAt(rows,S.pts);out.push({h:h,k:k,rows:rows,n:lv?lv[1]:null,odds:oddsAt(h,k,data,S.pts),full:fullAt(rows),low:lowestDrew(rows),tags:tags,apps:rows.reduce(function(s,r){return s+(r[1]||0)},0),succ:(hv(h.id)||{}).s})});
   return out}
@@ -87,7 +87,7 @@ function renderHunts(){var el=$('hfo-hunts'),data=cache[S.st],r=rules&&rules[S.s
   spNotes(data).forEach(function(n){h+='<div class="hfo-note">'+esc(n)+'</div>'});
   h+='<div class="hfo-searchrow"><input type="search" id="hfo-q" placeholder="Search hunt code, unit or area" value="'+esc(S.q)+'"><label class="hfo-check"><input type="checkbox" id="hfo-mine" '+(S.onlyMine?'checked':'')+'> Only hunts I\'d likely draw (75%+)</label></div>';
   h+='<div class="hfo-tablewrap"><table><thead><tr><th data-k="id">Hunt</th><th data-k="tags">Tags</th><th data-k="apps" class="hfo-x">Applicants</th><th data-k="odds">'+(pointsSys?'Odds at '+S.pts+' pts':'Draw odds')+'</th>'+(hasH?'<th data-k="succ">Hunter success</th>':'')+(pointsSys?'<th data-k="full" class="hfo-x">Everyone drew at</th><th data-k="low" class="hfo-x">Lowest drew</th>':'')+'</tr></thead><tbody>';
-  list.slice(0,S.limit).forEach(function(x,i){h+='<tr class="hfo-row" data-i="'+esc(x.h.id)+'"><td><b>'+esc(x.h.id)+'</b><br><span class="hfo-muted">'+esc(x.h.name)+'</span></td><td>'+(x.tags==null?'—':x.tags)+'</td><td class="hfo-x">'+(x.apps==null?'—':x.apps)+'</td><td>'+(x.otxt?opill(x.odds,x.otxt):pill(x.odds))+'</td>'+(hasH?'<td>'+succCell(x.h.id)+'</td>':'')+(pointsSys?'<td class="hfo-x">'+(x.otxt||!x.rows.length?'—':x.full==null?'Not everyone':x.full+' pts')+'</td><td class="hfo-x">'+(x.low==null?'—':x.low+' pts')+'</td>':'')+'</tr>'});
+  list.slice(0,S.limit).forEach(function(x,i){h+='<tr class="hfo-row" data-i="'+esc(x.h.id)+'"><td><b>'+esc(x.h.id)+'</b><br><span class="hfo-muted">'+esc(x.h.name)+'</span></td><td>'+(x.tags==null?'—':x.tags)+'</td><td class="hfo-x">'+(x.apps==null?'—':x.apps)+'</td><td>'+(x.otxt?opill(x.odds,x.otxt):pill(x.odds))+'</td>'+(hasH?'<td>'+succCell(x.h.id)+'</td>':'')+(pointsSys?'<td class="hfo-x">'+(x.otxt||(!x.rows.length&&x.full==null)?'—':x.full==null?'Not everyone':x.full+' pts')+'</td><td class="hfo-x">'+(x.low==null?'—':x.low+' pts')+'</td>':'')+'</tr>'});
   h+='</tbody></table></div>';
   if(!list.length){var other=S.res=='res'?'nr':'res',saved=S.res;S.res=other;var n2=huntRows(data).length;S.res=saved;
     h+=(n2&&!S.q&&!S.onlyMine)?'<p>'+esc(nm)+' '+esc(spName(S.sp).toLowerCase())+' has no '+(S.res=='nr'?'nonresident':'resident')+' draw results. <button class="hfo-btn alt" type="button" id="hfo-swap">Show '+(other=='res'?'resident':'nonresident')+' results ('+n2+' hunts)</button></p>':'<p>No hunts match.</p>'}
@@ -116,7 +116,7 @@ function renderDetail(){var el=$('hfo-detail'),data=cache[S.st];if(!S.hunt||!dat
   var keys=poolsFor(h0,data);var pointsSys=gains(data,h0);var k=keys[0];var rows=k?rowsFor(h0,k,data):[];
   var fn=function(p){return oddsAt(h0,k,data,p)};var now=fn(S.pts),five=cumulative(fn,S.pts,5,pointsSys),full=fullAt(rows);
   var h='<p class="hfo-muted"><a href="#" id="hfo-close">← Back to all hunts</a></p><h3>'+esc(h0.id)+(h0.name?' — '+esc(h0.name):'')+'</h3>';if(h0.url)h+='<p class="hfo-muted"><a href="'+esc(h0.url)+'" target="_blank" rel="noopener">Hunt details, boundaries and rules from the state agency →</a></p>';
-  if(!k&&oddsOnly(h0)){var oo=oddsOnly(h0);h+='<div class="hfo-big"><div class="hfo-stat"><b>'+(oo.t?esc(oo.t):pct(oo.p))+'</b><span>chance of being drawn ('+(S.res=='nr'?'nonresidents':'residents')+', as published by the state)</span></div>'+(h0.q&&h0.q.all!=null?'<div class="hfo-stat"><b>'+esc(h0.q.all)+'</b><span>permits in this hunt</span></div>':'')+'</div>'+(h0.note?'<p>'+esc(h0.note)+'</p>':'');el.innerHTML=h;bindClose();return}
+  if(!k&&oddsOnly(h0)){var oo=oddsOnly(h0);h+='<div class="hfo-big"><div class="hfo-stat"><b>'+(oo.t?esc(oo.t):pct(oo.p))+'</b><span>'+(oo.lv?'chance last year at preference level '+oo.lv+' ('+S.pts+' point'+(S.pts==1?'':'s')+')':'chance of being drawn ('+(S.res=='nr'?'nonresidents':'residents')+', as published by the state)')+'</span></div>'+(h0.q&&h0.q.all!=null?'<div class="hfo-stat"><b>'+esc(h0.q.all)+'</b><span>permits in this hunt</span></div>':'')+'</div>'+(h0.note?'<p>'+esc(h0.note)+'</p>':'');el.innerHTML=h;bindClose();return}
   if(!k){h+='<p>No '+(S.res=='res'?'resident':'nonresident')+' applicants or tags in this hunt last year'+(S.res=='nr'?' (it may be resident-only)':'')+'.</p>';el.innerHTML=h;bindClose();return}
   h+='<div class="hfo-big"><div class="hfo-stat"><b>'+pct(now)+'</b><span>'+(pointsSys?'chance last year with '+S.pts+' point'+(S.pts==1?'':'s')+(data.combine&&data.combine[k]?' (points draw + random draw)':''):'of applicants drew last year')+'</span></div>'+
      '<div class="hfo-stat"><b>'+pct(five)+'</b><span>chance of drawing at least once in 5 years'+(pointsSys?', gaining a point each year':'')+', if results look like last year</span></div>'+

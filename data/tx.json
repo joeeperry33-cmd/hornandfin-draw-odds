@@ -1,0 +1,604 @@
+{
+ "state": "TX",
+ "year": 2026,
+ "draw": "Texas Drawn Hunts: Gun Deer Either Sex (GDE) on WMAs and state parks, 2026-27",
+ "system": "random",
+ "split": false,
+ "choice_basis": "Permits are the 2026-27 count; applicants are TPWD's 'last year' figure for each area. Residents and nonresidents draw together. Areas without a published applicant count are left out.",
+ "sources": [
+  {
+   "label": "TPWD Drawn Hunts: Gun Deer Either Sex category",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-category-details.phtml?OCat=GDE"
+  },
+  {
+   "label": "TPWD Drawn Hunts categories",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/public/public_hunt_drawing/hunt-categories.phtml"
+  }
+ ],
+ "notes": [
+  "Most Texas deer hunting needs no draw (license and tags over the counter). Drawn Hunts are guided-access hunts on public land, picked at random; you get a small preference bonus after unsuccessful years in some categories.",
+  "Desert bighorn: one guided package (category BXX), permits set after November surveys; applicant counts not published."
+ ],
+ "hunts": [
+  {
+   "id": "GDE-AS",
+   "sp": "deer",
+   "name": "Abilene SP, gun deer either sex (Dec 8-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1201,
+     8
+    ]
+   ],
+   "note": "Last year: 1,201 applicants. 2026-27: 8 permits, roughly 1 in 150."
+  },
+  {
+   "id": "GDE-ABW",
+   "sp": "deer",
+   "name": "Alazan Bayou WMA, gun deer either sex (Nov 11-15, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     622,
+     8
+    ]
+   ],
+   "note": "Last year: 622 applicants. 2026-27: 8 permits, roughly 1 in 78."
+  },
+  {
+   "id": "GDE-BBS",
+   "sp": "deer",
+   "name": "Brazos Bend SP, gun deer either sex (Nov 17-19, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2382,
+     30
+    ]
+   ],
+   "note": "Last year: 2,382 applicants. 2026-27: 30 permits, roughly 1 in 79."
+  },
+  {
+   "id": "GDE-CW",
+   "sp": "deer",
+   "name": "Chaparral WMA, gun deer either sex (Dec 14-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     6285,
+     20
+    ]
+   ],
+   "note": "Last year: 6,285 applicants. 2026-27: 20 permits, roughly 1 in 314."
+  },
+  {
+   "id": "GDE-CCSNSU",
+   "sp": "deer",
+   "name": "Choke Canyon SP - North Shore Unit, gun deer either sex (Jan 5-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1095,
+     3
+    ]
+   ],
+   "note": "Last year: 1,095 applicants. 2026-27: 3 permits (groups), roughly 1 in 365."
+  },
+  {
+   "id": "GDE-ERS",
+   "sp": "deer",
+   "name": "Enchanted Rock SNA, gun deer either sex (Nov 3-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     3824,
+     25
+    ]
+   ],
+   "note": "Last year: 3,824 applicants. 2026-27: 25 permits, roughly 1 in 153."
+  },
+  {
+   "id": "GDE-FBS",
+   "sp": "deer",
+   "name": "Fort Boggy SP, gun deer either sex (Nov 30-Dec 4, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     447,
+     5
+    ]
+   ],
+   "note": "Last year: 447 applicants. 2026-27: 5 permits, roughly 1 in 89."
+  },
+  {
+   "id": "GDE-GHW",
+   "sp": "deer",
+   "name": "Gene Howe WMA, gun deer either sex (Nov 9-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1449,
+     8
+    ]
+   ],
+   "note": "Last year: 1,449 applicants. 2026-27: 8 permits, roughly 1 in 181."
+  },
+  {
+   "id": "GDE-GCS",
+   "sp": "deer",
+   "name": "Government Canyon SNA, gun deer either sex (Dec 1-3, Jan 5-7, Jan 12-14, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 24
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1995,
+     24
+    ]
+   ],
+   "note": "Last year: 1,995 applicants. 2026-27: 24 permits, roughly 1 in 83."
+  },
+  {
+   "id": "GDE-GRS",
+   "sp": "deer",
+   "name": "Guadalupe River SP, gun deer either sex (Jan 12-14, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     4896,
+     8
+    ]
+   ],
+   "note": "Last year: 4,896 applicants. 2026-27: 8 permits, roughly 1 in 612."
+  },
+  {
+   "id": "GDE-GEW",
+   "sp": "deer",
+   "name": "Gus Engeling WMA, gun deer either sex (Nov 9-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 35
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1375,
+     35
+    ]
+   ],
+   "note": "Last year: 1,375 applicants. 2026-27: 35 permits, roughly 1 in 39."
+  },
+  {
+   "id": "GDE-HCS",
+   "sp": "deer",
+   "name": "Honey Creek SNA, gun deer either sex (Jan 12-14, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2894,
+     5
+    ]
+   ],
+   "note": "Last year: 2,894 applicants. 2026-27: 5 permits, roughly 1 in 579."
+  },
+  {
+   "id": "GDE-HS",
+   "sp": "deer",
+   "name": "Huntsville SP, gun deer either sex (Jan 12-14, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1519,
+     6
+    ]
+   ],
+   "note": "Last year: 1,519 applicants. 2026-27: 6 permits, roughly 1 in 253."
+  },
+  {
+   "id": "GDE-ILLCS",
+   "sp": "deer",
+   "name": "Inks Lake/Longhorn Caverns SP, gun deer either sex (Jan 5-7, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 7
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     3239,
+     7
+    ]
+   ],
+   "note": "Last year: 3,239 applicants. 2026-27: 7 permits, roughly 1 in 463."
+  },
+  {
+   "id": "GDE-JDW",
+   "sp": "deer",
+   "name": "James Daughtrey WMA, gun deer either sex (Jan 5-8, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2153,
+     10
+    ]
+   ],
+   "note": "Last year: 2,153 applicants. 2026-27: 10 permits, roughly 1 in 215."
+  },
+  {
+   "id": "GDE-LMWS",
+   "sp": "deer",
+   "name": "Lake Mineral Wells SP, gun deer either sex (Dec 9-11, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1911,
+     8
+    ]
+   ],
+   "note": "Last year: 1,911 applicants. 2026-27: 8 permits, roughly 1 in 239."
+  },
+  {
+   "id": "GDE-LPWACU",
+   "sp": "deer",
+   "name": "Las Palomas WMA - Arroyo Colorado Unit, gun deer either sex (Jan 8-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     682,
+     4
+    ]
+   ],
+   "note": "Last year: 682 applicants. 2026-27: 4 permits, roughly 1 in 170."
+  },
+  {
+   "id": "GDE-MMW",
+   "sp": "deer",
+   "name": "Mason Mountain WMA, gun deer either sex (Nov 17-20, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1576,
+     8
+    ]
+   ],
+   "note": "Last year: 1,576 applicants. 2026-27: 8 permits, roughly 1 in 197."
+  },
+  {
+   "id": "GDE-MW",
+   "sp": "deer",
+   "name": "Matador WMA, gun deer either sex (Nov 16-20, Dec 7-11, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 16
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2634,
+     16
+    ]
+   ],
+   "note": "Last year: 2,634 applicants. 2026-27: 16 permits, roughly 1 in 165."
+  },
+  {
+   "id": "GDE-MIW",
+   "sp": "deer",
+   "name": "Matagorda Island WMA, gun deer either sex (Nov 16-18, Nov 30-Dec 2, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 40
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1240,
+     40
+    ]
+   ],
+   "note": "Last year: 1,240 applicants. 2026-27: 40 permits, roughly 1 in 31."
+  },
+  {
+   "id": "GDE-OSBW",
+   "sp": "deer",
+   "name": "Old Sabine Bottom WMA, gun deer either sex (Nov 7-9, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     520,
+     25
+    ]
+   ],
+   "note": "Last year: 520 applicants. 2026-27: 25 permits, roughly 1 in 21."
+  },
+  {
+   "id": "GDE-PMW",
+   "sp": "deer",
+   "name": "Pat Mayse WMA, gun deer either sex (Nov 14-16, Nov 21-23, Dec 5-7, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 60
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     743,
+     60
+    ]
+   ],
+   "note": "Last year: 743 applicants. 2026-27: 60 permits, roughly 1 in 12."
+  },
+  {
+   "id": "GDE-PFSA",
+   "sp": "deer",
+   "name": "Pedernales Falls SP Annex, gun deer either sex (Dec 15-17, Jan 19-21, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1454,
+     6
+    ]
+   ],
+   "note": "Last year: 1,454 applicants. 2026-27: 6 permits, roughly 1 in 242."
+  },
+  {
+   "id": "GDE-PW",
+   "sp": "deer",
+   "name": "Powderhorn WMA, gun deer either sex (Dec 7-10, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 16
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     5148,
+     16
+    ]
+   ],
+   "note": "Last year: 5,148 applicants. 2026-27: 16 permits, roughly 1 in 322."
+  },
+  {
+   "id": "GDE-RCWSU",
+   "sp": "deer",
+   "name": "Richland Creek WMA - South Unit, gun deer either sex (Nov 2-6, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1192,
+     15
+    ]
+   ],
+   "note": "Last year: 1,192 applicants. 2026-27: 15 permits, roughly 1 in 79."
+  },
+  {
+   "id": "GDE-SAS",
+   "sp": "deer",
+   "name": "San Angelo SP, gun deer either sex (Dec 1-3, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2800,
+     20
+    ]
+   ],
+   "note": "Last year: 2,800 applicants. 2026-27: 20 permits, roughly 1 in 140."
+  },
+  {
+   "id": "GDE-SCSH",
+   "sp": "deer",
+   "name": "Seminole Canyon SP / HS, gun deer either sex (Nov 30-Dec 4, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1223,
+     8
+    ]
+   ],
+   "note": "Last year: 1,223 applicants. 2026-27: 8 permits, roughly 1 in 153."
+  },
+  {
+   "id": "GDE-VCS",
+   "sp": "deer",
+   "name": "Village Creek SP, gun deer either sex (Jan 11-13, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     719,
+     8
+    ]
+   ],
+   "note": "Last year: 719 applicants. 2026-27: 8 permits, roughly 1 in 90."
+  },
+  {
+   "id": "GDE-WOCW",
+   "sp": "deer",
+   "name": "White Oak Creek WMA, gun deer either sex (Nov 7-9, Nov 16-18, 2026-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     590,
+     30
+    ]
+   ],
+   "note": "Last year: 590 applicants. 2026-27: 30 permits (groups), roughly 1 in 20."
+  }
+ ]
+}

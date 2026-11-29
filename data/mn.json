@@ -1,0 +1,453 @@
+{
+ "state": "MN",
+ "year": 2025,
+ "draw": "2025 Minnesota bear quota-area lottery (preference) and elk lottery",
+ "system": "preference",
+ "split": false,
+ "choice_basis": "Applicants are individuals or parties of up to 2. Residents only.",
+ "sources": [
+  {
+   "label": "MN DNR: Status of Minnesota Black Bears, 2025 (bear lottery tables)",
+   "url": "https://files.dnr.state.mn.us/wildlife/bear/bear-status-trends.pdf?v=2025.03.14-07.01.22"
+  },
+  {
+   "label": "MN DNR: 2025 elk harvest report",
+   "url": "https://files.dnr.state.mn.us/wildlife/elk/2025_elk_harvest.pdf"
+  },
+  {
+   "label": "MN DNR elk hunting",
+   "url": "https://www.dnr.state.mn.us/hunting/elk/index.html"
+  }
+ ],
+ "notes": [],
+ "hunts": [
+  {
+   "id": "30A",
+   "sp": "elk",
+   "name": "Zone 30 Caribou-Vita, Season A either-sex (Sept 13-21)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     3185,
+     2
+    ]
+   ],
+   "note": "2025: 3,185 applicants for 2 licenses"
+  },
+  {
+   "id": "30B",
+   "sp": "elk",
+   "name": "Zone 30 Caribou-Vita, Season B antlerless (Sept 27-Oct 5)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     363,
+     2
+    ]
+   ],
+   "note": "2025: 363 applicants for 2 licenses"
+  },
+  {
+   "id": "BMU12",
+   "sp": "bear",
+   "name": "Bear Management Unit 12 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 100
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.26,
+     1.0
+    ]
+   },
+   "apps": 884,
+   "note": "2025: 884 applicants for 100 licenses; everyone at level 6+ drew. Drawn by level 1-6+: 0%, 0%, 0%, 0%, 26%, 100%."
+  },
+  {
+   "id": "BMU13",
+   "sp": "bear",
+   "name": "Bear Management Unit 13 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 300
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.25,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "apps": 920,
+   "note": "2025: 920 applicants for 300 licenses; everyone at level 4+ drew. Drawn by level 1-6+: 0%, 0%, 25%, 100%, 100%, 100%."
+  },
+  {
+   "id": "BMU14",
+   "sp": "bear",
+   "name": "Bear Management Unit 14 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.2,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "apps": 14,
+   "note": "2025: 14 applicants for 10 licenses; everyone at level 2+ drew. Drawn by level 1-6+: 20%, 100%, 100%, 100%, 100%, 100%."
+  },
+  {
+   "id": "BMU22",
+   "sp": "bear",
+   "name": "Bear Management Unit 22 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 75
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "apps": 63,
+   "note": "2025: 63 applicants for 75 licenses; everyone at level 1+ drew. Drawn by level 1-6+: 100%, 100%, 100%, 100%, 100%, 100%."
+  },
+  {
+   "id": "BMU24",
+   "sp": "bear",
+   "name": "Bear Management Unit 24 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 100
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.74
+    ]
+   },
+   "apps": 1079,
+   "note": "2025: 1,079 applicants for 100 licenses; not everyone drew at any level. Drawn by level 1-6+: 0%, 0%, 0%, 0%, 0%, 74%."
+  },
+  {
+   "id": "BMU25",
+   "sp": "bear",
+   "name": "Bear Management Unit 25 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 375
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.0,
+     0.28,
+     1.0,
+     1.0
+    ]
+   },
+   "apps": 1879,
+   "note": "2025: 1,879 applicants for 375 licenses; everyone at level 5+ drew. Drawn by level 1-6+: 0%, 0%, 0%, 28%, 100%, 100%."
+  },
+  {
+   "id": "BMU27",
+   "sp": "bear",
+   "name": "Bear Management Unit 27 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 375
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.96,
+     1.0
+    ]
+   },
+   "apps": 1600,
+   "note": "2025: 1,600 applicants for 375 licenses; everyone at level 6+ drew. Drawn by level 1-6+: 0%, 0%, 0%, 0%, 96%, 100%."
+  },
+  {
+   "id": "BMU28",
+   "sp": "bear",
+   "name": "Bear Management Unit 28 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 60
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.27,
+     1.0
+    ]
+   },
+   "apps": 308,
+   "note": "2025: 308 applicants for 60 licenses; everyone at level 6+ drew. Drawn by level 1-6+: 0%, 0%, 0%, 0%, 27%, 100%."
+  },
+  {
+   "id": "BMU31",
+   "sp": "bear",
+   "name": "Bear Management Unit 31 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 400
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.0,
+     0.21,
+     1.0,
+     1.0
+    ]
+   },
+   "apps": 2036,
+   "note": "2025: 2,036 applicants for 400 licenses; everyone at level 5+ drew. Drawn by level 1-6+: 0%, 0%, 0%, 21%, 100%, 100%."
+  },
+  {
+   "id": "BMU41",
+   "sp": "bear",
+   "name": "Bear Management Unit 41 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 250
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.21,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "apps": 872,
+   "note": "2025: 872 applicants for 250 licenses; everyone at level 4+ drew. Drawn by level 1-6+: 0%, 0%, 21%, 100%, 100%, 100%."
+  },
+  {
+   "id": "BMU45",
+   "sp": "bear",
+   "name": "Bear Management Unit 45 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 500
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.76,
+     1.0
+    ]
+   },
+   "apps": 2482,
+   "note": "2025: 2,482 applicants for 500 licenses; everyone at level 6+ drew. Drawn by level 1-6+: 0%, 0%, 0%, 0%, 76%, 100%."
+  },
+  {
+   "id": "BMU46",
+   "sp": "bear",
+   "name": "Bear Management Unit 46 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 750
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.94,
+     1.0
+    ]
+   },
+   "apps": 3629,
+   "note": "2025: 3,629 applicants for 750 licenses; everyone at level 6+ drew. Drawn by level 1-6+: 0%, 0%, 0%, 0%, 94%, 100%."
+  },
+  {
+   "id": "BMU47",
+   "sp": "bear",
+   "name": "Bear Management Unit 47 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 40
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.13,
+     1.0
+    ]
+   },
+   "apps": 243,
+   "note": "2025: 243 applicants for 40 licenses; everyone at level 6+ drew. Drawn by level 1-6+: 0%, 0%, 0%, 0%, 13%, 100%."
+  },
+  {
+   "id": "BMU51",
+   "sp": "bear",
+   "name": "Bear Management Unit 51 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1250
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.21,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "apps": 4891,
+   "note": "2025: 4,891 applicants for 1,250 licenses; everyone at level 4+ drew. Drawn by level 1-6+: 0%, 0%, 21%, 100%, 100%, 100%."
+  },
+  {
+   "id": "BMU53",
+   "sp": "bear",
+   "name": "Bear Management Unit 53 quota license",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "pts": [
+     0.0,
+     0.0,
+     0.25,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "apps": 59,
+   "note": "2025: 59 applicants for 20 licenses; everyone at level 4+ drew. Drawn by level 1-6+: 0%, 0%, 25%, 100%, 100%, 100%."
+  }
+ ],
+ "sp_system": {
+  "elk": "random"
+ },
+ "sp_notes": {
+  "bear": [
+   "Bear: quota-area licenses are drawn by preference level, highest first. Your level is your past unsuccessful years plus this year, so 0 points here means a first-time applicant (level 1). Leftover licenses go on sale after the draw.",
+   "Bear 2025: 4,605 quota licenses, 20,959 quota applicants (plus 5,290 preference-only), 2,878 bears taken. No-quota area licenses are over the counter."
+  ],
+  "elk": [
+   "2025: 4 licenses, all in Zone 30 (Caribou-Vita); Grygla closed since 2013 and Kittson Central closed in 2025. 2026 has 12 licenses across Grygla and two Kittson zones.",
+   "Elk is a random lottery, residents only; 20% of licenses go to applicants with 10+ years of history when those pools run."
+  ]
+ }
+}
