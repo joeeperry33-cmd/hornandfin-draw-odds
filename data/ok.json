@@ -1,14 +1,14 @@
 {
  "state": "OK",
- "year": 2024,
- "draw": "2024-25 Oklahoma controlled hunts drawing (ODWC)",
+ "year": 2025,
+ "draw": "2025-26 Oklahoma controlled hunts drawing (ODWC)",
  "system": "preference_plus_random",
  "choice_basis": "Applications count every choice listed (1st-3rd for elk, 1st-2nd for pronghorn, 1st-5th for deer), so real first-choice odds are somewhat better. Residents and nonresidents draw together.",
  "split": false,
  "sources": [
   {
-   "label": "ODWC: 2024-25 controlled hunt odds (Outdoor Oklahoma, Jan/Feb 2025)",
-   "url": "https://www.wildlifedepartment.com/sites/default/files/2025-01/2025%20control%20hunt%20odds.pdf"
+   "label": "ODWC: 2025-26 controlled hunt odds (Outdoor Oklahoma, Jan/Feb 2026)",
+   "url": "https://wildlifedepartment.com/Magazine/2026/2026JanFeb.pdf"
   },
   {
    "label": "ODWC Controlled Hunts",
@@ -17,13 +17,13 @@
  ],
  "notes": [
   "Controlled hunts are on WMAs, refuges and Army/Corps land. Unsuccessful applicants earn a preference point per category.",
-  "2024-25 totals: 130,364 applications for 5,116 permits (all categories)."
+  "2025-26 totals: 139,757 applications for 5,106 permits (all categories). Elk 37,906 applicants for 306 permits; pronghorn 13,501 for 40."
  ],
  "hunts": [
   {
    "id": "1001",
    "sp": "elk",
-   "name": "Cookson WMA - Either Sex Gun, 9/26-9/27",
+   "name": "Cookson WMA - Either Sex Gun, 9/25-9/26",
    "q": {
     "res": null,
     "nr": null,
@@ -34,16 +34,16 @@
    "all": [
     [
      null,
-     3478,
+     3807,
      1
     ]
    ],
-   "note": "2024-25: 3,478 applications (all choices) for 1 permits, about 1 in 3478"
+   "note": "2025-26: 3,807 applications (all choices) for 1 permits, about 1 in 3807"
   },
   {
    "id": "1020",
    "sp": "elk",
-   "name": "Wichita Mts. WR - Bull Gun, 12/3-12/5",
+   "name": "Wichita Mountains WR - Bull Gun, 12/2-12/4",
    "q": {
     "res": null,
     "nr": null,
@@ -54,16 +54,16 @@
    "all": [
     [
      null,
-     7870,
+     8668,
      40
     ]
    ],
-   "note": "2024-25: 7,870 applications (all choices) for 40 permits, about 1 in 197"
+   "note": "2025-26: 8,668 applications (all choices) for 40 permits, about 1 in 217"
   },
   {
    "id": "1021",
    "sp": "elk",
-   "name": "Wichita Mts. WR - Cow Gun, 12/3-12/5",
+   "name": "Wichita Mountains WR - Cow Gun, 12/2-12/4",
    "q": {
     "res": null,
     "nr": null,
@@ -74,136 +74,136 @@
    "all": [
     [
      null,
-     959,
+     1091,
      70
     ]
    ],
-   "note": "2024-25: 959 applications (all choices) for 70 permits, about 1 in 14"
+   "note": "2025-26: 1,091 applications (all choices) for 70 permits, about 1 in 16"
   },
   {
    "id": "1030",
    "sp": "elk",
-   "name": "Wichita Mts. WR (walk-in only) - Either Sex Gun, 12/16-12/20",
+   "name": "Wichita Mountains WR (walk-in only) - Either Sex Gun, 12/15-12/19",
    "q": {
     "res": null,
     "nr": null,
-    "all": 10
+    "all": 20
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     7845,
-     10
+     9031,
+     20
     ]
    ],
-   "note": "2024-25: 7,845 applications (all choices) for 10 permits, about 1 in 784"
+   "note": "2025-26: 9,031 applications (all choices) for 20 permits, about 1 in 452"
   },
   {
    "id": "1031",
    "sp": "elk",
-   "name": "Wichita Mts. WR (walk-in only) - Cow Gun, 12/16-12/20",
+   "name": "Wichita Mountains WR (walk-in only) - Cow Gun, 12/15-12/19",
    "q": {
     "res": null,
     "nr": null,
-    "all": 60
+    "all": 45
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     666,
-     60
+     769,
+     45
     ]
    ],
-   "note": "2024-25: 666 applications (all choices) for 60 permits, about 1 in 11"
+   "note": "2025-26: 769 applications (all choices) for 45 permits, about 1 in 17"
   },
   {
    "id": "1040",
    "sp": "elk",
-   "name": "Wichita Mts. WR (walk-in only) - Either Sex Gun, 1/6-1/10",
+   "name": "Wichita Mountains WR (walk-in only) - Either Sex Gun, 1/5-1/9",
    "q": {
     "res": null,
     "nr": null,
-    "all": 10
+    "all": 20
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     6884,
-     10
+     7937,
+     20
     ]
    ],
-   "note": "2024-25: 6,884 applications (all choices) for 10 permits, about 1 in 688"
+   "note": "2025-26: 7,937 applications (all choices) for 20 permits, about 1 in 397"
   },
   {
    "id": "1041",
    "sp": "elk",
-   "name": "Wichita Mts. WR (walk-in only) - Cow Gun, 1/6-1/10",
+   "name": "Wichita Mountains WR (walk-in only) - Cow Gun, 1/5-1/9",
    "q": {
     "res": null,
     "nr": null,
-    "all": 60
+    "all": 45
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     503,
-     60
+     558,
+     45
     ]
    ],
-   "note": "2024-25: 503 applications (all choices) for 60 permits, about 1 in 8"
+   "note": "2025-26: 558 applications (all choices) for 45 permits, about 1 in 12"
   },
   {
    "id": "1050",
    "sp": "elk",
-   "name": "Wichita Mts. WR (walk-in only) - Either Sex Gun, 1/13-1/17",
+   "name": "Wichita Mountains WR (walk-in only) - Either Sex Gun, 1/12-1/16",
    "q": {
     "res": null,
     "nr": null,
-    "all": 10
+    "all": 20
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     4830,
-     10
+     5583,
+     20
     ]
    ],
-   "note": "2024-25: 4,830 applications (all choices) for 10 permits, about 1 in 483"
+   "note": "2025-26: 5,583 applications (all choices) for 20 permits, about 1 in 279"
   },
   {
    "id": "1051",
    "sp": "elk",
-   "name": "Wichita Mts. WR (walk-in only) - Cow Gun, 1/13-1/17",
+   "name": "Wichita Mountains WR (walk-in only) - Cow Gun, 1/12-1/16",
    "q": {
     "res": null,
     "nr": null,
-    "all": 60
+    "all": 45
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     371,
-     60
+     462,
+     45
     ]
    ],
-   "note": "2024-25: 371 applications (all choices) for 60 permits, about 1 in 6"
+   "note": "2025-26: 462 applications (all choices) for 45 permits, about 1 in 10"
   },
   {
    "id": "2001",
    "sp": "antelope",
-   "name": "Cimarron County - Either-Sex Gun, 8/29-9/1",
+   "name": "Cimarron County - Either Sex Gun, 9/4-9/7",
    "q": {
     "res": null,
     "nr": null,
@@ -214,16 +214,16 @@
    "all": [
     [
      null,
-     5695,
+     5985,
      10
     ]
    ],
-   "note": "2024-25: 5,695 applications (all choices) for 10 permits, about 1 in 570"
+   "note": "2025-26: 5,985 applications (all choices) for 10 permits, about 1 in 598"
   },
   {
    "id": "2002",
    "sp": "antelope",
-   "name": "Cimarron County - Doe Only Gun, 9/2-9/9",
+   "name": "Cimarron County - Doe Only Gun, 9/8-9/17",
    "q": {
     "res": null,
     "nr": null,
@@ -234,16 +234,16 @@
    "all": [
     [
      null,
-     1246,
+     1263,
      15
     ]
    ],
-   "note": "2024-25: 1,246 applications (all choices) for 15 permits, about 1 in 83"
+   "note": "2025-26: 1,263 applications (all choices) for 15 permits, about 1 in 84"
   },
   {
    "id": "2010",
    "sp": "antelope",
-   "name": "Texas County - Either-Sex Gun, 8/29-9/1",
+   "name": "Texas County - Either Sex Gun, 9/4-9/7",
    "q": {
     "res": null,
     "nr": null,
@@ -254,16 +254,16 @@
    "all": [
     [
      null,
-     5223,
+     5483,
      5
     ]
    ],
-   "note": "2024-25: 5,223 applications (all choices) for 5 permits, about 1 in 1045"
+   "note": "2025-26: 5,483 applications (all choices) for 5 permits, about 1 in 1097"
   },
   {
    "id": "2011",
    "sp": "antelope",
-   "name": "Texas County - Doe Only Gun, 9/2-9/9",
+   "name": "Texas County - Doe Only Gun, 9/8-9/17",
    "q": {
     "res": null,
     "nr": null,
@@ -274,36 +274,36 @@
    "all": [
     [
      null,
-     687,
+     770,
      10
     ]
    ],
-   "note": "2024-25: 687 applications (all choices) for 10 permits, about 1 in 69"
+   "note": "2025-26: 770 applications (all choices) for 10 permits, about 1 in 77"
   },
   {
    "id": "3001",
    "sp": "deer",
-   "name": "Atoka WMA - Either Sex Gun, 11/22-11/24",
+   "name": "Atoka WMA - Either Sex Gun, 11/21-11/23",
    "q": {
     "res": null,
     "nr": null,
-    "all": 40
+    "all": 30
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     1244,
-     40
+     1353,
+     30
     ]
    ],
-   "note": "2024-25: 1,244 applications (all choices) for 40 permits, about 1 in 31"
+   "note": "2025-26: 1,353 applications (all choices) for 30 permits, about 1 in 45"
   },
   {
    "id": "3007",
    "sp": "deer",
-   "name": "Beaver River WMA, McFarland Unit - Either Sex Gun, 11/23-11/24",
+   "name": "Beaver River WMA, McFarland Unit - Either Sex Gun, 11/22-11/23",
    "q": {
     "res": null,
     "nr": null,
@@ -314,16 +314,16 @@
    "all": [
     [
      null,
-     404,
+     523,
      2
     ]
    ],
-   "note": "2024-25: 404 applications (all choices) for 2 permits, about 1 in 202"
+   "note": "2025-26: 523 applications (all choices) for 2 permits, about 1 in 262"
   },
   {
    "id": "3008",
    "sp": "deer",
-   "name": "Beaver River WMA - Either Sex Gun, 11/23-11/24",
+   "name": "Beaver River WMA - Either Sex Gun, 11/22-11/23",
    "q": {
     "res": null,
     "nr": null,
@@ -334,16 +334,16 @@
    "all": [
     [
      null,
-     417,
+     449,
      2
     ]
    ],
-   "note": "2024-25: 417 applications (all choices) for 2 permits, about 1 in 208"
+   "note": "2025-26: 449 applications (all choices) for 2 permits, about 1 in 224"
   },
   {
    "id": "3020",
    "sp": "deer",
-   "name": "Candy Creek WMA - Either Sex Muzzleloader, 10/26-11/3",
+   "name": "Candy Creek WMA - Either Sex Muzzleloader, 10/25-11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -354,16 +354,16 @@
    "all": [
     [
      null,
-     301,
+     311,
      12
     ]
    ],
-   "note": "2024-25: 301 applications (all choices) for 12 permits, about 1 in 25"
+   "note": "2025-26: 311 applications (all choices) for 12 permits, about 1 in 26"
   },
   {
    "id": "3021",
    "sp": "deer",
-   "name": "Candy Creek WMA - Either Sex Gun, 11/23-12/8",
+   "name": "Candy Creek WMA - Either Sex Gun, 11/22-12/7",
    "q": {
     "res": null,
     "nr": null,
@@ -374,16 +374,16 @@
    "all": [
     [
      null,
-     476,
+     544,
      12
     ]
    ],
-   "note": "2024-25: 476 applications (all choices) for 12 permits, about 1 in 40"
+   "note": "2025-26: 544 applications (all choices) for 12 permits, about 1 in 45"
   },
   {
    "id": "3030",
    "sp": "deer",
-   "name": "Canton WMA - Either Sex Gun, 11/23-11/24",
+   "name": "Canton WMA - Either Sex Gun, 11/22-11/23",
    "q": {
     "res": null,
     "nr": null,
@@ -394,16 +394,16 @@
    "all": [
     [
      null,
-     894,
+     1001,
      75
     ]
    ],
-   "note": "2024-25: 894 applications (all choices) for 75 permits, about 1 in 12"
+   "note": "2025-26: 1,001 applications (all choices) for 75 permits, about 1 in 13"
   },
   {
    "id": "3044",
    "sp": "deer",
-   "name": "Cherokee GMA - Either Sex Gun, 11/16",
+   "name": "Cherokee GMA - Either Sex Gun, 11/12",
    "q": {
     "res": null,
     "nr": null,
@@ -414,16 +414,16 @@
    "all": [
     [
      null,
-     1490,
+     1393,
      60
     ]
    ],
-   "note": "2024-25: 1,490 applications (all choices) for 60 permits, about 1 in 25"
+   "note": "2025-26: 1,393 applications (all choices) for 60 permits, about 1 in 23"
   },
   {
    "id": "3046",
    "sp": "deer",
-   "name": "Cherokee GMA - Either Sex Gun, 11/17",
+   "name": "Cherokee GMA - Either Sex Gun, 11/13",
    "q": {
     "res": null,
     "nr": null,
@@ -434,16 +434,16 @@
    "all": [
     [
      null,
-     941,
+     1101,
      60
     ]
    ],
-   "note": "2024-25: 941 applications (all choices) for 60 permits, about 1 in 16"
+   "note": "2025-26: 1,101 applications (all choices) for 60 permits, about 1 in 18"
   },
   {
    "id": "3060",
    "sp": "deer",
-   "name": "Cookson WMA - Either Sex Muzzleloader, 11/2-11/3",
+   "name": "Cookson WMA - Either Sex Muzzleloader, 11/8-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -454,16 +454,16 @@
    "all": [
     [
      null,
-     1039,
+     1141,
      12
     ]
    ],
-   "note": "2024-25: 1,039 applications (all choices) for 12 permits, about 1 in 87"
+   "note": "2025-26: 1,141 applications (all choices) for 12 permits, about 1 in 95"
   },
   {
    "id": "3061",
    "sp": "deer",
-   "name": "Cookson WMA - Antlerless Only Muzzleloader, 11/2",
+   "name": "Cookson WMA - Antlerless Only Muzzleloader, 11/8",
    "q": {
     "res": null,
     "nr": null,
@@ -474,16 +474,16 @@
    "all": [
     [
      null,
-     91,
+     70,
      23
     ]
    ],
-   "note": "2024-25: 91 applications (all choices) for 23 permits, about 1 in 4"
+   "note": "2025-26: 70 applications (all choices) for 23 permits, about 1 in 3"
   },
   {
    "id": "3062",
    "sp": "deer",
-   "name": "Cookson WMA - Antlerless Only Muzzleloader, 11/3",
+   "name": "Cookson WMA - Antlerless Only Muzzleloader, 11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -494,16 +494,16 @@
    "all": [
     [
      null,
-     54,
+     45,
      23
     ]
    ],
-   "note": "2024-25: 54 applications (all choices) for 23 permits, about 1 in 2"
+   "note": "2025-26: 45 applications (all choices) for 23 permits, about 1 in 2"
   },
   {
    "id": "3063",
    "sp": "deer",
-   "name": "Cookson WMA - Either Sex Gun, 11/9-11/10",
+   "name": "Cookson WMA - Either Sex Gun, 11/1-11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -514,16 +514,16 @@
    "all": [
     [
      null,
-     1928,
+     1940,
      12
     ]
    ],
-   "note": "2024-25: 1,928 applications (all choices) for 12 permits, about 1 in 161"
+   "note": "2025-26: 1,940 applications (all choices) for 12 permits, about 1 in 162"
   },
   {
    "id": "3064",
    "sp": "deer",
-   "name": "Cookson WMA - Antlerless Only Gun, 11/9",
+   "name": "Cookson WMA - Antlerless Only Gun, 11/1",
    "q": {
     "res": null,
     "nr": null,
@@ -538,12 +538,12 @@
      18
     ]
    ],
-   "note": "2024-25: 127 applications (all choices) for 18 permits, about 1 in 7"
+   "note": "2025-26: 127 applications (all choices) for 18 permits, about 1 in 7"
   },
   {
    "id": "3065",
    "sp": "deer",
-   "name": "Cookson WMA - Antlerless Only Gun, 11/10",
+   "name": "Cookson WMA - Antlerless Only Gun, 11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -554,16 +554,16 @@
    "all": [
     [
      null,
-     80,
+     87,
      18
     ]
    ],
-   "note": "2024-25: 80 applications (all choices) for 18 permits, about 1 in 4"
+   "note": "2025-26: 87 applications (all choices) for 18 permits, about 1 in 5"
   },
   {
    "id": "3080",
    "sp": "deer",
-   "name": "Deep Fork NWR - (2) Only 1 Antlered Muzzleloader, 10/14-10/20",
+   "name": "Deep Fork NWR - 2 (Only 1 Antlered) Muzzleloader, 10/13-10/19",
    "q": {
     "res": null,
     "nr": null,
@@ -574,16 +574,16 @@
    "all": [
     [
      null,
-     828,
+     933,
      50
     ]
    ],
-   "note": "2024-25: 828 applications (all choices) for 50 permits, about 1 in 17"
+   "note": "2025-26: 933 applications (all choices) for 50 permits, about 1 in 19"
   },
   {
    "id": "3081",
    "sp": "deer",
-   "name": "Deep Fork NWR - (2) Only 1 Antlered Archery, 11/4-11/30",
+   "name": "Deep Fork NWR - 2 (Only 1 Antlered) Archery, 11/3-11/30",
    "q": {
     "res": null,
     "nr": null,
@@ -594,16 +594,16 @@
    "all": [
     [
      null,
-     733,
+     927,
      300
     ]
    ],
-   "note": "2024-25: 733 applications (all choices) for 300 permits, about 1 in 2"
+   "note": "2025-26: 927 applications (all choices) for 300 permits, about 1 in 3"
   },
   {
    "id": "3090",
    "sp": "deer",
-   "name": "Four Canyon Preserve - Antlerless Only Muzzleloader, 10/18-10/19",
+   "name": "Four Canyon Preserve - Antlerless Only Muzzleloader, 10/17-10/18",
    "q": {
     "res": null,
     "nr": null,
@@ -614,16 +614,16 @@
    "all": [
     [
      null,
-     23,
+     21,
      4
     ]
    ],
-   "note": "2024-25: 23 applications (all choices) for 4 permits, about 1 in 6"
+   "note": "2025-26: 21 applications (all choices) for 4 permits, about 1 in 5"
   },
   {
    "id": "3091",
    "sp": "deer",
-   "name": "Four Canyon Preserve - (2) Either Sex Muzzleloader, 10/18-10/19",
+   "name": "Four Canyon Preserve - 2 (Either Sex) Muzzleloader, 10/17-10/18",
    "q": {
     "res": null,
     "nr": null,
@@ -634,16 +634,16 @@
    "all": [
     [
      null,
-     213,
+     173,
      2
     ]
    ],
-   "note": "2024-25: 213 applications (all choices) for 2 permits, about 1 in 106"
+   "note": "2025-26: 173 applications (all choices) for 2 permits, about 1 in 86"
   },
   {
    "id": "3092",
    "sp": "deer",
-   "name": "Four Canyon Preserve - Antlerless Only Gun, 11/8-11/9",
+   "name": "Four Canyon Preserve - Antlerless Only Gun, 11/7-11/8",
    "q": {
     "res": null,
     "nr": null,
@@ -654,16 +654,16 @@
    "all": [
     [
      null,
-     36,
+     47,
      4
     ]
    ],
-   "note": "2024-25: 36 applications (all choices) for 4 permits, about 1 in 9"
+   "note": "2025-26: 47 applications (all choices) for 4 permits, about 1 in 12"
   },
   {
    "id": "3093",
    "sp": "deer",
-   "name": "Four Canyon Preserve - (2) Either Sex Gun, 11/8-11/9",
+   "name": "Four Canyon Preserve - 2 (Either Sex) Gun, 11/7-11/8",
    "q": {
     "res": null,
     "nr": null,
@@ -674,16 +674,16 @@
    "all": [
     [
      null,
-     468,
+     473,
      2
     ]
    ],
-   "note": "2024-25: 468 applications (all choices) for 2 permits, about 1 in 234"
+   "note": "2025-26: 473 applications (all choices) for 2 permits, about 1 in 236"
   },
   {
    "id": "3110",
    "sp": "deer",
-   "name": "Fort Gibson WRP - (2) Only 1 Antlered Archery, 10/22",
+   "name": "Fort Gibson WRP - 2 (Only 1 Antlered) Archery, 10/21",
    "q": {
     "res": null,
     "nr": null,
@@ -694,16 +694,16 @@
    "all": [
     [
      null,
-     458,
+     575,
      50
     ]
    ],
-   "note": "2024-25: 458 applications (all choices) for 50 permits, about 1 in 9"
+   "note": "2025-26: 575 applications (all choices) for 50 permits, about 1 in 12"
   },
   {
    "id": "3111",
    "sp": "deer",
-   "name": "Fort Gibson WRP - Antlerless Only Muzzleloader, 10/23",
+   "name": "Fort Gibson WRP - Antlerless Only Muzzleloader, 10/22",
    "q": {
     "res": null,
     "nr": null,
@@ -714,16 +714,16 @@
    "all": [
     [
      null,
-     168,
+     149,
      50
     ]
    ],
-   "note": "2024-25: 168 applications (all choices) for 50 permits, about 1 in 3"
+   "note": "2025-26: 149 applications (all choices) for 50 permits, about 1 in 3"
   },
   {
    "id": "3112",
    "sp": "deer",
-   "name": "Fort Gibson WRP - Antlerless Only Muzzleloader, 11/12",
+   "name": "Fort Gibson WRP - Antlerless Only Muzzleloader, 11/18",
    "q": {
     "res": null,
     "nr": null,
@@ -734,16 +734,16 @@
    "all": [
     [
      null,
-     166,
+     137,
      50
     ]
    ],
-   "note": "2024-25: 166 applications (all choices) for 50 permits, about 1 in 3"
+   "note": "2025-26: 137 applications (all choices) for 50 permits, about 1 in 3"
   },
   {
    "id": "3113",
    "sp": "deer",
-   "name": "Fort Gibson WRP - Either Sex Muzzleloader, 11/13",
+   "name": "Fort Gibson WRP - Either Sex Muzzleloader, 11/19",
    "q": {
     "res": null,
     "nr": null,
@@ -754,16 +754,16 @@
    "all": [
     [
      null,
-     954,
+     986,
      25
     ]
    ],
-   "note": "2024-25: 954 applications (all choices) for 25 permits, about 1 in 38"
+   "note": "2025-26: 986 applications (all choices) for 25 permits, about 1 in 39"
   },
   {
    "id": "3114",
    "sp": "deer",
-   "name": "Fort Gibson WRP - Antlerless Only Muzzleloader, 11/13",
+   "name": "Fort Gibson WRP - Antlerless Only Muzzleloader, 11/19",
    "q": {
     "res": null,
     "nr": null,
@@ -774,16 +774,16 @@
    "all": [
     [
      null,
-     121,
+     109,
      25
     ]
    ],
-   "note": "2024-25: 121 applications (all choices) for 25 permits, about 1 in 5"
+   "note": "2025-26: 109 applications (all choices) for 25 permits, about 1 in 4"
   },
   {
    "id": "3120",
    "sp": "deer",
-   "name": "Grady County WMA - Either Sex Muzzleloader, 10/26-11/3",
+   "name": "Grady County WMA - Either Sex Muzzleloader, 10/25-11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -794,16 +794,16 @@
    "all": [
     [
      null,
-     251,
+     243,
      10
     ]
    ],
-   "note": "2024-25: 251 applications (all choices) for 10 permits, about 1 in 25"
+   "note": "2025-26: 243 applications (all choices) for 10 permits, about 1 in 24"
   },
   {
    "id": "3121",
    "sp": "deer",
-   "name": "Grady County WMA - Either Sex Gun, 11/23-12/1",
+   "name": "Grady County WMA - Either Sex Gun, 11/22-11/30",
    "q": {
     "res": null,
     "nr": null,
@@ -814,16 +814,16 @@
    "all": [
     [
      null,
-     503,
+     532,
      10
     ]
    ],
-   "note": "2024-25: 503 applications (all choices) for 10 permits, about 1 in 50"
+   "note": "2025-26: 532 applications (all choices) for 10 permits, about 1 in 53"
   },
   {
    "id": "3150",
    "sp": "deer",
-   "name": "Lexington WMA - (2) 1st Antlerless, 2nd Either Sex Gun, 11/16",
+   "name": "Lexington WMA - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/15",
    "q": {
     "res": null,
     "nr": null,
@@ -834,16 +834,16 @@
    "all": [
     [
      null,
-     702,
+     776,
      135
     ]
    ],
-   "note": "2024-25: 702 applications (all choices) for 135 permits, about 1 in 5"
+   "note": "2025-26: 776 applications (all choices) for 135 permits, about 1 in 6"
   },
   {
    "id": "3151",
    "sp": "deer",
-   "name": "Lexington WMA - (2) 1st Antlerless, 2nd Either Sex Gun, 11/17",
+   "name": "Lexington WMA - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/16",
    "q": {
     "res": null,
     "nr": null,
@@ -854,16 +854,16 @@
    "all": [
     [
      null,
-     428,
+     501,
      135
     ]
    ],
-   "note": "2024-25: 428 applications (all choices) for 135 permits, about 1 in 3"
+   "note": "2025-26: 501 applications (all choices) for 135 permits, about 1 in 4"
   },
   {
    "id": "3152",
    "sp": "deer",
-   "name": "Lexington WMA - (2) 1st Antlerless, 2nd Either Sex Gun, 11/20",
+   "name": "Lexington WMA - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/19",
    "q": {
     "res": null,
     "nr": null,
@@ -874,16 +874,16 @@
    "all": [
     [
      null,
-     343,
+     411,
      135
     ]
    ],
-   "note": "2024-25: 343 applications (all choices) for 135 permits, about 1 in 3"
+   "note": "2025-26: 411 applications (all choices) for 135 permits, about 1 in 3"
   },
   {
    "id": "3153",
    "sp": "deer",
-   "name": "Lexington WMA - (2) 1st Antlerless, 2nd Either Sex Gun, 11/21",
+   "name": "Lexington WMA - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/20",
    "q": {
     "res": null,
     "nr": null,
@@ -894,16 +894,16 @@
    "all": [
     [
      null,
-     279,
+     339,
      135
     ]
    ],
-   "note": "2024-25: 279 applications (all choices) for 135 permits, about 1 in 2"
+   "note": "2025-26: 339 applications (all choices) for 135 permits, about 1 in 3"
   },
   {
    "id": "3160",
    "sp": "deer",
-   "name": "Little River NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/1-11/3",
+   "name": "Little River NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 10/31-11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -914,16 +914,16 @@
    "all": [
     [
      null,
-     665,
+     605,
      30
     ]
    ],
-   "note": "2024-25: 665 applications (all choices) for 30 permits, about 1 in 22"
+   "note": "2025-26: 605 applications (all choices) for 30 permits, about 1 in 20"
   },
   {
    "id": "3161",
    "sp": "deer",
-   "name": "Little River NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/8-11/10",
+   "name": "Little River NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/7-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -934,20 +934,20 @@
    "all": [
     [
      null,
-     692,
+     696,
      30
     ]
    ],
-   "note": "2024-25: 692 applications (all choices) for 30 permits, about 1 in 23"
+   "note": "2025-26: 696 applications (all choices) for 30 permits, about 1 in 23"
   },
   {
    "id": "3170",
    "sp": "deer",
-   "name": "McAlester AAP Physically Challenged - (2) Only 1 Antlered Archery, 10/11-10/13",
+   "name": "McAlester AAP Physically Challenged - 2 (Only 1 Antlered) Archery, 10/10-10/12",
    "q": {
     "res": null,
     "nr": null,
-    "all": 70
+    "all": 80
    },
    "res": null,
    "nr": null,
@@ -955,15 +955,15 @@
     [
      null,
      192,
-     70
+     80
     ]
    ],
-   "note": "2024-25: 192 applications (all choices) for 70 permits, about 1 in 3"
+   "note": "2025-26: 192 applications (all choices) for 80 permits, about 1 in 2"
   },
   {
    "id": "3171",
    "sp": "deer",
-   "name": "McAlester AAP - (2) Only 1 Antlered Archery, 10/18-10/20",
+   "name": "McAlester AAP - 2 (Only 1 Antlered) Archery, 10/17-10/19",
    "q": {
     "res": null,
     "nr": null,
@@ -974,16 +974,16 @@
    "all": [
     [
      null,
-     1967,
+     1980,
      275
     ]
    ],
-   "note": "2024-25: 1,967 applications (all choices) for 275 permits, about 1 in 7"
+   "note": "2025-26: 1,980 applications (all choices) for 275 permits, about 1 in 7"
   },
   {
    "id": "3172",
    "sp": "deer",
-   "name": "McAlester AAP - (2) Only 1 Antlered Archery, 10/25-10/27",
+   "name": "McAlester AAP - 2 (Only 1 Antlered) Archery, 10/24-10/26",
    "q": {
     "res": null,
     "nr": null,
@@ -994,16 +994,16 @@
    "all": [
     [
      null,
-     2823,
+     2664,
      275
     ]
    ],
-   "note": "2024-25: 2,823 applications (all choices) for 275 permits, about 1 in 10"
+   "note": "2025-26: 2,664 applications (all choices) for 275 permits, about 1 in 10"
   },
   {
    "id": "3173",
    "sp": "deer",
-   "name": "McAlester AAP - (2) Only 1 Antlered Archery, 11/1-11/3",
+   "name": "McAlester AAP - 2 (Only 1 Antlered) Archery, 10/31-11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -1014,16 +1014,16 @@
    "all": [
     [
      null,
-     4025,
+     4011,
      275
     ]
    ],
-   "note": "2024-25: 4,025 applications (all choices) for 275 permits, about 1 in 15"
+   "note": "2025-26: 4,011 applications (all choices) for 275 permits, about 1 in 15"
   },
   {
    "id": "3174",
    "sp": "deer",
-   "name": "McAlester AAP - (2) Only 1 Antlered Archery, 11/8-11/10",
+   "name": "McAlester AAP - 2 (Only 1 Antlered) Archery, 11/7-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -1034,16 +1034,16 @@
    "all": [
     [
      null,
-     4718,
+     5038,
      275
     ]
    ],
-   "note": "2024-25: 4,718 applications (all choices) for 275 permits, about 1 in 17"
+   "note": "2025-26: 5,038 applications (all choices) for 275 permits, about 1 in 18"
   },
   {
    "id": "3175",
    "sp": "deer",
-   "name": "McAlester AAP - (2) Only 1 Antlered Archery, 11/15-11/17",
+   "name": "McAlester AAP - 2 (Only 1 Antlered) Archery, 11/14-11/16",
    "q": {
     "res": null,
     "nr": null,
@@ -1054,16 +1054,16 @@
    "all": [
     [
      null,
-     4365,
+     4811,
      275
     ]
    ],
-   "note": "2024-25: 4,365 applications (all choices) for 275 permits, about 1 in 16"
+   "note": "2025-26: 4,811 applications (all choices) for 275 permits, about 1 in 17"
   },
   {
    "id": "3190",
    "sp": "deer",
-   "name": "McCurtain Co. WA - Either Sex Gun, 11/8-11/10",
+   "name": "McCurtain Co. WA - Either Sex Gun, 11/7-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -1074,16 +1074,16 @@
    "all": [
     [
      null,
-     921,
+     888,
      16
     ]
    ],
-   "note": "2024-25: 921 applications (all choices) for 16 permits, about 1 in 58"
+   "note": "2025-26: 888 applications (all choices) for 16 permits, about 1 in 56"
   },
   {
    "id": "3201",
    "sp": "deer",
-   "name": "McGee Creek WMA - Either Sex Gun, 11/22-11/24",
+   "name": "McGee Creek WMA - Either Sex Gun, 11/21-11/23",
    "q": {
     "res": null,
     "nr": null,
@@ -1094,16 +1094,16 @@
    "all": [
     [
      null,
-     1354,
+     1293,
      65
     ]
    ],
-   "note": "2024-25: 1,354 applications (all choices) for 65 permits, about 1 in 21"
+   "note": "2025-26: 1,293 applications (all choices) for 65 permits, about 1 in 20"
   },
   {
    "id": "3203",
    "sp": "deer",
-   "name": "Neosho WMA - Either Sex Muzzleloader, 11/9-11/10",
+   "name": "Neosho WMA - Either Sex Muzzleloader, 11/8-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -1114,16 +1114,16 @@
    "all": [
     [
      null,
-     190,
+     237,
      6
     ]
    ],
-   "note": "2024-25: 190 applications (all choices) for 6 permits, about 1 in 32"
+   "note": "2025-26: 237 applications (all choices) for 6 permits, about 1 in 40"
   },
   {
    "id": "3206",
    "sp": "deer",
-   "name": "Oka'Yanahli Preserve - (2) Antlerless Only Gun, 10/4-10/6",
+   "name": "Oka'Yanahli Preserve - 2 (Antlerless Only) Gun, 10/3-10/5",
    "q": {
     "res": null,
     "nr": null,
@@ -1134,16 +1134,16 @@
    "all": [
     [
      null,
-     72,
+     116,
      7
     ]
    ],
-   "note": "2024-25: 72 applications (all choices) for 7 permits, about 1 in 10"
+   "note": "2025-26: 116 applications (all choices) for 7 permits, about 1 in 17"
   },
   {
    "id": "3207",
    "sp": "deer",
-   "name": "Oka'Yanahli Preserve - (2) Antlerless Only Gun, 12/13-12/15",
+   "name": "Oka'Yanahli Preserve - 2 (Antlerless Only) Gun, 12/12-12/14",
    "q": {
     "res": null,
     "nr": null,
@@ -1154,16 +1154,16 @@
    "all": [
     [
      null,
-     60,
+     92,
      7
     ]
    ],
-   "note": "2024-25: 60 applications (all choices) for 7 permits, about 1 in 9"
+   "note": "2025-26: 92 applications (all choices) for 7 permits, about 1 in 13"
   },
   {
    "id": "3210",
    "sp": "deer",
-   "name": "Okmulgee GMA - (2) Only 1 Antlered Gun, 11/16-11/17",
+   "name": "Okmulgee GMA - 2 (Only 1 Antlered) Gun, 11/15-11/16",
    "q": {
     "res": null,
     "nr": null,
@@ -1174,16 +1174,16 @@
    "all": [
     [
      null,
-     1185,
+     1324,
      30
     ]
    ],
-   "note": "2024-25: 1,185 applications (all choices) for 30 permits, about 1 in 40"
+   "note": "2025-26: 1,324 applications (all choices) for 30 permits, about 1 in 44"
   },
   {
    "id": "3220",
    "sp": "deer",
-   "name": "Osage-Western Wall WMA - Either Sex Muzzleloader, 10/30-11/3",
+   "name": "Osage-Western Wall WMA - Either Sex Muzzleloader, 11/7-11/11",
    "q": {
     "res": null,
     "nr": null,
@@ -1194,16 +1194,16 @@
    "all": [
     [
      null,
-     1014,
+     1051,
      10
     ]
    ],
-   "note": "2024-25: 1,014 applications (all choices) for 10 permits, about 1 in 101"
+   "note": "2025-26: 1,051 applications (all choices) for 10 permits, about 1 in 105"
   },
   {
    "id": "3223",
    "sp": "deer",
-   "name": "Pontotoc Ridge Preserve - (2) Antlerless Only Gun, 10/4-10/6",
+   "name": "Pontotoc Ridge Preserve - 2 (Antlerless Only) Gun, 10/3-10/5",
    "q": {
     "res": null,
     "nr": null,
@@ -1214,16 +1214,16 @@
    "all": [
     [
      null,
-     52,
+     63,
      6
     ]
    ],
-   "note": "2024-25: 52 applications (all choices) for 6 permits, about 1 in 9"
+   "note": "2025-26: 63 applications (all choices) for 6 permits, about 1 in 10"
   },
   {
    "id": "3224",
    "sp": "deer",
-   "name": "Pontotoc Ridge Preserve - (2) Antlerless Only Gun, 10/11-10/13",
+   "name": "Pontotoc Ridge Preserve - 2 (Antlerless Only) Gun, 10/10-10/12",
    "q": {
     "res": null,
     "nr": null,
@@ -1234,16 +1234,16 @@
    "all": [
     [
      null,
-     44,
+     55,
      6
     ]
    ],
-   "note": "2024-25: 44 applications (all choices) for 6 permits, about 1 in 7"
+   "note": "2025-26: 55 applications (all choices) for 6 permits, about 1 in 9"
   },
   {
    "id": "3225",
    "sp": "deer",
-   "name": "Pontotoc Ridge Preserve - (2) Antlerless Only Gun, 12/13-12/15",
+   "name": "Pontotoc Ridge Preserve - 2 (Antlerless Only) Gun, 12/12-12/14",
    "q": {
     "res": null,
     "nr": null,
@@ -1254,16 +1254,16 @@
    "all": [
     [
      null,
-     44,
+     60,
      6
     ]
    ],
-   "note": "2024-25: 44 applications (all choices) for 6 permits, about 1 in 7"
+   "note": "2025-26: 60 applications (all choices) for 6 permits, about 1 in 10"
   },
   {
    "id": "3230",
    "sp": "deer",
-   "name": "Pushmataha WMA - Either Sex Muzzleloader, 11/22-11/24",
+   "name": "Pushmataha WMA - Either Sex Muzzleloader, 12/5-12/7",
    "q": {
     "res": null,
     "nr": null,
@@ -1274,20 +1274,180 @@
    "all": [
     [
      null,
-     1123,
+     1149,
      50
     ]
    ],
-   "note": "2024-25: 1,123 applications (all choices) for 50 permits, about 1 in 22"
+   "note": "2025-26: 1,149 applications (all choices) for 50 permits, about 1 in 23"
   },
   {
    "id": "3240",
    "sp": "deer",
-   "name": "Salt Plains NWR - (2) Only 1 Antlered Archery, 12/2-12/5",
+   "name": "Salt Plains NWR - 2 (Only 1 Antlered) Archery, 12/1-12/4",
    "q": {
     "res": null,
     "nr": null,
     "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     455,
+     25
+    ]
+   ],
+   "note": "2025-26: 455 applications (all choices) for 25 permits, about 1 in 18"
+  },
+  {
+   "id": "3241",
+   "sp": "deer",
+   "name": "Salt Plains NWR - 2 (Only 1 Antlered) Archery, 12/1-12/4",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     423,
+     10
+    ]
+   ],
+   "note": "2025-26: 423 applications (all choices) for 10 permits, about 1 in 42"
+  },
+  {
+   "id": "3242",
+   "sp": "deer",
+   "name": "Salt Plains NWR - 2 (1st Antlerless, 2nd Either Sex) Muzzleloader, 11/3-11/5",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     897,
+     25
+    ]
+   ],
+   "note": "2025-26: 897 applications (all choices) for 25 permits, about 1 in 36"
+  },
+  {
+   "id": "3243",
+   "sp": "deer",
+   "name": "Salt Plains NWR - 2 (1st Antlerless, 2nd Either Sex) Muzzleloader, 11/3-11/5",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     685,
+     10
+    ]
+   ],
+   "note": "2025-26: 685 applications (all choices) for 10 permits, about 1 in 68"
+  },
+  {
+   "id": "3244",
+   "sp": "deer",
+   "name": "Salt Plains NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/12-11/14",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     2212,
+     25
+    ]
+   ],
+   "note": "2025-26: 2,212 applications (all choices) for 25 permits, about 1 in 88"
+  },
+  {
+   "id": "3245",
+   "sp": "deer",
+   "name": "Salt Plains NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/12-11/14",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1741,
+     10
+    ]
+   ],
+   "note": "2025-26: 1,741 applications (all choices) for 10 permits, about 1 in 174"
+  },
+  {
+   "id": "3246",
+   "sp": "deer",
+   "name": "Salt Plains NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/17-11/19",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1542,
+     25
+    ]
+   ],
+   "note": "2025-26: 1,542 applications (all choices) for 25 permits, about 1 in 62"
+  },
+  {
+   "id": "3247",
+   "sp": "deer",
+   "name": "Salt Plains NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/17-11/19",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     1277,
+     10
+    ]
+   ],
+   "note": "2025-26: 1,277 applications (all choices) for 10 permits, about 1 in 128"
+  },
+  {
+   "id": "3275",
+   "sp": "deer",
+   "name": "Sans Bois WMA - Either Sex Muzzleloader, 11/7-11/9",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 15
    },
    "res": null,
    "nr": null,
@@ -1295,175 +1455,15 @@
     [
      null,
      388,
-     25
-    ]
-   ],
-   "note": "2024-25: 388 applications (all choices) for 25 permits, about 1 in 16"
-  },
-  {
-   "id": "3241",
-   "sp": "deer",
-   "name": "Salt Plains NWR Wilderness Area - (2) Only 1 Antlered Archery, 12/2-12/5",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 10
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     375,
-     10
-    ]
-   ],
-   "note": "2024-25: 375 applications (all choices) for 10 permits, about 1 in 38"
-  },
-  {
-   "id": "3242",
-   "sp": "deer",
-   "name": "Salt Plains NWR - (2) 1st Antlerless, 2nd Either Sex Muzzleloader, 11/4-11/6",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 25
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     883,
-     25
-    ]
-   ],
-   "note": "2024-25: 883 applications (all choices) for 25 permits, about 1 in 35"
-  },
-  {
-   "id": "3243",
-   "sp": "deer",
-   "name": "Salt Plains NWR Wilderness Area - (2) 1st Antlerless, 2nd Either Sex Muzzleloader, 11/4-11/6",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 10
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     703,
-     10
-    ]
-   ],
-   "note": "2024-25: 703 applications (all choices) for 10 permits, about 1 in 70"
-  },
-  {
-   "id": "3244",
-   "sp": "deer",
-   "name": "Salt Plains NWR - (2) 1st Antlerless, 2nd Either Sex Gun, 11/12-11/14",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 25
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     2101,
-     25
-    ]
-   ],
-   "note": "2024-25: 2,101 applications (all choices) for 25 permits, about 1 in 84"
-  },
-  {
-   "id": "3245",
-   "sp": "deer",
-   "name": "Salt Plains NWR Wilderness Area - (2) 1st Antlerless, 2nd Either Sex Gun, 11/12-11/14",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 10
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     1695,
-     10
-    ]
-   ],
-   "note": "2024-25: 1,695 applications (all choices) for 10 permits, about 1 in 170"
-  },
-  {
-   "id": "3246",
-   "sp": "deer",
-   "name": "Salt Plains NWR - (2) 1st Antlerless, 2nd Either Sex Gun, 11/18-11/20",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 25
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     1554,
-     25
-    ]
-   ],
-   "note": "2024-25: 1,554 applications (all choices) for 25 permits, about 1 in 62"
-  },
-  {
-   "id": "3247",
-   "sp": "deer",
-   "name": "Salt Plains NWR Wilderness Area - (2) 1st Antlerless, 2nd Either Sex Gun, 11/18-11/20",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 10
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     1159,
-     10
-    ]
-   ],
-   "note": "2024-25: 1,159 applications (all choices) for 10 permits, about 1 in 116"
-  },
-  {
-   "id": "3275",
-   "sp": "deer",
-   "name": "Sans Bois WMA - Either Sex Muzzleloader, 11/8-11/10",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 15
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     350,
      15
     ]
    ],
-   "note": "2024-25: 350 applications (all choices) for 15 permits, about 1 in 23"
+   "note": "2025-26: 388 applications (all choices) for 15 permits, about 1 in 26"
   },
   {
    "id": "3276",
    "sp": "deer",
-   "name": "Sans Bois WMA - Either Sex Gun, 10/25-10/27",
+   "name": "Sans Bois WMA - Either Sex Gun, 10/24-10/26",
    "q": {
     "res": null,
     "nr": null,
@@ -1474,16 +1474,16 @@
    "all": [
     [
      null,
-     644,
+     668,
      15
     ]
    ],
-   "note": "2024-25: 644 applications (all choices) for 15 permits, about 1 in 43"
+   "note": "2025-26: 668 applications (all choices) for 15 permits, about 1 in 45"
   },
   {
    "id": "3280",
    "sp": "deer",
-   "name": "Sequoyah NWR - (2) Only 1 Antlered Archery, 11/11-11/15",
+   "name": "Sequoyah NWR - 2 (Only 1 Antlered) Archery, 11/10-11/14",
    "q": {
     "res": null,
     "nr": null,
@@ -1494,16 +1494,16 @@
    "all": [
     [
      null,
-     961,
+     1089,
      30
     ]
    ],
-   "note": "2024-25: 961 applications (all choices) for 30 permits, about 1 in 32"
+   "note": "2025-26: 1,089 applications (all choices) for 30 permits, about 1 in 36"
   },
   {
    "id": "3281",
    "sp": "deer",
-   "name": "Sequoyah NWR - (2) Antlerless Only Muzzleloader, 10/30-11/1",
+   "name": "Sequoyah NWR - 2 (Antlerless Only) Muzzleloader, 10/29-10/31",
    "q": {
     "res": null,
     "nr": null,
@@ -1514,16 +1514,16 @@
    "all": [
     [
      null,
-     263,
+     243,
      30
     ]
    ],
-   "note": "2024-25: 263 applications (all choices) for 30 permits, about 1 in 9"
+   "note": "2025-26: 243 applications (all choices) for 30 permits, about 1 in 8"
   },
   {
    "id": "3282",
    "sp": "deer",
-   "name": "Sequoyah NWR - (2) Antlerless Only Muzzleloader, 11/20-11/22",
+   "name": "Sequoyah NWR - 2 (Antlerless Only) Muzzleloader, 11/19-11/21",
    "q": {
     "res": null,
     "nr": null,
@@ -1534,16 +1534,16 @@
    "all": [
     [
      null,
-     220,
+     223,
      30
     ]
    ],
-   "note": "2024-25: 220 applications (all choices) for 30 permits, about 1 in 7"
+   "note": "2025-26: 223 applications (all choices) for 30 permits, about 1 in 7"
   },
   {
    "id": "3283",
    "sp": "deer",
-   "name": "Sequoyah NWR - (2) Antlerless Only Muzzleloader, 12/4-12/6",
+   "name": "Sequoyah NWR - 2 (Antlerless Only) Muzzleloader, 12/3-12/5",
    "q": {
     "res": null,
     "nr": null,
@@ -1554,16 +1554,16 @@
    "all": [
     [
      null,
-     222,
+     228,
      30
     ]
    ],
-   "note": "2024-25: 222 applications (all choices) for 30 permits, about 1 in 7"
+   "note": "2025-26: 228 applications (all choices) for 30 permits, about 1 in 8"
   },
   {
    "id": "3284",
    "sp": "deer",
-   "name": "Sequoyah NWR (Refuge Islands) - (2) Only 1 Antlered Archery, 11/11-11/15",
+   "name": "Sequoyah NWR, Refuge Islands - 2 (Only 1 Antlered) Archery, 11/10-11/14",
    "q": {
     "res": null,
     "nr": null,
@@ -1578,32 +1578,32 @@
      4
     ]
    ],
-   "note": "2024-25: 74 applications (all choices) for 4 permits, about 1 in 18"
+   "note": "2025-26: 74 applications (all choices) for 4 permits, about 1 in 18"
   },
   {
    "id": "3286",
    "sp": "deer",
-   "name": "Sequoyah Resort Park - (2) 1 Either Sex, 1 Antlerless Archery, 12/7-12/8",
+   "name": "Sequoyah Resort Park - 2 (1 Either Sex, 1 Antlerless) Archery, 12/6-12/7",
    "q": {
     "res": null,
     "nr": null,
-    "all": 20
+    "all": 24
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     980,
-     20
+     1113,
+     24
     ]
    ],
-   "note": "2024-25: 980 applications (all choices) for 20 permits, about 1 in 49"
+   "note": "2025-26: 1,113 applications (all choices) for 24 permits, about 1 in 46"
   },
   {
    "id": "3290",
    "sp": "deer",
-   "name": "Spavinaw GMA - Either Sex Gun, 10/26-10/27",
+   "name": "Spavinaw GMA - Either Sex Gun, 10/25-10/26",
    "q": {
     "res": null,
     "nr": null,
@@ -1614,16 +1614,16 @@
    "all": [
     [
      null,
-     1218,
+     1286,
      20
     ]
    ],
-   "note": "2024-25: 1,218 applications (all choices) for 20 permits, about 1 in 61"
+   "note": "2025-26: 1,286 applications (all choices) for 20 permits, about 1 in 64"
   },
   {
    "id": "3291",
    "sp": "deer",
-   "name": "Spavinaw GMA - Antlerless Only Gun, 10/26-10/27",
+   "name": "Spavinaw GMA - Antlerless Only Gun, 10/25-10/26",
    "q": {
     "res": null,
     "nr": null,
@@ -1634,16 +1634,16 @@
    "all": [
     [
      null,
-     150,
+     176,
      30
     ]
    ],
-   "note": "2024-25: 150 applications (all choices) for 30 permits, about 1 in 5"
+   "note": "2025-26: 176 applications (all choices) for 30 permits, about 1 in 6"
   },
   {
    "id": "3300",
    "sp": "deer",
-   "name": "Tishomingo NWR - (2) 1st Antlerless, 2nd Either Sex Gun, 12/12-12/13",
+   "name": "Tishomingo NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/20-11/21",
    "q": {
     "res": null,
     "nr": null,
@@ -1654,16 +1654,16 @@
    "all": [
     [
      null,
-     751,
+     775,
      20
     ]
    ],
-   "note": "2024-25: 751 applications (all choices) for 20 permits, about 1 in 38"
+   "note": "2025-26: 775 applications (all choices) for 20 permits, about 1 in 39"
   },
   {
    "id": "3320",
    "sp": "deer",
-   "name": "Washita NWR - Antlerless Only Gun, 11/5-11/6",
+   "name": "Washita NWR - Antlerless Only Gun, 11/11-11/12",
    "q": {
     "res": null,
     "nr": null,
@@ -1678,32 +1678,32 @@
      5
     ]
    ],
-   "note": "2024-25: 122 applications (all choices) for 5 permits, about 1 in 24"
+   "note": "2025-26: 122 applications (all choices) for 5 permits, about 1 in 24"
   },
   {
    "id": "3340",
    "sp": "deer",
-   "name": "Wichita Mts. NWR - Antlered Only Gun, 11/19-11/21",
+   "name": "Wichita Mountains WR - Antlered Only Gun, 11/18-11/20",
    "q": {
     "res": null,
     "nr": null,
-    "all": 20
+    "all": 30
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     7304,
-     20
+     8067,
+     30
     ]
    ],
-   "note": "2024-25: 7,304 applications (all choices) for 20 permits, about 1 in 365"
+   "note": "2025-26: 8,067 applications (all choices) for 30 permits, about 1 in 269"
   },
   {
    "id": "3341",
    "sp": "deer",
-   "name": "Wichita Mts. NWR - Antlerless Only Gun, 11/19-11/21",
+   "name": "Wichita Mts. NWR - Antlerless Only Gun, 11/18-11/20",
    "q": {
     "res": null,
     "nr": null,
@@ -1714,16 +1714,16 @@
    "all": [
     [
      null,
-     549,
+     514,
      40
     ]
    ],
-   "note": "2024-25: 549 applications (all choices) for 40 permits, about 1 in 14"
+   "note": "2025-26: 514 applications (all choices) for 40 permits, about 1 in 13"
   },
   {
    "id": "3350",
    "sp": "deer",
-   "name": "Salt Plains State Park - (2) Only 1 Antlered Archery, 10/14-10/17",
+   "name": "Salt Plains State Park - 2 (Only 1 Antlered) Archery, 10/14-10/17",
    "q": {
     "res": null,
     "nr": null,
@@ -1734,16 +1734,16 @@
    "all": [
     [
      null,
-     319,
+     349,
      10
     ]
    ],
-   "note": "2024-25: 319 applications (all choices) for 10 permits, about 1 in 32"
+   "note": "2025-26: 349 applications (all choices) for 10 permits, about 1 in 35"
   },
   {
    "id": "3351",
    "sp": "deer",
-   "name": "Salt Plains State Park - (2) Only 1 Antlered Archery, 12/9-12/12",
+   "name": "Salt Plains State Park - 2 (Only 1 Antlered) Archery, 12/8-12/11",
    "q": {
     "res": null,
     "nr": null,
@@ -1754,16 +1754,16 @@
    "all": [
     [
      null,
-     338,
+     354,
      10
     ]
    ],
-   "note": "2024-25: 338 applications (all choices) for 10 permits, about 1 in 34"
+   "note": "2025-26: 354 applications (all choices) for 10 permits, about 1 in 35"
   },
   {
    "id": "3370",
    "sp": "deer",
-   "name": "Tishomingo NWR - (2) Only 1 Antlered Archery, 11/9-11/17",
+   "name": "Tishomingo NWR - 2 (Only 1 Antlered) Archery, 11/8-11/16",
    "q": {
     "res": null,
     "nr": null,
@@ -1774,16 +1774,16 @@
    "all": [
     [
      null,
-     551,
+     556,
      20
     ]
    ],
-   "note": "2024-25: 551 applications (all choices) for 20 permits, about 1 in 28"
+   "note": "2025-26: 556 applications (all choices) for 20 permits, about 1 in 28"
   },
   {
    "id": "5006",
    "sp": "deer",
-   "name": "Youth: Beaver River WMA, McFarland Unit - Either Sex Gun, 10/18-10/20",
+   "name": "Youth: Beaver River WMA, McFarland Unit - Either-Sex Gun, 10/17-10/19",
    "q": {
     "res": null,
     "nr": null,
@@ -1794,16 +1794,16 @@
    "all": [
     [
      null,
-     150,
+     145,
      15
     ]
    ],
-   "note": "2024-25: 150 applications (all choices) for 15 permits, about 1 in 10"
+   "note": "2025-26: 145 applications (all choices) for 15 permits, about 1 in 10"
   },
   {
    "id": "5009",
    "sp": "deer",
-   "name": "Youth: Camp Gruber Cantonment - (2) 1st Antlerless, 2nd Either Sex Muzzleloader, 11/29-12/1",
+   "name": "Youth: Camp Gruber Cantonment - 2 (1st Antlerless, 2nd Either Sex) Muzzleloader, 11/28-11/30",
    "q": {
     "res": null,
     "nr": null,
@@ -1814,16 +1814,16 @@
    "all": [
     [
      null,
-     116,
+     130,
      40
     ]
    ],
-   "note": "2024-25: 116 applications (all choices) for 40 permits, about 1 in 3"
+   "note": "2025-26: 130 applications (all choices) for 40 permits, about 1 in 3"
   },
   {
    "id": "5010",
    "sp": "deer",
-   "name": "Youth: Cherokee GMA - Either Sex Gun, 11/2-11/3",
+   "name": "Youth: Cherokee GMA - Either-Sex Gun, 11/1-11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -1834,16 +1834,16 @@
    "all": [
     [
      null,
-     146,
+     168,
      50
     ]
    ],
-   "note": "2024-25: 146 applications (all choices) for 50 permits, about 1 in 3"
+   "note": "2025-26: 168 applications (all choices) for 50 permits, about 1 in 3"
   },
   {
    "id": "5014",
    "sp": "deer",
-   "name": "Youth: Canton WRP Gun, 11/9-11/17",
+   "name": "Youth: Canton WRP Gun, 11/8-11/16",
    "q": {
     "res": null,
     "nr": null,
@@ -1854,156 +1854,16 @@
    "all": [
     [
      null,
-     79,
+     102,
      2
     ]
    ],
-   "note": "2024-25: 79 applications (all choices) for 2 permits, about 1 in 40"
+   "note": "2025-26: 102 applications (all choices) for 2 permits, about 1 in 51"
   },
   {
    "id": "5015",
    "sp": "deer",
-   "name": "Youth: Canton WRP Gun, 12/14-12/22",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 2
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     43,
-     2
-    ]
-   ],
-   "note": "2024-25: 43 applications (all choices) for 2 permits, about 1 in 22"
-  },
-  {
-   "id": "5020",
-   "sp": "deer",
-   "name": "Youth: Cookson WMA - Either Sex Gun, 10/26-10/27",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 30
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     169,
-     30
-    ]
-   ],
-   "note": "2024-25: 169 applications (all choices) for 30 permits, about 1 in 6"
-  },
-  {
-   "id": "5025",
-   "sp": "deer",
-   "name": "Youth: Cross Timbers WMA - Antlerless Only Gun, 11/23-12/1",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 30
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     19,
-     19
-    ]
-   ],
-   "note": "2024-25: 19 applications (all choices) for 30 permits, fewer applicants than permits"
-  },
-  {
-   "id": "5030",
-   "sp": "deer",
-   "name": "Youth: Deep Fork NWR - (2) Only 1 Antlered Muzzleloader, 10/21-10/27",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 25
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     43,
-     25
-    ]
-   ],
-   "note": "2024-25: 43 applications (all choices) for 25 permits, about 1 in 2"
-  },
-  {
-   "id": "5035",
-   "sp": "deer",
-   "name": "Youth: Eufaula Lake COE Gun, 11/1-11/3",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 5
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     94,
-     5
-    ]
-   ],
-   "note": "2024-25: 94 applications (all choices) for 5 permits, about 1 in 19"
-  },
-  {
-   "id": "5040",
-   "sp": "deer",
-   "name": "Youth: Fort Cobb WMA and SP - Antlerless Only Muzzleloader/Shotgun, 10/12-10/13",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 25
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     17,
-     17
-    ]
-   ],
-   "note": "2024-25: 17 applications (all choices) for 25 permits, fewer applicants than permits"
-  },
-  {
-   "id": "5050",
-   "sp": "deer",
-   "name": "Youth: Fort Gibson WRP - (2) Only 1 Antlered Muzzleloader, 11/9",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 20
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     60,
-     20
-    ]
-   ],
-   "note": "2024-25: 60 applications (all choices) for 20 permits, about 1 in 3"
-  },
-  {
-   "id": "5053",
-   "sp": "deer",
-   "name": "Youth: Heyburn COE - (2) Only 1 Antlered Gun, 12/13-12/15",
+   "name": "Youth: Canton WRP Gun, 12/13-12/21",
    "q": {
     "res": null,
     "nr": null,
@@ -2018,32 +1878,12 @@
      2
     ]
    ],
-   "note": "2024-25: 58 applications (all choices) for 2 permits, about 1 in 29"
+   "note": "2025-26: 58 applications (all choices) for 2 permits, about 1 in 29"
   },
   {
-   "id": "5055",
+   "id": "5020",
    "sp": "deer",
-   "name": "Youth: Kaw Lake COE - (2) 1 Either Sex, 1 Doe Gun, 11/1-11/3",
-   "q": {
-    "res": null,
-    "nr": null,
-    "all": 6
-   },
-   "res": null,
-   "nr": null,
-   "all": [
-    [
-     null,
-     129,
-     6
-    ]
-   ],
-   "note": "2024-25: 129 applications (all choices) for 6 permits, about 1 in 22"
-  },
-  {
-   "id": "5060",
-   "sp": "deer",
-   "name": "Youth: Hugo WMA - Either Sex Gun, 10/11-10/13",
+   "name": "Youth: Cookson WMA - Either-Sex Gun, 10/25-10/26",
    "q": {
     "res": null,
     "nr": null,
@@ -2054,16 +1894,156 @@
    "all": [
     [
      null,
-     76,
+     146,
      30
     ]
    ],
-   "note": "2024-25: 76 applications (all choices) for 30 permits, about 1 in 3"
+   "note": "2025-26: 146 applications (all choices) for 30 permits, about 1 in 5"
+  },
+  {
+   "id": "5025",
+   "sp": "deer",
+   "name": "Youth: Cross Timbers WMA - Antlerless Only Gun, 11/22-11/30",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     16,
+     16
+    ]
+   ],
+   "note": "2025-26: 16 applications (all choices) for 30 permits, fewer applicants than permits"
+  },
+  {
+   "id": "5030",
+   "sp": "deer",
+   "name": "Youth: Deep Fork NWR - 2 (Only 1 Antlered) Muzzleloader, 10/20-10/26",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     70,
+     25
+    ]
+   ],
+   "note": "2025-26: 70 applications (all choices) for 25 permits, about 1 in 3"
+  },
+  {
+   "id": "5035",
+   "sp": "deer",
+   "name": "Youth: Eufaula CoE - Gaines Creek PUA Gun, 10/31-11/2",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     72,
+     5
+    ]
+   ],
+   "note": "2025-26: 72 applications (all choices) for 5 permits, about 1 in 14"
+  },
+  {
+   "id": "5040",
+   "sp": "deer",
+   "name": "Youth: Fort Cobb WMA and SP - Antlerless Only  , 10/18-10/19",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 25
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     22,
+     22
+    ]
+   ],
+   "note": "2025-26: 22 applications (all choices) for 25 permits, fewer applicants than permits"
+  },
+  {
+   "id": "5050",
+   "sp": "deer",
+   "name": "Youth: Fort Gibson WRP - 2 (Only 1 Antlered) Muzzleloader, 11/15",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     71,
+     20
+    ]
+   ],
+   "note": "2025-26: 71 applications (all choices) for 20 permits, about 1 in 4"
+  },
+  {
+   "id": "5055",
+   "sp": "deer",
+   "name": "Youth: Kaw Lake CoE - 2 (1 Either Sex, 1 Doe) Gun, 11/7-11/9",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     172,
+     6
+    ]
+   ],
+   "note": "2025-26: 172 applications (all choices) for 6 permits, about 1 in 29"
+  },
+  {
+   "id": "5060",
+   "sp": "deer",
+   "name": "Youth: Hugo WMA - Either-Sex Gun, 10/10-10/12",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": [
+    [
+     null,
+     108,
+     30
+    ]
+   ],
+   "note": "2025-26: 108 applications (all choices) for 30 permits, about 1 in 4"
   },
   {
    "id": "5061",
    "sp": "deer",
-   "name": "Youth: Hugo Lake COE (Kiamichi Park) - (2) Only 1 Antlered Gun, 10/11-10/13",
+   "name": "Youth: Hugo Lake CoE (Kiamichi Park) - 2 (Only 1 Antlered). Gun, 10/10-10/12",
    "q": {
     "res": null,
     "nr": null,
@@ -2074,16 +2054,16 @@
    "all": [
     [
      null,
-     112,
+     168,
      10
     ]
    ],
-   "note": "2024-25: 112 applications (all choices) for 10 permits, about 1 in 11"
+   "note": "2025-26: 168 applications (all choices) for 10 permits, about 1 in 17"
   },
   {
    "id": "5062",
    "sp": "deer",
-   "name": "Youth: Hugo Lake COE (Kiamichi Park) - (2) Only 1 Antlered Gun, 12/13-12/15",
+   "name": "Youth: Hugo Lake CoE (Kiamichi Park) - 2 (Only 1 Antlered) Gun, 12/12-12/14",
    "q": {
     "res": null,
     "nr": null,
@@ -2094,16 +2074,16 @@
    "all": [
     [
      null,
-     114,
+     142,
      10
     ]
    ],
-   "note": "2024-25: 114 applications (all choices) for 10 permits, about 1 in 11"
+   "note": "2025-26: 142 applications (all choices) for 10 permits, about 1 in 14"
   },
   {
    "id": "5070",
    "sp": "deer",
-   "name": "Youth: James Collins WMA - Either Sex Gun, 10/18-10/20",
+   "name": "Youth: James Collins WMA - Either-Sex Gun, 10/17-10/19",
    "q": {
     "res": null,
     "nr": null,
@@ -2114,16 +2094,16 @@
    "all": [
     [
      null,
-     162,
+     148,
      40
     ]
    ],
-   "note": "2024-25: 162 applications (all choices) for 40 permits, about 1 in 4"
+   "note": "2025-26: 148 applications (all choices) for 40 permits, about 1 in 4"
   },
   {
    "id": "5071",
    "sp": "deer",
-   "name": "Youth: James Collins WMA - Either Sex Gun, 10/25-10/27",
+   "name": "Youth: James Collins WMA - Either-Sex Gun, 10/24-10/26",
    "q": {
     "res": null,
     "nr": null,
@@ -2134,36 +2114,36 @@
    "all": [
     [
      null,
-     200,
+     210,
      40
     ]
    ],
-   "note": "2024-25: 200 applications (all choices) for 40 permits, about 1 in 5"
+   "note": "2025-26: 210 applications (all choices) for 40 permits, about 1 in 5"
   },
   {
    "id": "5080",
    "sp": "deer",
-   "name": "Youth: Keystone COE - (2) Only 1 Antlered Gun, 12/6-12/8",
+   "name": "Youth: Keystone/Heyburn CoE - 2 (Only 1 Antlered) Gun, 12/5-12/7",
    "q": {
     "res": null,
     "nr": null,
-    "all": 8
+    "all": 11
    },
    "res": null,
    "nr": null,
    "all": [
     [
      null,
-     132,
-     8
+     125,
+     11
     ]
    ],
-   "note": "2024-25: 132 applications (all choices) for 8 permits, about 1 in 16"
+   "note": "2025-26: 125 applications (all choices) for 11 permits, about 1 in 11"
   },
   {
    "id": "5085",
    "sp": "deer",
-   "name": "Youth: Little River NWR - 2 Deer (Only 1 Antlered) Gun, 10/25-10/27",
+   "name": "Youth: Little River NWR - 2 Deer (Only 1 Antlered) Gun, 10/24-10/26",
    "q": {
     "res": null,
     "nr": null,
@@ -2174,16 +2154,16 @@
    "all": [
     [
      null,
-     20,
+     36,
      15
     ]
    ],
-   "note": "2024-25: 20 applications (all choices) for 15 permits, about 1 in 1"
+   "note": "2025-26: 36 applications (all choices) for 15 permits, about 1 in 2"
   },
   {
    "id": "5090",
    "sp": "deer",
-   "name": "Youth: McAlester AAP - Doe Shotgun, 11/29-12/1",
+   "name": "Youth: McAlester AAP - Doe Shotgun, 11/28-11/30",
    "q": {
     "res": null,
     "nr": null,
@@ -2198,12 +2178,12 @@
      25
     ]
    ],
-   "note": "2024-25: 34 applications (all choices) for 25 permits, about 1 in 1"
+   "note": "2025-26: 34 applications (all choices) for 25 permits, about 1 in 1"
   },
   {
    "id": "5095",
    "sp": "deer",
-   "name": "Youth: Neosho WMA - Either Sex Muzzleloader, 10/12-10/13",
+   "name": "Youth: Neosho WMA - Either-Sex Muzzleloader, 10/11-10/12",
    "q": {
     "res": null,
     "nr": null,
@@ -2214,16 +2194,16 @@
    "all": [
     [
      null,
-     4,
-     4
+     12,
+     6
     ]
    ],
-   "note": "2024-25: 4 applications (all choices) for 6 permits, fewer applicants than permits"
+   "note": "2025-26: 12 applications (all choices) for 6 permits, about 1 in 2"
   },
   {
    "id": "5096",
    "sp": "deer",
-   "name": "Youth: Neosho WMA - Either Sex Gun, 11/2-11/3",
+   "name": "Youth: Neosho WMA - Either-Sex Gun, 11/1-11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -2234,16 +2214,16 @@
    "all": [
     [
      null,
-     14,
+     34,
      6
     ]
    ],
-   "note": "2024-25: 14 applications (all choices) for 6 permits, about 1 in 2"
+   "note": "2025-26: 34 applications (all choices) for 6 permits, about 1 in 6"
   },
   {
    "id": "5111",
    "sp": "deer",
-   "name": "Youth: Okmulgee GMA - (2) Only 1 Antlered Gun, 11/9-11/10",
+   "name": "Youth: Okmulgee GMA - 2 (Only 1 Antlered) Gun, 11/8-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -2254,16 +2234,16 @@
    "all": [
     [
      null,
-     85,
+     98,
      20
     ]
    ],
-   "note": "2024-25: 85 applications (all choices) for 20 permits, about 1 in 4"
+   "note": "2025-26: 98 applications (all choices) for 20 permits, about 1 in 5"
   },
   {
    "id": "5130",
    "sp": "deer",
-   "name": "Youth: Pine Creek WMA - (2) Only 1 Antlered Gun, 11/8-11/10",
+   "name": "Youth: Pine Creek WMA - 2 (Only 1 Antlered) Gun, 11/7-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -2274,16 +2254,16 @@
    "all": [
     [
      null,
-     67,
+     96,
      25
     ]
    ],
-   "note": "2024-25: 67 applications (all choices) for 25 permits, about 1 in 3"
+   "note": "2025-26: 96 applications (all choices) for 25 permits, about 1 in 4"
   },
   {
    "id": "5140",
    "sp": "deer",
-   "name": "Youth: Pushmataha WMA - Either Sex Gun, 10/25-10/27",
+   "name": "Youth: Pushmataha WMA - Either-Sex Gun, 10/24-10/26",
    "q": {
     "res": null,
     "nr": null,
@@ -2294,16 +2274,16 @@
    "all": [
     [
      null,
-     108,
+     92,
      35
     ]
    ],
-   "note": "2024-25: 108 applications (all choices) for 35 permits, about 1 in 3"
+   "note": "2025-26: 92 applications (all choices) for 35 permits, about 1 in 3"
   },
   {
    "id": "5141",
    "sp": "deer",
-   "name": "Youth: Pushmataha WMA - Either Sex Gun, 11/8-11/10",
+   "name": "Youth: Pushmataha WMA - Either-Sex Gun, 11/7-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -2314,16 +2294,16 @@
    "all": [
     [
      null,
-     137,
+     146,
      35
     ]
    ],
-   "note": "2024-25: 137 applications (all choices) for 35 permits, about 1 in 4"
+   "note": "2025-26: 146 applications (all choices) for 35 permits, about 1 in 4"
   },
   {
    "id": "5150",
    "sp": "deer",
-   "name": "Youth: Salt Plains NWR - (2) 1st Antlerless, 2nd Either Sex Gun, 11/1-11/3",
+   "name": "Youth: Salt Plains NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 10/24-10/26",
    "q": {
     "res": null,
     "nr": null,
@@ -2334,16 +2314,16 @@
    "all": [
     [
      null,
-     142,
+     150,
      25
     ]
    ],
-   "note": "2024-25: 142 applications (all choices) for 25 permits, about 1 in 6"
+   "note": "2025-26: 150 applications (all choices) for 25 permits, about 1 in 6"
   },
   {
    "id": "5160",
    "sp": "deer",
-   "name": "Youth: Sequoyah NWR - (2) Only 1 Antlered Muzzleloader, 10/18-10/20",
+   "name": "Youth: Sequoyah NWR - 2 (Only 1 Antlered) Muzzleloader, 10/17-10/19",
    "q": {
     "res": null,
     "nr": null,
@@ -2354,16 +2334,16 @@
    "all": [
     [
      null,
-     129,
+     124,
      30
     ]
    ],
-   "note": "2024-25: 129 applications (all choices) for 30 permits, about 1 in 4"
+   "note": "2025-26: 124 applications (all choices) for 30 permits, about 1 in 4"
   },
   {
    "id": "5170",
    "sp": "deer",
-   "name": "Youth: Sequoyah Resort Park - (2) 1 Either Sex, 1 Antlerless Muzzleloader, 12/14-12/15",
+   "name": "Youth: Sequoyah Resort Park - 2 (1 Either Sex, 1 Antlerless) Muzzleloader, 12/13-12/14",
    "q": {
     "res": null,
     "nr": null,
@@ -2374,16 +2354,16 @@
    "all": [
     [
      null,
-     199,
+     196,
      16
     ]
    ],
-   "note": "2024-25: 199 applications (all choices) for 16 permits, about 1 in 12"
+   "note": "2025-26: 196 applications (all choices) for 16 permits, about 1 in 12"
   },
   {
    "id": "5175",
    "sp": "deer",
-   "name": "Youth: Skiatook COE - (2) Only 1 Antlered Gun, 11/29-12/1",
+   "name": "Youth: Skiatook CoE - 2 (Only 1 Antlered) Gun, 12/5-12/7",
    "q": {
     "res": null,
     "nr": null,
@@ -2394,16 +2374,16 @@
    "all": [
     [
      null,
-     104,
+     116,
      4
     ]
    ],
-   "note": "2024-25: 104 applications (all choices) for 4 permits, about 1 in 26"
+   "note": "2025-26: 116 applications (all choices) for 4 permits, about 1 in 29"
   },
   {
    "id": "5180",
    "sp": "deer",
-   "name": "Youth: Spavinaw GMA - Either Sex Muzzleloader, 11/2-11/3",
+   "name": "Youth: Spavinaw GMA - Either-Sex Muzzleloader, 11/1-11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -2414,16 +2394,16 @@
    "all": [
     [
      null,
-     37,
-     37
+     55,
+     40
     ]
    ],
-   "note": "2024-25: 37 applications (all choices) for 40 permits, fewer applicants than permits"
+   "note": "2025-26: 55 applications (all choices) for 40 permits, about 1 in 1"
   },
   {
    "id": "5181",
    "sp": "deer",
-   "name": "Youth: Spavinaw GMA - Either Sex Gun, 11/8-11/10",
+   "name": "Youth: Spavinaw GMA - Either-Sex Gun, 11/7-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -2434,16 +2414,16 @@
    "all": [
     [
      null,
-     115,
+     140,
      40
     ]
    ],
-   "note": "2024-25: 115 applications (all choices) for 40 permits, about 1 in 3"
+   "note": "2025-26: 140 applications (all choices) for 40 permits, about 1 in 4"
   },
   {
    "id": "5190",
    "sp": "deer",
-   "name": "Youth: Tenkiller COE - (2) Only 1 Antlered Gun, 11/1-11/3",
+   "name": "Youth: Tenkiller CoE - 2 (Only 1 Antlered) Gun, 10/31-11/2",
    "q": {
     "res": null,
     "nr": null,
@@ -2454,16 +2434,16 @@
    "all": [
     [
      null,
-     101,
+     109,
      10
     ]
    ],
-   "note": "2024-25: 101 applications (all choices) for 10 permits, about 1 in 10"
+   "note": "2025-26: 109 applications (all choices) for 10 permits, about 1 in 11"
   },
   {
    "id": "5200",
    "sp": "deer",
-   "name": "Youth: Texoma COE (Burns Run) - (2) Only 1 Antlered Gun, 11/8-11/10",
+   "name": "Youth: Texoma CoE (Burns Run) - 2 (Only 1 Antlered) Gun, 11/7-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -2474,16 +2454,16 @@
    "all": [
     [
      null,
-     116,
+     122,
      6
     ]
    ],
-   "note": "2024-25: 116 applications (all choices) for 6 permits, about 1 in 19"
+   "note": "2025-26: 122 applications (all choices) for 6 permits, about 1 in 20"
   },
   {
    "id": "5201",
    "sp": "deer",
-   "name": "Youth: Texoma COE (Lakeside) - (2) Only 1 Antlered Gun, 11/15-11/17",
+   "name": "Youth: Texoma CoE (Lakeside) - 2 (Only 1 Antlered) Gun, 11/14-11/16",
    "q": {
     "res": null,
     "nr": null,
@@ -2494,16 +2474,16 @@
    "all": [
     [
      null,
-     113,
+     121,
      8
     ]
    ],
-   "note": "2024-25: 113 applications (all choices) for 8 permits, about 1 in 14"
+   "note": "2025-26: 121 applications (all choices) for 8 permits, about 1 in 15"
   },
   {
    "id": "5210",
    "sp": "deer",
-   "name": "Youth: Tishomingo NWR - (2) 1st Antlerless, 2nd Either Sex Gun, 10/17-10/18",
+   "name": "Youth: Tishomingo NWR - 2 (1st Antlerless, 2nd Either Sex) Gun, 10/23-10/24",
    "q": {
     "res": null,
     "nr": null,
@@ -2514,16 +2494,16 @@
    "all": [
     [
      null,
-     86,
+     108,
      20
     ]
    ],
-   "note": "2024-25: 86 applications (all choices) for 20 permits, about 1 in 4"
+   "note": "2025-26: 108 applications (all choices) for 20 permits, about 1 in 5"
   },
   {
    "id": "5220",
    "sp": "deer",
-   "name": "Youth: USDA Grazinglands R.L. - (2) 1st Antlerless, 2nd Either Sex Gun, 11/8-11/9",
+   "name": "Youth: USDA Grazinglands R.L. - 2 (1st Antlerless, 2nd Either Sex) Gun, 11/7-11/8",
    "q": {
     "res": null,
     "nr": null,
@@ -2534,16 +2514,16 @@
    "all": [
     [
      null,
-     105,
+     109,
      20
     ]
    ],
-   "note": "2024-25: 105 applications (all choices) for 20 permits, about 1 in 5"
+   "note": "2025-26: 109 applications (all choices) for 20 permits, about 1 in 5"
   },
   {
    "id": "5221",
    "sp": "deer",
-   "name": "Youth: USDA Grazinglands R.L. - (2) 1st Antlerless, 2nd Either Sex Gun, 12/13-12/14",
+   "name": "Youth: USDA Grazinglands R.L. - 2 (1st Antlerless, 2nd Either Sex) Gun, 12/12-12/13",
    "q": {
     "res": null,
     "nr": null,
@@ -2554,16 +2534,16 @@
    "all": [
     [
      null,
-     81,
+     102,
      10
     ]
    ],
-   "note": "2024-25: 81 applications (all choices) for 10 permits, about 1 in 8"
+   "note": "2025-26: 102 applications (all choices) for 10 permits, about 1 in 10"
   },
   {
    "id": "5240",
    "sp": "deer",
-   "name": "Youth: Washita NWR - Antlerless Only Gun, 10/11-10/12",
+   "name": "Youth: Washita NWR - Antlerless Only Gun, 10/10-10/11",
    "q": {
     "res": null,
     "nr": null,
@@ -2574,16 +2554,16 @@
    "all": [
     [
      null,
-     31,
+     46,
      10
     ]
    ],
-   "note": "2024-25: 31 applications (all choices) for 10 permits, about 1 in 3"
+   "note": "2025-26: 46 applications (all choices) for 10 permits, about 1 in 5"
   },
   {
    "id": "5260",
    "sp": "deer",
-   "name": "Youth: Washita NWR - Antlerless Only Gun, 11/1-11/2",
+   "name": "Youth: Washita NWR - Antlerless Only Gun, 11/7-11/8",
    "q": {
     "res": null,
     "nr": null,
@@ -2594,16 +2574,16 @@
    "all": [
     [
      null,
-     30,
+     40,
      10
     ]
    ],
-   "note": "2024-25: 30 applications (all choices) for 10 permits, about 1 in 3"
+   "note": "2025-26: 40 applications (all choices) for 10 permits, about 1 in 4"
   },
   {
    "id": "5270",
    "sp": "deer",
-   "name": "Youth: Waurika Lake COE - Antlerless Only Gun, 11/2-11/3",
+   "name": "Youth: Waurika Lake CoE - Antlerless Only Gun, 11/8-11/9",
    "q": {
     "res": null,
     "nr": null,
@@ -2614,11 +2594,11 @@
    "all": [
     [
      null,
-     13,
+     14,
      5
     ]
    ],
-   "note": "2024-25: 13 applications (all choices) for 5 permits, about 1 in 3"
+   "note": "2025-26: 14 applications (all choices) for 5 permits, about 1 in 3"
   }
  ]
 }
