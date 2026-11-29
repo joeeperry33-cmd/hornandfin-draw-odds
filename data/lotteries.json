@@ -216,6 +216,34 @@
    "cost": "$20 per raffle ticket, up to 30 tickets",
    "how": "Not a points draw: each $20 ticket is one chance in the raffle. A second permit is auctioned by a conservation nonprofit. First elk season since reintroduction is October 2027.",
    "url": "https://www.ncwildlife.gov/hunting/license-types-and-fees/permit-hunting-opportunities"
+  },
+  {
+   "st": "hi",
+   "name": "Lanai axis deer lottery (archery, youth, muzzleloader, general rifle)",
+   "sp": "Deer",
+   "tags": null,
+   "apps": null,
+   "tags_txt": "Hunters drawn per weekend hunt (175 youth in 2026); counts per hunt not published",
+   "apps_txt": "Not published",
+   "year": "2026",
+   "window": "Mid-Oct to mid-Nov online at gohunthawaii.ehawaii.gov; drawing early Dec",
+   "cost": "$10 application; tag $20 Hawaii resident, $125 nonresident (youth free)",
+   "how": "Random public drawing for one either-sex axis deer per hunt drawn. Archery Feb, youth and muzzleloader Mar, general rifle 11 weekends Mar-May. Lanai residents have their own drawing first and non-Lanai participation is limited.",
+   "url": "https://dlnr.hawaii.gov/recreation/files/2025/10/2026-Axis-Deer-Hunt-Announcement.pdf"
+  },
+  {
+   "st": "il",
+   "name": "Illinois county firearm and muzzleloader deer permit lotteries",
+   "sp": "Deer",
+   "tags": null,
+   "apps": null,
+   "tags_txt": "County quotas (remaining permits posted after each lottery)",
+   "apps_txt": "Not published",
+   "year": "2026",
+   "window": "Residents first lottery in spring; nonresidents from the second lottery; leftovers over the counter",
+   "cost": "See IDNR permit fees",
+   "how": "Random computer lottery by county, no points. Residents get the first lottery to themselves and residents rejected earlier get priority later. Nonresident archery permits (25,000 cap) are a separate June lottery.",
+   "url": "https://dnr.illinois.gov/hunting/deerfirearmmuzzleloader.html"
   }
  ]
 }
