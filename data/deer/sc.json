@@ -1,0 +1,15 @@
+{
+ "season": "2024",
+ "total": 190707,
+ "bucks": 90670,
+ "hunters": 190330,
+ "hunters_label": "deer hunters (survey estimate)",
+ "success": 60,
+ "success_label": "of hunters took at least one deer",
+ "sources": [
+  {
+   "name": "SCDNR 2024 deer harvest report",
+   "url": "https://dnr.sc.gov/wildlife/deer/2024DeerHarvestReport.html"
+  }
+ ]
+}

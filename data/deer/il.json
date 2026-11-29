@@ -1,0 +1,13 @@
+{
+ "season": "2025-26",
+ "total": 174006,
+ "hunters": 581765,
+ "hunters_label": "deer permits issued",
+ "note": "46.2% of the harvest was antlered.",
+ "sources": [
+  {
+   "name": "Illinois DNR 2025-2026 deer harvest report",
+   "url": "https://v3-wp.huntillinois.org/wp-content/uploads/2026/04/2025-2026-Illinois-Deer-Harvest-Report.pdf"
+  }
+ ]
+}
