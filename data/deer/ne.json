@@ -1,0 +1,18 @@
+{
+ "season": "2024",
+ "hunters": 81700,
+ "hunters_label": "deer permit holders (about)",
+ "success": 39.6,
+ "success_label": "hunters who took a deer",
+ "note": "From check station and permit records: 38.6% of residents and 45.2% of nonresidents took a deer. In the November firearm season, 40% of permits filled.",
+ "sources": [
+  {
+   "name": "Nebraska Game and Parks 2025 Deer Hunter Survey Report",
+   "url": "https://outdoornebraska.gov/wp-content/uploads/2025/07/2025-Deer-Hunter-Survey-Report.pdf"
+  },
+  {
+   "name": "NGPC: Firearm deer harvest down 2% statewide",
+   "url": "https://outdoornebraska.gov/about/press-events/news/firearm-deer-harvest-down-2-statewide"
+  }
+ ]
+}

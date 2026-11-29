@@ -148,11 +148,11 @@ def fees_section(st, name):
 def deer_section(st, name):
     """Static statewide deer harvest from data/deer/<st>.json."""
     d = load(f'data/deer/{st}.json')
-    if not d or not d.get('total'):
+    if not d or not (d.get('total') or d.get('success') is not None):
         return ''
     def n(v):
         return f'{v:,}'
-    cards = [('Deer taken', n(d['total']))]
+    cards = [('Deer taken', n(d['total']))] if d.get('total') else []
     if d.get('bucks'):
         cards.append(('Bucks', n(d['bucks'])))
     if d.get('hunters'):
@@ -163,7 +163,7 @@ def deer_section(st, name):
     src = ' '.join(f'<a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["name"])}</a>.' for x in d.get('sources', []))
     note = (e(d['note']) + ' ') if d.get('note') else ''
     return (f'<h2 id="deer-harvest">How deer hunters did in {e(name)}</h2>'
-            f'<p>Statewide deer harvest for the {e(d["season"])} season, from the state\'s own report.</p>'
+            f'<p>Statewide deer {"harvest" if d.get("total") else "hunter success"} for the {e(d["season"])} season, from the state\'s own report.</p>'
             '<style>.hf-dh{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}.hf-dh-t{flex:1 1 140px;background:#F6F1E6;border-radius:10px;padding:12px 14px}'
             '.hf-dh-t b{display:block;font-size:24px;color:#2F3B2A}.hf-dh-t span{font-size:14px;color:#6B6252}</style>'
             f'<div class="hf-dh">{tiles}</div><p style="font-size:14px;color:#6B6252">{note}Source: {src}</p>')

@@ -1,0 +1,16 @@
+{
+ "season": "2023-24",
+ "total": 89390,
+ "bucks": 49100,
+ "hunters": 171993,
+ "hunters_label": "deer permits issued",
+ "success": 54.5,
+ "success_label": "hunter success",
+ "note": "Kansas has not posted its 2024-25 table yet. White-tailed deer 88,096 and mule deer 1,294.",
+ "sources": [
+  {
+   "name": "KDWP Kansas Deer Harvest Table 2023-24",
+   "url": "https://ftp.ksoutdoors.com/content/download/57544/622150/version/1/file/KansasDeerHarvestTable_2023-24.pdf"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "season": "2025",
+ "total": 40844,
+ "bucks": 40496,
+ "hunters": 306462,
+ "hunters_label": "deer tags",
+ "note": "State estimate. Hunters reported 24,093 deer on their tags; CDFW adjusts for tags never reported. Does not include landowner (PLM and Section 554) hunts.",
+ "sources": [
+  {
+   "name": "CDFW 2025 California Deer Harvest Statistics",
+   "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=245246&inline"
+  }
+ ]
+}

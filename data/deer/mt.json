@@ -1,0 +1,14 @@
+{
+ "season": "2024",
+ "total": 86106,
+ "bucks": 63865,
+ "hunters": 147857,
+ "hunters_label": "deer hunters",
+ "note": "State estimate: 47,018 white-tailed deer and 39,087 mule deer. 2025 estimates are not final yet.",
+ "sources": [
+  {
+   "name": "Montana FWP Harvest Estimates (deer, 2024, all districts)",
+   "url": "https://myfwp.mt.gov/fwpPub/harvestReports"
+  }
+ ]
+}
