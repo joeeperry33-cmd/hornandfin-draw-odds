@@ -208,6 +208,7 @@ def build(st, A, F, S, G, C):
     ag = A[st]
     name = ag['state']
     draw = load(f'data/{st}.json')
+    lots = [] if draw else [x for x in (load('data/lotteries.json') or {}).get('draws', []) if x['st'] == st]
     hubd = load(f'data/hub/{st}.json')
     guides = (G.get(st) or {}).get('guides', [])
     points = (G.get(st) or {}).get('points')
@@ -234,6 +235,8 @@ def build(st, A, F, S, G, C):
         have.append('our hunting guides')
     if draw:
         have.append("last season's draw odds" + (' and hunter success' if hubd else ''))
+    elif lots:
+        have.append('its lottery draws')
     have.append('fishing links')
     have.append('the guides and outfitters who work here')
     parts.append(f'<p>{intro[0]}: {join(have)}.</p>')
@@ -243,6 +246,8 @@ def build(st, A, F, S, G, C):
         jump.append(('hunting', 'Hunting guides'))
     if draw:
         jump.append(('draw', 'Draw odds' + (' &amp; success' if hubd else '')))
+    elif lots:
+        jump.append(('draw', 'Lottery draws'))
     if fees_ok(st):
         jump.append(('licenses', 'License prices'))
     jump += [('fishing', 'Fishing'), ('outfitters', 'Find a guide'), ('official', 'Official links')]
@@ -272,6 +277,17 @@ def build(st, A, F, S, G, C):
                      f'<p class="hf-cta-text">Every {e(name)} {e(join(game))} hunt in our draw odds tool, with last year\'s official results for residents and nonresidents.{pts}</p>'
                      f'<p class="hf-cta-btn-wrap"><a class="hf-cta-btn" href="/hunting-guides/draw-odds/?state={st}&amp;species={sps[0]}">Open {e(name)} draw odds</a></p></div>')
         parts.append('<p>Want to compare states? <a href="/hunting-guides/compare-hunts/">Compare hunts across the country</a> by draw odds and hunter success.</p>')
+    elif lots:
+        parts.append(f'<h2 id="draw">Lottery draws in {e(name)}</h2>')
+        R = (load('data/rules.json') or {}).get(st, {}).get('species', {})
+        ptsd = [SPN.get(k, k) for k, v in R.items() if v.get('system') not in (None, 'none', 'random')]
+        lead = (f'{e(name)} draws {e(join(ptsd)).lower()} permits with points (see the rules in the draw odds tool). Its no-points lotteries:' if ptsd
+                else f'{e(name)} has no points draw for big game. These are its limited-entry lotteries, where every application has the same chance each year:')
+        parts.append(f'<p>{lead}</p><ul>'
+                     + ''.join(f'<li><b>{e(x["name"])}</b>: {e(x["tags_txt"])}' + (f' for {e(x["apps_txt"])}' + ('' if 'applic' in x['apps_txt'] else ' applicants') if x.get('apps') else '') + f'. <a href="{e(x["url"])}" rel="noopener">State page</a></li>' for x in lots) + '</ul>')
+        parts.append(f'<div class="hf-cta"><p class="hf-cta-eyebrow">Draw odds tool</p><p class="hf-cta-title">See {e(name)} lottery odds</p>'
+                     f'<p class="hf-cta-text">Tags, applicants, odds and your chance over five years for each {e(name)} lottery.</p>'
+                     f'<p class="hf-cta-btn-wrap"><a class="hf-cta-btn" href="/hunting-guides/draw-odds/?state={st}&amp;species={lots[0]["sp"].lower()}">Open {e(name)} draw odds</a></p></div>')
 
     resd = load(f'data/resident/{st}.json')
     if resd and resd.get('rows'):
