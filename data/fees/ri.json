@@ -1,21 +1,68 @@
 {
  "state": "ri",
  "checked": "2026-11-28",
- "year": 2026,
+ "year": "2026-27",
  "sources": [
   {
    "name": "RI DEM freshwater fishing license fees",
    "url": "https://dem.ri.gov/programs/managementservices/licenses/freshwater-fishing-license-fees.php"
   },
   {
-   "name": "RI DEM hunting license fees",
-   "url": "https://dem.ri.gov/office-divisions/fish-wildlife/wildlife-hunting/liscense-fees"
+   "name": "Rhode Island hunting licenses and fees (official regulations)",
+   "url": "https://www.eregulations.com/rhodeisland/hunting/licenses-fees/"
   }
  ],
- "base": [],
+ "base": [
+  {
+   "label": "Hunting license (15 and older)",
+   "res": 24,
+   "nr": 65
+  },
+  {
+   "label": "Combination hunting and fishing license",
+   "res": 43,
+   "nr": null
+  },
+  {
+   "label": "Junior hunting license (12-14)",
+   "res": 14,
+   "nr": 40
+  },
+  {
+   "label": "Nonresident 3-day tourist hunting license",
+   "res": null,
+   "nr": 20
+  }
+ ],
  "app": null,
- "note": "Hunting license and deer permit prices are on the RI DEM hunting fees page linked below.",
- "species": {},
+ "note": "Online prices. Vendor purchases cost a little more. Deer permits are specific to antler type, weapon and zone.",
+ "species": {
+  "deer": {
+   "label": "Deer permit (each)",
+   "res": 14,
+   "nr": 27.5
+  },
+  "deer_pkg": {
+   "label": "All Outdoors deer package (2 antlered + 5 antlerless permits)",
+   "res": 84,
+   "nr": null
+  },
+  "turkey": {
+   "label": "Turkey permit",
+   "res": 9,
+   "nr": 23
+  },
+  "gamebird": {
+   "label": "RI game bird permit",
+   "res": 18.5,
+   "nr": 19.5
+  },
+  "waterfowl": {
+   "label": "State waterfowl stamp",
+   "res": 9,
+   "nr": 10
+  }
+ },
  "fishing": [
   {
    "label": "Freshwater fishing license",
