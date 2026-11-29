@@ -1,0 +1,14 @@
+{
+ "season": "2024-25",
+ "total": 330413,
+ "bucks": 144828,
+ "hunters": 235865,
+ "hunters_label": "deer hunters (phone survey of licensed hunters)",
+ "note": "About 1.4 deer per hunter.",
+ "sources": [
+  {
+   "name": "Alabama 2024-2025 hunter harvest survey",
+   "url": "https://www.outdooralabama.com/sites/default/files/Hunting/Surveys-Reports/2024-2025%20Alabama%20Hunter%20Harvest%20Survey%20Report%20-%20Final.pdf"
+  }
+ ]
+}

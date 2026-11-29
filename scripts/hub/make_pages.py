@@ -145,6 +145,30 @@ def fees_section(st, name):
             + ''.join(rows) + f'</tbody></table><p>{note}Prices can change, and some include vendor or processing fees. Check before you buy: {src}</p></div>')
 
 
+def deer_section(st, name):
+    """Static statewide deer harvest from data/deer/<st>.json."""
+    d = load(f'data/deer/{st}.json')
+    if not d or not d.get('total'):
+        return ''
+    def n(v):
+        return f'{v:,}'
+    cards = [('Deer taken', n(d['total']))]
+    if d.get('bucks'):
+        cards.append(('Bucks', n(d['bucks'])))
+    if d.get('hunters'):
+        cards.append((d.get('hunters_label') or 'Hunters', n(d['hunters'])))
+    if d.get('success') is not None:
+        cards.append(((d.get('success_label') or 'hunter success'), f"{d['success']:g}%"))
+    tiles = ''.join(f'<div class="hf-dh-t"><b>{e(v)}</b><span>{e(k)}</span></div>' for k, v in [(k[:1].upper() + k[1:], v) for k, v in cards])
+    src = ' '.join(f'<a href="{e(x["url"])}" target="_blank" rel="noopener">{e(x["name"])}</a>.' for x in d.get('sources', []))
+    note = (e(d['note']) + ' ') if d.get('note') else ''
+    return (f'<h2 id="deer-harvest">How deer hunters did in {e(name)}</h2>'
+            f'<p>Statewide deer harvest for the {e(d["season"])} season, from the state\'s own report.</p>'
+            '<style>.hf-dh{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}.hf-dh-t{flex:1 1 140px;background:#F6F1E6;border-radius:10px;padding:12px 14px}'
+            '.hf-dh-t b{display:block;font-size:24px;color:#2F3B2A}.hf-dh-t span{font-size:14px;color:#6B6252}</style>'
+            f'<div class="hf-dh">{tiles}</div><p style="font-size:14px;color:#6B6252">{note}Source: {src}</p>')
+
+
 def hero(st, name, shape, sub):
     d, vb = shape['d'], shape['vb']
     cid = 'hfst-clip-' + st
@@ -254,6 +278,10 @@ def build(st, A, F, S, G, C):
         parts.append(f'<h2 id="general-seasons">General-season hunter success in {e(name)}</h2>'
                      f'<p>How hunters did last season on {e(name)}\'s general (over-the-counter) licenses, the hunts most residents buy without a draw.</p>')
         parts.append(f'<div class="hf-hub-res" data-state="{st}"></div>')
+
+    dh = deer_section(st, name)
+    if dh:
+        parts.append(dh)
 
     lic = fees_section(st, name)
     if lic:

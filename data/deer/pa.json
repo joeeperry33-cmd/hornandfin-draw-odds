@@ -1,0 +1,13 @@
+{
+ "season": "2025-26",
+ "total": 505600,
+ "bucks": 185310,
+ "success": 29,
+ "success_label": "of hunters took a buck (estimate)",
+ "sources": [
+  {
+   "name": "Pennsylvania Game Commission harvest estimates",
+   "url": "https://www.pa.gov/agencies/pgc/newsroom/game-commission-releases-deer-harvest-estimates3"
+  }
+ ]
+}

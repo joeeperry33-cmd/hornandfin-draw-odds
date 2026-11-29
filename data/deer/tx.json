@@ -1,0 +1,16 @@
+{
+ "season": "2025-26",
+ "total": 782405,
+ "bucks": 412513,
+ "hunters": 714424,
+ "hunters_label": "white-tailed deer hunters",
+ "success": 63.36,
+ "success_label": "of hunters took at least one deer",
+ "note": "White-tailed deer. Bucks = male harvest.",
+ "sources": [
+  {
+   "name": "Texas Parks and Wildlife harvest surveys",
+   "url": "https://tpwd.texas.gov/huntwild/hunt/planning/harvest_surveys/"
+  }
+ ]
+}

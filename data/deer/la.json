@@ -1,0 +1,13 @@
+{
+ "season": "2025-26",
+ "total": 276200,
+ "hunters": 226200,
+ "hunters_label": "deer hunters (survey estimate)",
+ "note": "Antlered deer were 56.3% of the harvest.",
+ "sources": [
+  {
+   "name": "LDWF 2025-26 hunter harvest survey",
+   "url": "https://www.wlf.louisiana.gov/assets/Resources/Publications/Hunting/LDWF-Hunter-Harvest-Survey-2025-26.pdf"
+  }
+ ]
+}

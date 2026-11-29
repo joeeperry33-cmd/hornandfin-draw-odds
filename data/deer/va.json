@@ -1,0 +1,16 @@
+{
+ "season": "2025-26",
+ "total": 227302,
+ "bucks": 108163,
+ "hunters": 177541,
+ "hunters_label": "deer licenses sold",
+ "success": 56,
+ "success_label": "of license holders reported a deer",
+ "note": "The real rate is likely higher, since some license holders hunted only turkeys.",
+ "sources": [
+  {
+   "name": "Virginia DWR harvest summary",
+   "url": "https://dwr.virginia.gov/blog/virginias-deer-with-justin-folks-breaking-down-the-harvest-summary/"
+  }
+ ]
+}

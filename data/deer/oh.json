@@ -1,0 +1,16 @@
+{
+ "season": "2024-25",
+ "total": 238137,
+ "bucks": 100766,
+ "hunters": 186319,
+ "hunters_label": "resident adult deer hunters",
+ "success": 48.8,
+ "success_label": "of resident adult hunters took at least one deer",
+ "note": "Nonresident hunters: 39,559, with 37.4% success. The 2025-26 final report comes out next summer.",
+ "sources": [
+  {
+   "name": "Ohio DNR annual summary of the deer season",
+   "url": "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/wildlife-management/Pub5304_2024.pdf"
+  }
+ ]
+}

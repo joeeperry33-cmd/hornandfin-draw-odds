@@ -1,0 +1,15 @@
+{
+ "season": "2025",
+ "total": 186368,
+ "bucks": 106437,
+ "hunters": 449056,
+ "hunters_label": "deer hunters",
+ "success": 35.0,
+ "success_label": "took at least one deer",
+ "sources": [
+  {
+   "name": "Minnesota DNR 2025 deer harvest report",
+   "url": "https://files.dnr.state.mn.us/wildlife/deer/reports/harvest/deerharvest_2025.pdf"
+  }
+ ]
+}

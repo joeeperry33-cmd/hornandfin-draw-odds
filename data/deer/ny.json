@@ -1,0 +1,13 @@
+{
+ "season": "2025",
+ "total": 227032,
+ "bucks": 120909,
+ "hunters": 530808,
+ "hunters_label": "licensed deer hunters (about 85% hunted)",
+ "sources": [
+  {
+   "name": "NYSDEC 2025 deer harvest estimates",
+   "url": "https://dec.ny.gov/news/press-releases/2026/5/dec-announces-2025-deer-harvest-estimates"
+  }
+ ]
+}
