@@ -1,0 +1,135 @@
+{
+"state": "IA",
+"year": 2025,
+"survey": "2025-26 White-tailed Deer Program Report (Iowa DNR)",
+"sources": [
+{
+"label": "Iowa DNR White-tailed Deer Program Report, 2025-2026 season results",
+"url": "https://www.iowadnr.gov/media/9773/download"
+}
+],
+"hunts": {
+"Z1-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z2-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z3-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z4-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z5-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z6-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z7-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z8-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z9-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z10-GUN": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z1-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z2-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z3-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z4-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z5-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z6-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z7-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z8-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z9-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+},
+"Z10-BOW": {
+"s": 45.0,
+"h": 6054,
+"k": 2725,
+"note": "statewide for all nonresident any-sex licenses, every zone and season combined; Iowa does not report it by zone"
+}
+},
+"about": "Nonresident any-sex deer license success, statewide (Table 1.1). Nonresident antlerless licenses: 22%.",
+"checked": "2026-11-28"
+}
