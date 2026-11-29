@@ -308,7 +308,38 @@ def wi():
     src = [{'label': f'WDNR: {title}', 'url': url}]
     return year, f'{year} Wisconsin bear season results by zone (Wisconsin DNR, preliminary)', src, H
 
-STATES = {'ca': ca, 'sd': sd, 'nd': nd, 'wi': wi, 'wy': wy, 'ut': ut, 'id': id_, 'or': or_, 'co': co, 'nm': nm, 'nv': nv, 'az': az}
+def wa():
+    """WDFW posts per-hunt special permit harvest pages each spring:
+    /hunting/management/game-harvest/<year>/<page>. Each hunt block has the draw hunt
+    number, applicants, permits, hunters, harvest and success. Keys match data/wa.json."""
+    sys.path.insert(0, HERE)
+    from wa_parse import blocks_from_html
+    pages = {'deer': 'deer-individual', 'elk': 'elk-individual', 'moose': 'moose', 'sheep': 'bighorn-sheep', 'goat': 'mountain-goat'}
+    draw = json.load(open(os.path.join(REPO, 'data', 'wa.json')))
+    ids = {(h['sp'], h['id']) for h in draw['hunts']}
+    for year in (THIS_YEAR, THIS_YEAR - 1, THIS_YEAR - 2):
+        H = {}; src = []
+        try:
+            for sp, pg in pages.items():
+                url = f'https://wdfw.wa.gov/hunting/management/game-harvest/{year}/{pg}'
+                b = blocks_from_html(get(url))
+                if sp == 'deer' and len(b) < 50: raise RuntimeError('too few deer hunts')
+                src.append({'label': f'WDFW {year} {pg.replace("-individual", "").replace("-", " ")} special permit harvest', 'url': url})
+                for i, lst in b.items():
+                    if (sp, i) not in ids: continue
+                    d = lst[0][1]
+                    g = lambda k: int(d[k].replace(',', '')) if d.get(k) not in (None, '', '-') else None
+                    h, k = g('Hunters'), g('Total Harvest')
+                    if not h or k is None: continue
+                    e = {'s': round(100 * k / h, 1), 'h': h, 'k': k}
+                    if h < 5: e['few'] = True
+                    H[f'{sp}:{i}'] = e
+        except Exception as ex:
+            print(f'wa {year}: {ex}'); continue
+        return year, f'WDFW {year} game harvest reports (special permit hunts)', src, H
+    return None
+
+STATES = {'wa': wa, 'ca': ca, 'sd': sd, 'nd': nd, 'wi': wi, 'wy': wy, 'ut': ut, 'id': id_, 'or': or_, 'co': co, 'nm': nm, 'nv': nv, 'az': az}
 
 # ---------- checks + write ----------
 def check_and_write(st, year, survey, sources, H):
