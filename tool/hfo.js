@@ -19,7 +19,7 @@ function loadState(st){if(cache[st]!==undefined)return Promise.resolve(cache[st]
 function loadHarvest(st){if(hcache[st]!==undefined)return Promise.resolve(hcache[st]);return getJSON(BASE+'data/harvest/'+st+'.json').then(function(j){hcache[st]=j;return j}).catch(function(){hcache[st]=null;return null})}
 function hv(id){var H=hcache[S.st];return H&&H.hunts?H.hunts[S.sp+':'+id]||H.hunts[id]||null:null}
 function spct(v){return v==null?'—':Math.round(v)+'%'}
-function succCell(id){var x=hv(id);return x?'<b>'+spct(x.s)+'</b>'+(x.few?'<sup title="Few hunters reported">*</sup>':'')+'<br><span class="hfo-muted">'+x.k+' of '+x.h+'</span>':'<span class="hfo-muted">—</span>'}
+function succCell(id){var x=hv(id);return x?'<b>'+spct(x.s)+'</b>'+(x.few?'<sup title="Few hunters reported">*</sup>':'')+(x.k!=null?'<br><span class="hfo-muted">'+x.k+' of '+x.h+'</span>':'<br><span class="hfo-muted">statewide</span>'):'<span class="hfo-muted">—</span>'}
 function stateName(st){for(var i=0;i<STATES.length;i++)if(STATES[i][0]==st)return STATES[i][1]}
 // ---------- odds math ----------
 function poolsFor(h,data){var keys=[];if(!data.split||h.all){if(h.all)keys.push('all')}
@@ -117,7 +117,7 @@ function renderDetail(){var el=$('hfo-detail'),data=cache[S.st];if(!S.hunt||!dat
   if(!k){h+='<p>No '+(S.res=='res'?'resident':'nonresident')+' applicants or tags in this hunt last year'+(S.res=='nr'?' (it may be resident-only)':'')+'.</p>';el.innerHTML=h;bindClose();return}
   h+='<div class="hfo-big"><div class="hfo-stat"><b>'+pct(now)+'</b><span>'+(pointsSys?'chance last year with '+S.pts+' point'+(S.pts==1?'':'s')+(data.combine&&data.combine[k]?' (points draw + random draw)':''):'of applicants drew last year')+'</span></div>'+
      '<div class="hfo-stat"><b>'+pct(five)+'</b><span>chance of drawing at least once in 5 years'+(pointsSys?', gaining a point each year':'')+', if results look like last year</span></div>'+
-     (hv(h0.id)?'<div class="hfo-stat"><b>'+spct(hv(h0.id).s)+'</b><span>hunter success in '+esc(hv(h0.id).y||hcache[S.st].year)+' ('+hv(h0.id).k+' taken by '+hv(h0.id).h+(hv(h0.id).per_lic?' license holders':' hunters')+(hv(h0.id).unit?' on all licenses in the unit':'')+')</span></div>':'')+
+     (hv(h0.id)?'<div class="hfo-stat"><b>'+spct(hv(h0.id).s)+'</b><span>hunter success in '+esc(hv(h0.id).y||hcache[S.st].year)+(hv(h0.id).k!=null?' ('+hv(h0.id).k+' taken by '+hv(h0.id).h+(hv(h0.id).per_lic?' license holders':' hunters')+(hv(h0.id).unit?' on all licenses in the unit':'')+')':'')+'</span></div>':'')+
      '<div class="hfo-stat"><b>'+(pointsSys?(full==null?'—':full):(h0.q&&h0.q[k]!=null?h0.q[k]:(h0.q&&h0.q.all!=null?h0.q.all:'—')))+'</b><span>'+(pointsSys?(full==null?'points where everyone drew (nobody was guaranteed)':'points where everyone drew last year'):(h0.q&&h0.q[k]!=null?'tags for this pool':'tags in this hunt'))+'</span></div></div>';
   var lvl=null;rows.forEach(function(r){if(r[0]!=null&&r[1]>0&&r[0]<=S.pts&&(lvl==null||r[0]>lvl[0]))lvl=r});if(pointsSys&&lvl&&lvl[1]<5)h+='<p class="hfo-muted">Only '+lvl[1]+' applicant'+(lvl[1]==1?'':'s')+' had '+lvl[0]+' point'+(lvl[0]==1?'':'s')+' last year, so treat that percentage with caution.</p>';
   if(pointsSys&&full!=null&&S.pts<full)h+='<p>You\'re <b>'+(full-S.pts)+' point'+(full-S.pts==1?'':'s')+'</b> short of a sure thing based on last year. Point creep often pushes that line up a point every year or two, so plan on a little longer.</p>';

@@ -1,0 +1,123 @@
+{
+ "state": "KS",
+ "year": "2023-24",
+ "survey": "Kansas statewide deer harvest table 2023-24 (KDWP)",
+ "sources": [
+  {
+   "label": "KDWP Kansas deer harvest table 2023-24",
+   "url": "https://ftp.ksoutdoors.com/content/download/57544/622150/version/1/file/KansasDeerHarvestTable_2023-24.pdf"
+  }
+ ],
+ "about": "Nonresident hunter success, statewide. All-hunter success was 54.5%.",
+ "checked": "2026-11-28",
+ "hunts": {
+  "NR-U1": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U2": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U3": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U4": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U5": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U6": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U7": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U8": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U9": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U10": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U11": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U12": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U13": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U14": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U15": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U16": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U17": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  },
+  "NR-U18": {
+   "s": 57.1,
+   "h": 50223,
+   "k": null,
+   "note": "statewide for all nonresident deer permits in 2023-24 (50,223 permits); Kansas has not posted unit-level or newer figures"
+  }
+ }
+}
