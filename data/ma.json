@@ -1,0 +1,324 @@
+{
+ "state": "MA",
+ "year": 2026,
+ "draw": "2026 Massachusetts antlerless deer permit (ADP) drawing by zone",
+ "system": "random",
+ "choice_basis": "MassWildlife publishes each zone's permit allocation and the share of applicants who won; applicant counts are not published.",
+ "split": false,
+ "sources": [
+  {
+   "label": "MassWildlife: 2026 antlerless deer permit allocation and odds of winning",
+   "url": "https://www.mass.gov/info-details/2026-antlerless-deer-permit-allocation-and-odds-of-winning"
+  },
+  {
+   "label": "MassWildlife: apply for an antlerless deer permit",
+   "url": "https://www.mass.gov/how-to/apply-for-an-antlerless-deer-permit"
+  }
+ ],
+ "notes": [
+  "Antlered deer need no draw; the ADP drawing is only for antlerless deer, by zone.",
+  "2026 winning odds: 100% in every zone except Zone 2 (55%), Zone 4N (86%) and Zone 6 (86%)."
+ ],
+ "hunts": [
+  {
+   "id": "WMZ1",
+   "sp": "deer",
+   "name": "Zone 1 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1450
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 1,450 permits; every applicant drew (100%). 771 surplus permits went on sale Sept. 16, one per zone per day.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ2",
+   "sp": "deer",
+   "name": "Zone 2 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 700
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 700 permits; about 55% of applicants drew. No surplus permits left.",
+   "odds": {
+    "res": 0.55,
+    "nr": 0.55,
+    "res_txt": "55%",
+    "nr_txt": "55%"
+   }
+  },
+  {
+   "id": "WMZ3",
+   "sp": "deer",
+   "name": "Zone 3 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3200
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 3,200 permits; every applicant drew (100%). 2,593 surplus permits went on sale Sept. 16, one per zone per day.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ4N",
+   "sp": "deer",
+   "name": "Zone 4N antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1400
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 1,400 permits; about 86% of applicants drew. No surplus permits left.",
+   "odds": {
+    "res": 0.86,
+    "nr": 0.86,
+    "res_txt": "86%",
+    "nr_txt": "86%"
+   }
+  },
+  {
+   "id": "WMZ4S",
+   "sp": "deer",
+   "name": "Zone 4S antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1250
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 1,250 permits; every applicant drew (100%). 266 surplus permits went on sale Sept. 16, one per zone per day.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ5",
+   "sp": "deer",
+   "name": "Zone 5 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2900
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 2,900 permits; every applicant drew (100%). 120 surplus permits went on sale Sept. 16, one per zone per day.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ6",
+   "sp": "deer",
+   "name": "Zone 6 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 530
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 530 permits; about 86% of applicants drew. No surplus permits left.",
+   "odds": {
+    "res": 0.86,
+    "nr": 0.86,
+    "res_txt": "86%",
+    "nr_txt": "86%"
+   }
+  },
+  {
+   "id": "WMZ7",
+   "sp": "deer",
+   "name": "Zone 7 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4800
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 4,800 permits; every applicant drew (100%). 3,862 surplus permits went on sale Sept. 16, one per zone per day.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ8",
+   "sp": "deer",
+   "name": "Zone 8 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4500
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 4,500 permits; every applicant drew (100%). 2,341 surplus permits went on sale Sept. 16, one per zone per day.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ9",
+   "sp": "deer",
+   "name": "Zone 9 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8350
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 8,350 permits; every applicant drew (100%). 7,598 surplus permits went on sale Sept. 16, one per zone per day.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ10",
+   "sp": "deer",
+   "name": "Zone 10 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: unlimited antlerless permits; every applicant gets one and surplus permits are sold with no limit.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ11",
+   "sp": "deer",
+   "name": "Zone 11 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: unlimited antlerless permits; every applicant gets one and surplus permits are sold with no limit.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ12",
+   "sp": "deer",
+   "name": "Zone 12 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1850
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: 1,850 permits; every applicant drew (100%). 1,175 surplus permits went on sale Sept. 16, one per zone per day.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ13",
+   "sp": "deer",
+   "name": "Zone 13 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: unlimited antlerless permits; every applicant gets one and surplus permits are sold with no limit.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  },
+  {
+   "id": "WMZ14",
+   "sp": "deer",
+   "name": "Zone 14 antlerless deer permit (ADP)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "note": "2026: unlimited antlerless permits; every applicant gets one and surplus permits are sold with no limit.",
+   "odds": {
+    "res": 1.0,
+    "nr": 1.0,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   }
+  }
+ ]
+}

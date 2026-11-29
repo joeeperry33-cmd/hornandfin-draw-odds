@@ -1,0 +1,1626 @@
+{
+ "state": "NY",
+ "year": 2026,
+ "draw": "2026 New York Deer Management Permit (DMP) selection by WMU",
+ "system": "preference",
+ "split": true,
+ "choice_basis": "NYSDEC publishes each WMU's DMP target and the chance of selection as a range (100%, over 2/3, 1/3 to 2/3, under 1/3, points required). Applicant counts are not published.",
+ "sources": [
+  {
+   "label": "NYSDEC: 2026 DMP targets and chances of selection (PDF)",
+   "url": "https://dec.ny.gov/sites/default/files/2025-07/dmpquotas.pdf"
+  },
+  {
+   "label": "NYSDEC: Deer Management Permits",
+   "url": "https://dec.ny.gov/things-to-do/hunting/deer-bear/deer-management-permits"
+  }
+ ],
+ "notes": [
+  "Buck tags come with the big game license; DMPs are antlerless permits drawn by WMU.",
+  "Order of selection: landowners (50+ acres) and disabled veterans, then anyone with 3+ points, then residents with 2, 1, 0 points, then nonresidents with 2, then 1 point.",
+  "WMUs 5A, 5C, 5F, 5G, 5H, 5J, 6F, 6J and 6N have no DMPs by state law.",
+  "Statewide DMP target 2026: 306,073."
+ ],
+ "hunts": [
+  {
+   "id": "1C",
+   "sp": "deer",
+   "name": "WMU 1C Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "3A",
+   "sp": "deer",
+   "name": "WMU 3A Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 175
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0,
+    "nr": 0,
+    "res_txt": "Landowners & vets only",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents landowners & vets only, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: only qualifying landowners and disabled veterans get one.)"
+  },
+  {
+   "id": "3C",
+   "sp": "deer",
+   "name": "WMU 3C Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "3F",
+   "sp": "deer",
+   "name": "WMU 3F Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4400
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "3G",
+   "sp": "deer",
+   "name": "WMU 3G Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5200
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "3H",
+   "sp": "deer",
+   "name": "WMU 3H Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "3J",
+   "sp": "deer",
+   "name": "WMU 3J Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6400
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "3K",
+   "sp": "deer",
+   "name": "WMU 3K Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1400
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "3M",
+   "sp": "deer",
+   "name": "WMU 3M Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "3N",
+   "sp": "deer",
+   "name": "WMU 3N Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3200
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "3P",
+   "sp": "deer",
+   "name": "WMU 3P Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "3R",
+   "sp": "deer",
+   "name": "WMU 3R Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "3S",
+   "sp": "deer",
+   "name": "WMU 3S Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "4A",
+   "sp": "deer",
+   "name": "WMU 4A Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4B",
+   "sp": "deer",
+   "name": "WMU 4B Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3300
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4C",
+   "sp": "deer",
+   "name": "WMU 4C Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1600
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4F",
+   "sp": "deer",
+   "name": "WMU 4F Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 10000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4G",
+   "sp": "deer",
+   "name": "WMU 4G Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2800
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.5,
+    "nr": 0,
+    "res_txt": "1/3 to 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents 1/3 to 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: 1/3 to 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4H",
+   "sp": "deer",
+   "name": "WMU 4H Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2200
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4J",
+   "sp": "deer",
+   "name": "WMU 4J Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "4K",
+   "sp": "deer",
+   "name": "WMU 4K Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents 1/3 to 2/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4L",
+   "sp": "deer",
+   "name": "WMU 4L Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 400
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": null,
+    "nr": 0,
+    "res_txt": "Points needed",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents points needed, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: only applicants with preference points get one.)"
+  },
+  {
+   "id": "4O",
+   "sp": "deer",
+   "name": "WMU 4O Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2100
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": null,
+    "nr": 0,
+    "res_txt": "Points needed",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents points needed, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: only applicants with preference points get one.)"
+  },
+  {
+   "id": "4P",
+   "sp": "deer",
+   "name": "WMU 4P Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4R",
+   "sp": "deer",
+   "name": "WMU 4R Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1900
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4S",
+   "sp": "deer",
+   "name": "WMU 4S Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1200
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4T",
+   "sp": "deer",
+   "name": "WMU 4T Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3900
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4U",
+   "sp": "deer",
+   "name": "WMU 4U Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 300
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.2,
+    "nr": 0,
+    "res_txt": "Under 1/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents under 1/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: under 1/3 of applicants get one.)"
+  },
+  {
+   "id": "4W",
+   "sp": "deer",
+   "name": "WMU 4W Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2100
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4Y",
+   "sp": "deer",
+   "name": "WMU 4Y Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2400
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "4Z",
+   "sp": "deer",
+   "name": "WMU 4Z Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2500
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "5R",
+   "sp": "deer",
+   "name": "WMU 5R Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 9700
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "5S",
+   "sp": "deer",
+   "name": "WMU 5S Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.5,
+    "nr": 0,
+    "res_txt": "1/3 to 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents 1/3 to 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: 1/3 to 2/3 of applicants get one.)"
+  },
+  {
+   "id": "5T",
+   "sp": "deer",
+   "name": "WMU 5T Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 300
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": null,
+    "nr": 0,
+    "res_txt": "Points needed",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents points needed, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: only applicants with preference points get one.)"
+  },
+  {
+   "id": "6A",
+   "sp": "deer",
+   "name": "WMU 6A Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2300
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": null,
+    "nr": 0,
+    "res_txt": "Points needed",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents points needed, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: only applicants with preference points get one.)"
+  },
+  {
+   "id": "6C",
+   "sp": "deer",
+   "name": "WMU 6C Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3800
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.5,
+    "nr": 0,
+    "res_txt": "1/3 to 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents 1/3 to 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: 1/3 to 2/3 of applicants get one.)"
+  },
+  {
+   "id": "6G",
+   "sp": "deer",
+   "name": "WMU 6G Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 21000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "6H",
+   "sp": "deer",
+   "name": "WMU 6H Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 600
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.5,
+    "nr": 0,
+    "res_txt": "1/3 to 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents 1/3 to 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: 1/3 to 2/3 of applicants get one.)"
+  },
+  {
+   "id": "6K",
+   "sp": "deer",
+   "name": "WMU 6K Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6500
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.5,
+    "nr": 0,
+    "res_txt": "1/3 to 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents 1/3 to 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: 1/3 to 2/3 of applicants get one.)"
+  },
+  {
+   "id": "6P",
+   "sp": "deer",
+   "name": "WMU 6P Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "6R",
+   "sp": "deer",
+   "name": "WMU 6R Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6100
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents under 1/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "6S",
+   "sp": "deer",
+   "name": "WMU 6S Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 4200
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0,
+    "res_txt": "Over 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "7A",
+   "sp": "deer",
+   "name": "WMU 7A Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6100
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents under 1/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "7F",
+   "sp": "deer",
+   "name": "WMU 7F Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "7H",
+   "sp": "deer",
+   "name": "WMU 7H Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "7J",
+   "sp": "deer",
+   "name": "WMU 7J Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "7M",
+   "sp": "deer",
+   "name": "WMU 7M Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20200
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents 1/3 to 2/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "7P",
+   "sp": "deer",
+   "name": "WMU 7P Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 3000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.5,
+    "nr": 0,
+    "res_txt": "1/3 to 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents 1/3 to 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: 1/3 to 2/3 of applicants get one.)"
+  },
+  {
+   "id": "7R",
+   "sp": "deer",
+   "name": "WMU 7R Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "7S",
+   "sp": "deer",
+   "name": "WMU 7S Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 12500
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "8A",
+   "sp": "deer",
+   "name": "WMU 8A Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "8C",
+   "sp": "deer",
+   "name": "WMU 8C Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "8F",
+   "sp": "deer",
+   "name": "WMU 8F Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "8G",
+   "sp": "deer",
+   "name": "WMU 8G Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "8H",
+   "sp": "deer",
+   "name": "WMU 8H Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "8J",
+   "sp": "deer",
+   "name": "WMU 8J Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "8M",
+   "sp": "deer",
+   "name": "WMU 8M Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 9800
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "8N",
+   "sp": "deer",
+   "name": "WMU 8N Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "8P",
+   "sp": "deer",
+   "name": "WMU 8P Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6800
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "8R",
+   "sp": "deer",
+   "name": "WMU 8R Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "8S",
+   "sp": "deer",
+   "name": "WMU 8S Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "8T",
+   "sp": "deer",
+   "name": "WMU 8T Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 7500
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "8W",
+   "sp": "deer",
+   "name": "WMU 8W Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "8X",
+   "sp": "deer",
+   "name": "WMU 8X Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 13600
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "8Y",
+   "sp": "deer",
+   "name": "WMU 8Y Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 8700
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents over 2/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9A",
+   "sp": "deer",
+   "name": "WMU 9A Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "9F",
+   "sp": "deer",
+   "name": "WMU 9F Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "9G",
+   "sp": "deer",
+   "name": "WMU 9G Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": "Unlimited"
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 1,
+    "nr": 1,
+    "res_txt": "100%",
+    "nr_txt": "100%"
+   },
+   "note": "Unlimited DMPs: every applicant gets one, and bonus antlerless DMPs are available. No points needed."
+  },
+  {
+   "id": "9H",
+   "sp": "deer",
+   "name": "WMU 9H Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 21800
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9J",
+   "sp": "deer",
+   "name": "WMU 9J Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 17000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents under 1/3. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9K",
+   "sp": "deer",
+   "name": "WMU 9K Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 7000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents 1/3 to 2/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9M",
+   "sp": "deer",
+   "name": "WMU 9M Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6300
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents under 1/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9N",
+   "sp": "deer",
+   "name": "WMU 9N Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5000
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents 1/3 to 2/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9P",
+   "sp": "deer",
+   "name": "WMU 9P Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 6400
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.5,
+    "nr": 0,
+    "res_txt": "1/3 to 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents 1/3 to 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: 1/3 to 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9R",
+   "sp": "deer",
+   "name": "WMU 9R Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2303
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9S",
+   "sp": "deer",
+   "name": "WMU 9S Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 1200
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents under 1/3, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9T",
+   "sp": "deer",
+   "name": "WMU 9T Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2292
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9W",
+   "sp": "deer",
+   "name": "WMU 9W Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2600
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.5,
+    "nr": 0,
+    "res_txt": "1/3 to 2/3",
+    "nr_txt": "None offered"
+   },
+   "note": "2026 chance of a first DMP: residents 1/3 to 2/3, nonresidents none offered. Second DMP: residents none offered, nonresidents none offered. (Residents: 1/3 to 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9X",
+   "sp": "deer",
+   "name": "WMU 9X Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 2603
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.5,
+    "res_txt": "Over 2/3",
+    "nr_txt": "1/3 to 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents 1/3 to 2/3. Second DMP: residents none offered, nonresidents none offered. (Residents: more than 2/3 of applicants get one.)"
+  },
+  {
+   "id": "9Y",
+   "sp": "deer",
+   "name": "WMU 9Y Deer Management Permit (antlerless)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 5400
+   },
+   "res": null,
+   "nr": null,
+   "all": null,
+   "odds": {
+    "res": 0.7,
+    "nr": 0.7,
+    "res_txt": "Over 2/3",
+    "nr_txt": "Over 2/3"
+   },
+   "note": "2026 chance of a first DMP: residents over 2/3, nonresidents over 2/3. Second DMP: residents over 2/3, nonresidents 1/3 to 2/3. (Residents: more than 2/3 of applicants get one.)"
+  }
+ ]
+}
