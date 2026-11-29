@@ -1,0 +1,13 @@
+{
+ "season": "2023-24",
+ "total": 279790,
+ "success": 63,
+ "success_label": "of deer hunters took a deer",
+ "note": "Estimate: Mississippi has no mandatory deer harvest reporting.",
+ "sources": [
+  {
+   "name": "MDWFP species brochure (2023-24 deer harvest)",
+   "url": "https://www.mdwfp.com/sites/default/files/2025-09/MDWFP-Species-brochure.pdf"
+  }
+ ]
+}

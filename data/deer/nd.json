@@ -1,0 +1,15 @@
+{
+ "season": "2025 gun season",
+ "total": 20877,
+ "hunters": 36353,
+ "hunters_label": "gun deer hunters",
+ "success": 57,
+ "success_label": "took a deer",
+ "note": "Gun season only. Bowhunters took another 6,610 deer (29% success), gratis license holders 4,452 and muzzleloader hunters 215.",
+ "sources": [
+  {
+   "name": "North Dakota Game and Fish: 2025 deer season summarized",
+   "url": "https://gf.nd.gov/news/9150"
+  }
+ ]
+}

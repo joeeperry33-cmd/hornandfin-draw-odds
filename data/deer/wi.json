@@ -1,0 +1,14 @@
+{
+ "season": "2025 gun season",
+ "total": 182084,
+ "bucks": 86068,
+ "hunters": 550611,
+ "hunters_label": "gun deer licenses sold",
+ "note": "Preliminary nine-day gun season count. Counting archery and crossbow, hunters had registered 294,757 deer by the end of the gun season.",
+ "sources": [
+  {
+   "name": "Wisconsin DNR: 2025 preliminary gun deer license sales and harvest",
+   "url": "https://dnr.wisconsin.gov/newsroom/release/116066"
+  }
+ ]
+}

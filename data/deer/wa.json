@@ -1,0 +1,16 @@
+{
+ "season": "2025",
+ "total": 23049,
+ "bucks": 21423,
+ "hunters": 87860,
+ "hunters_label": "deer hunters",
+ "success": 26,
+ "success_label": "took a deer",
+ "note": "General and special permit seasons, archery, modern firearm and muzzleloader. Multiple-weapon tag holders are reported separately (2,528 more deer).",
+ "sources": [
+  {
+   "name": "WDFW 2025 statewide deer harvest statistics",
+   "url": "https://wdfw.wa.gov/hunting/management/game-harvest/2025/deer-statewide"
+  }
+ ]
+}
