@@ -1,0 +1,50 @@
+{
+ "state": "ME",
+ "year": 2025,
+ "draw": "Maine moose permit lottery (bonus points); 2025 applicants, 2026 permits",
+ "system": "bonus",
+ "choice_basis": "Statewide lottery; winners then pick a district and season. Applicants and permits drawn are 2025 totals by residency.",
+ "split": true,
+ "sources": [
+  {
+   "label": "Maine IFW moose permit lottery",
+   "url": "https://www.maine.gov/ifw/hunting-trapping/hunting/species/moose/moose-permit.html"
+  },
+  {
+   "label": "Bangor Daily News: 2026 moose lottery (state figures)",
+   "url": "https://www.bangordailynews.com/2026/04/01/outdoors/hunting/maine-moose-tag-lottery-joam40zk0w/"
+  }
+ ],
+ "notes": [
+  "2026: 3,705 permits (2,645 antlered, 1,060 antlerless): 3,343 resident, 288 nonresident, 74 for lodges.",
+  "Nonresidents can buy extra chances in the nonresident drawing."
+ ],
+ "hunts": [
+  {
+   "id": "ME-MOOSE",
+   "sp": "moose",
+   "name": "Statewide moose lottery (bull and antlerless permits, district chosen after the draw)",
+   "q": {
+    "res": 3343,
+    "nr": 288,
+    "all": 3705
+   },
+   "res": [
+    [
+     null,
+     48066,
+     3712
+    ]
+   ],
+   "nr": [
+    [
+     null,
+     28151,
+     393
+    ]
+   ],
+   "all": null,
+   "note": "2025: 76,217 applications for 4,105 permits"
+  }
+ ]
+}

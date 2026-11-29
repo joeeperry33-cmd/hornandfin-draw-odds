@@ -1,0 +1,46 @@
+{
+ "state": "VT",
+ "year": 2026,
+ "draw": "2026 Vermont moose permit lottery",
+ "system": "bonus",
+ "choice_basis": "Permits only; Vermont does not publish applicant counts.",
+ "split": false,
+ "sources": [
+  {
+   "label": "Vermont allocates moose hunting permits for 2026 (Fish & Wildlife Board)",
+   "url": "https://vermontbiz.com/news/2026/april/04/vermont-allocates-moose-hunting-permits-2026"
+  }
+ ],
+ "notes": [
+  "85 lottery permits in 2026, all in WMU E, down from 180 a year since 2023. Plus 5 for veterans, 3 special opportunity and 3 auctioned.",
+  "Apply by June 17; drawing July 15. $10 resident / $25 nonresident to apply; $100 / $350 permit."
+ ],
+ "hunts": [
+  {
+   "id": "VT-E-ES",
+   "sp": "moose",
+   "name": "WMU E either-sex moose",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 65
+   },
+   "res": null,
+   "nr": null,
+   "all": null
+  },
+  {
+   "id": "VT-E-AL",
+   "sp": "moose",
+   "name": "WMU E antlerless moose",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 20
+   },
+   "res": null,
+   "nr": null,
+   "all": null
+  }
+ ]
+}

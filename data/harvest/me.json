@@ -1,0 +1,20 @@
+{
+ "state": "ME",
+ "year": 2025,
+ "survey": "2025 Maine moose harvest",
+ "sources": [
+  {
+   "label": "Bangor Daily News: 2026 moose lottery (state figures)",
+   "url": "https://www.bangordailynews.com/2026/04/01/outdoors/hunting/maine-moose-tag-lottery-joam40zk0w/"
+  }
+ ],
+ "checked": "2026-11-28",
+ "hunts": {
+  "ME-MOOSE": {
+   "s": 56.7,
+   "h": 4075,
+   "k": 2309,
+   "note": "statewide, all permits"
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "state": "PA",
+ "year": 2025,
+ "draw": "2025-26 Pennsylvania elk license drawing",
+ "system": "preference",
+ "choice_basis": "License allocations only; the Game Commission does not publish applicant counts per hunt.",
+ "split": false,
+ "sources": [
+  {
+   "label": "Pennsylvania Game Commission 2025 license year lotteries",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/pgc/documents/hunttrap/licensesandpermits/2025%20pgc%20license%20year%20lotteries.pdf"
+  },
+  {
+   "label": "PGC elk hunting",
+   "url": "https://www.pa.gov/agencies/pgc/huntingandtrapping/get-started-hunting/elk-hunting"
+  }
+ ],
+ "notes": [
+  "Unsuccessful applicants earn extra chances in later drawings.",
+  "Starting 2026: nonresidents capped at 10% of licenses and antlered elk licenses become once in a lifetime.",
+  "Pick up to 5 choices plus a fallback option; licenses are assigned to elk hunt zones."
+ ],
+ "hunts": [
+  {
+   "id": "ARCH-B",
+   "sp": "elk",
+   "name": "Archery elk, antlered (Sept. 13-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 16
+   },
+   "res": null,
+   "nr": null,
+   "all": null
+  },
+  {
+   "id": "ARCH-C",
+   "sp": "elk",
+   "name": "Archery elk, antlerless (Sept. 13-27)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 11
+   },
+   "res": null,
+   "nr": null,
+   "all": null
+  },
+  {
+   "id": "REG-B",
+   "sp": "elk",
+   "name": "Regular elk, antlered (Nov. 3-8)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 30
+   },
+   "res": null,
+   "nr": null,
+   "all": null
+  },
+  {
+   "id": "REG-C",
+   "sp": "elk",
+   "name": "Regular elk, antlerless (Nov. 3-8)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 38
+   },
+   "res": null,
+   "nr": null,
+   "all": null
+  },
+  {
+   "id": "LATE-B",
+   "sp": "elk",
+   "name": "Late elk, antlered (Dec. 27-Jan. 3)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 19
+   },
+   "res": null,
+   "nr": null,
+   "all": null
+  },
+  {
+   "id": "LATE-C",
+   "sp": "elk",
+   "name": "Late elk, antlerless (Dec. 27-Jan. 3)",
+   "q": {
+    "res": null,
+    "nr": null,
+    "all": 26
+   },
+   "res": null,
+   "nr": null,
+   "all": null
+  }
+ ]
+}
