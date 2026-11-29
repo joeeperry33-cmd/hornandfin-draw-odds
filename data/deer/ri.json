@@ -1,0 +1,14 @@
+{
+ "season": "2023-24",
+ "total": 2794,
+ "bucks": 1420,
+ "hunters": 5177,
+ "hunters_label": "deer hunters",
+ "note": "Newest statewide summary Rhode Island has posted. 1,603 hunters took at least one deer.",
+ "sources": [
+  {
+   "name": "RI DEM 2023-24 deer harvest summary",
+   "url": "https://dem.ri.gov/sites/g/files/xkgbur861/files/2024-08/deerharv23-4-summary.pdf"
+  }
+ ]
+}

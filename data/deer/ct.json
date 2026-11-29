@@ -1,0 +1,13 @@
+{
+ "season": "2023",
+ "total": 9183,
+ "hunters": 41219,
+ "hunters_label": "deer permits issued",
+ "note": "Newest statewide summary Connecticut has posted. About 22 deer were taken for every 100 permits.",
+ "sources": [
+  {
+   "name": "CT DEEP 2023 deer program summary",
+   "url": "https://portal.ct.gov/-/media/DEEP/wildlife/pdf_files/game/deersum2023.pdf"
+  }
+ ]
+}

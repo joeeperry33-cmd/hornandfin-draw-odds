@@ -1,0 +1,13 @@
+{
+ "season": "2023-24",
+ "total": 92496,
+ "hunters": 132320,
+ "hunters_label": "licensed deer hunters (survey estimate)",
+ "note": "Newest statewide survey Florida has posted.",
+ "sources": [
+  {
+   "name": "FWC 2023-24 deer harvest survey results",
+   "url": "https://myfwc.com/media/vgjpniya/2023-24-harvest-survey-results.pdf"
+  }
+ ]
+}
