@@ -71,3 +71,8 @@ States with fees so far: AZ, CA, CO, ID, MT, NM, NV, OR, UT, WY (checked Nov 28 
 
 ### General-season (resident) hunter success
 `scripts/resident/refresh.py` fills `data/resident/<st>.json` with success for general, over-the-counter seasons the draw tool doesn't cover. Each state's report link lives in `data/resident/sources.json`; put the new link there when the agency posts a new year. State hub pages show it in a "General-season hunter success" section (`.hf-hub-res` in `tool/hub.js`). Runs in harvest-refresh.yml.
+
+## Stocking scrapers
+- `scripts/stocking/ga_pdf.py`: Georgia DNR weekly trout stocking PDF (fixed URL) -> `data/stocking/ga.json`. Runs Mon/Thu in `.github/workflows/stocking-refresh.yml`; off-season 404 is skipped. Tests: `python3 -m unittest discover -s tests/stocking`.
+- `scripts/stocking/nm_pdf.py`: New Mexico weekly PDF that JP uploads -> `data/stocking/nm.json` (NM's reports are Mailchimp newsletters, which block automated readers).
+- When ga.json first appears (about March), add a GA entry to STOCKING_SEED in the Tag Alerts worker (src/hf/stocking.ts, format json, items rows) and GA to STOCK_STATES in scripts/hub/make_pages.py.

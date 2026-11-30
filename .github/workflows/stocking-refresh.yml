@@ -1,0 +1,56 @@
+name: Refresh trout stocking data
+# Reads official weekly state stocking reports into data/stocking/<st>.json.
+# Georgia: fixed weekly PDF URL (posted about March to September; 404 off season is skipped).
+# New Mexico still comes from JP's PDF uploads: its weekly reports are Mailchimp newsletters,
+# and mailchi.mp disallows automated readers in robots.txt.
+on:
+  schedule:
+    - cron: '35 15 * * 1,4' # Mondays and Thursdays 15:35 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: stocking-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF text extraction
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+      - name: Parser tests
+        run: python3 -m unittest discover -s tests/stocking -v
+      - name: Refresh Georgia
+        id: ga
+        continue-on-error: true
+        run: python3 scripts/stocking/ga_pdf.py
+      - name: Commit updated stocking JSON
+        id: commit
+        run: |
+          git add -N data/stocking/ 2>/dev/null || true
+          if git diff --quiet -- data/stocking; then
+            echo "No stocking data changes"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "stocking-refresh"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/stocking/
+          git commit -m "Refresh trout stocking data"
+          git pull --rebase -q origin main
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Report scraper failures
+        if: steps.ga.outcome == 'failure'
+        run: |
+          echo "Georgia stocking scraper failed; existing ga.json left untouched."
+          exit 1
+  purge:
+    needs: refresh
+    if: always() && needs.refresh.outputs.changed == 'true'
+    uses: ./.github/workflows/purge-cdn.yml
