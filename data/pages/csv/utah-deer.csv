@@ -1,0 +1,350 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Utah,Deer,DB1000,"Henry Mtns — Premium LE Buck Deer, Archery",archery,8,452,24,11,0,0,0,0,0,0,0,0,0,0,5,0,1,620,,17,0,0,0,0,0,0,0,0,0,0,0,0,,100,9,2026
+Utah,Deer,DB1001,"Paunsaugunt — Premium LE Buck Deer, Archery",archery,25,767,21,4,0,0,0,0,3.1,0,3.4,2.5,0,0,7.1,4.2,3,903,29,8,0,0,0,0,0,0,0,2.1,0,0,0,0,,67.6,34,2026
+Utah,Deer,DB1002,"Antelope Island — Premium LE Buck Deer, Any Legal Weapon",rifle,1,1699,,22,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Utah,Deer,DB1003,"Henry Mtns — Premium LE Buck Deer, Any Legal Weapon",rifle,23,3096,,2,0,0,0.6,0,0,0.8,0,0,0,0.9,0,0,3,3059,30,15,0,0,0,0,0,0,0,0,0,0,0.7,0,,100,26,2026
+Utah,Deer,DB1004,"Paunsaugunt — Premium LE Buck Deer, Any Legal Weapon",rifle,73,4202,25,1,0,0.3,0.7,0.4,0,0.8,0,1.1,1.1,1.3,2.1,0,7,4483,30,3,0,0,0,0.5,0,0,0,0,0,0,0.6,0,,93.2,88,2026
+Utah,Deer,DB1005,"Henry Mtns — Premium LE Buck Deer, Muzzleloader",muzzle,8,339,28,11,0,0,0,0,0,0,0,0,0,0,7.7,0,1,375,,7,0,0,0,0,0,0,0,0,0,0,0,0,,90,10,2026
+Utah,Deer,DB1006,"Paunsaugunt — Premium LE Buck Deer, Muzzleloader",muzzle,25,503,23,0,2.9,0,0,0,0,10.3,0,0,0,0,0,20,3,354,,6,0,0,0,0,0,0,4.5,0,0,0,0,0,,70,30,2026
+Utah,Deer,DB1007,"Henry Mtns — Multiseason PLE Buck Deer, Archery, Muzzleloader, Any Legal Weapon",archery,1,565,,7,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Deer,DB1008,"Paunsaugunt — Multiseason PLE Buck Deer, Archery, Muzzleloader, Any Legal Weapon",archery,3,602,28,17,0,0,0,0,0,0,0,0,0,0,0,0,1,572,,11,0,0,0,0,0,0,0,0,0,0,0,0,,100,6,2026
+Utah,Deer,DB1009,"Henry Mtns — Management Buck Deer, Any Legal Weapon",rifle,10,177,20,1,0,5.3,6.3,11.8,0,0,0,0,0,0,0,100,1,77,,17,0,0,0,0,0,0,0,0,0,0,0,0,,100,11,2026
+Utah,Deer,DB1010,"Paunsaugunt — Management Buck Deer, Any Legal Weapon",rifle,29,719,18,0,1,1.3,0,2,2,0,4.8,5.1,0,0,4.2,100,3,219,24,9,0,0,0,0,0,0,0,0,0,0,0,0,,92.9,28,2026
+Utah,Deer,DB1011,"Book Cliffs — Limited-entry Buck Deer, Archery",archery,54,842,15,3,0,0,0,1.5,1.4,3.2,1.6,4.3,8.5,15.6,100,100,5,247,21,0,4.2,0,0,0,0,0,5.9,0,0,0,0,0,,88,50,2026
+Utah,Deer,DB1012,"Fillmore, Oak Creek LE — Limited-entry Buck Deer, Archery",archery,12,350,20,8,0,0,0,0,0,0,0,5.9,6.7,0,5.9,100,1,223,,6,0,0,0,0,0,0,7.7,0,0,0,0,0,,84.6,13,2026
+Utah,Deer,DB1013,"Dolores Triangle — Limited-entry Buck Deer, Archery",archery,5,85,,2,0,0,10,0,0,20,0,0,0,0,60,60,,,,,,,,,,,,,,,,,,50,4,2026
+Utah,Deer,DB1014,"San Juan, Elk Ridge — Limited-entry Buck Deer, Archery",archery,15,513,22,6,0,0,0,0,0,0,3.3,4.5,0,0,13.3,0,2,272,,22,0,0,0,0,0,0,0,0,0,0,0,0,,100,17,2026
+Utah,Deer,DB1015,"Diamond Mtn — Limited-entry Buck Deer, Archery",archery,21,152,12,3,0,0,0,12.5,0,8.3,10,28.6,0,100,100,100,2,77,18,7,0,0,0,0,0,0,0,0,0,0,0,100,,86.4,22,2026
+Utah,Deer,DB1016,"West Desert, Vernon — Limited-entry Buck Deer, Archery",archery,44,330,12,1,0,5.3,13.9,7.1,0,22.2,7.4,0,12.5,100,100,100,4,81,18,10,0,0,0,0,0,0,0,0,100,0,0,100,,56.9,51,2026
+Utah,Deer,DB1017,"Book Cliffs, North — Limited-entry Buck Deer, Any Legal Weapon",rifle,134,2606,19,0,1.2,0.4,0,2.8,2.1,1.9,3.8,1.8,5.1,10.3,29.5,100,14,717,25,9,0,0,0,0,0,0,0,0,0,5.6,0,0,,93.6,125,2026
+Utah,Deer,DB1018,"Book Cliffs, South — Limited-entry Buck Deer, Any Legal Weapon",rifle,32,774,17,2,0,0,3.1,7.7,3.5,1.8,2.3,0,3.6,0,0,100,3,219,23,7,0,0,0,0,0,0,0,0,0,0,0,0,,100,31,2026
+Utah,Deer,DB1019,"Fillmore, Oak Creek LE — Limited-entry Buck Deer, Any Legal Weapon",rifle,31,2392,25,3,0,0,0,1.2,0.7,0,0.8,0.9,0,0,1.4,0,4,942,,6,0,0,0,0,0,0,2.2,0,0,0,0,0,,95,40,2026
+Utah,Deer,DB1020,"Dolores Triangle — Limited-entry Buck Deer, Any Legal Weapon",rifle,13,624,22,2,0,0,2.3,0,0,0,3.4,0,0,5,3.7,0,2,478,28,22,0,0,0,0,0,0,0,0,0,0,0,0,,100,12,2026
+Utah,Deer,DB1022,"San Juan, Elk Ridge — Limited-entry Buck Deer, Any Legal Weapon",rifle,41,947,20,3,0,0,0,1.3,1.4,0,0,2.6,2.3,3.2,0,100,4,441,25,9,0,0,0,0,0,0,0,0,0,5.3,0,0,,88.9,45,2026
+Utah,Deer,DB1023,"Diamond Mtn — Limited-entry Buck Deer, Any Legal Weapon",rifle,59,901,15,0,1.7,0,0,0,2.1,2.4,1.8,5,11.6,13.5,100,100,6,201,21,2,0,0,12.5,0,0,0,0,0,0,0,0,0,,96.9,64,2026
+Utah,Deer,DB1024,"West Desert, Vernon — Limited-entry Buck Deer, Any Legal Weapon",rifle,127,2496,17,0,0.3,0.9,1.7,0.6,2.4,1.2,1.2,5.3,3.1,6.4,5,100,13,390,21,3,0,0,0,4.3,5.9,0,0,0,7.1,7.1,0,33.3,,85.4,151,2026
+Utah,Deer,DB1025,"Book Cliffs — Limited-entry Buck Deer, Muzzleloader",muzzle,53,469,15,1,0,3,3.4,4.9,0,2.6,8.1,8.3,11.1,9.5,100,100,5,109,20,16,0,0,0,0,0,0,0,0,0,0,0,100,,86,50,2026
+Utah,Deer,DB1026,"Cache, Crawford Mtn — Limited-entry Buck Deer, Muzzleloader",muzzle,7,219,19,8,0,0,0,0,0,0,0,14.3,0,0,20,100,1,70,,16,0,0,0,0,0,0,0,0,0,0,0,0,,100,8,2026
+Utah,Deer,DB1028,"Fillmore — Limited-entry Buck Deer, Muzzleloader",muzzle,11,113,15,3,0,0,0,12.5,0,11.1,0,0,20,0,100,100,1,20,,9,0,0,0,0,0,0,0,0,50,50,0,0,,70,10,2026
+Utah,Deer,DB1029,"Fillmore, Oak Creek LE — Limited-entry Buck Deer, Muzzleloader",muzzle,12,231,24,4,0,0,0,0,11.1,0,0,0,0,0,0,33.3,1,167,,4,0,0,0,0,7.1,0,0,0,0,0,0,0,,80,15,2026
+Utah,Deer,DB1030,"Kamas — Limited-entry Buck Deer, Muzzleloader",muzzle,4,25,5,4,0,0,0,0,50,100,100,100,100,100,100,100,1,3,15,15,0,0,0,0,0,0,0,0,0,0,100,100,,100,6,2026
+Utah,Deer,DB1031,"Dolores Triangle — Limited-entry Buck Deer, Muzzleloader",muzzle,5,107,21,13,0,0,0,0,0,0,0,0,0,0,0,33.3,,,,,,,,,,,,,,,,,,100,4,2026
+Utah,Deer,DB1032,"Monroe — Limited-entry Buck Deer, Muzzleloader",muzzle,5,48,16,3,0,0,0,20,20,0,0,0,0,0,0,100,1,8,,2,50,50,50,0,0,0,0,0,0,0,0,0,,66.7,6,2026
+Utah,Deer,DB1033,"Nine Mile — Limited-entry Buck Deer, Muzzleloader",muzzle,6,56,10,4,0,0,0,0,20,0,20,0,100,100,100,100,1,2,7,7,0,0,0,0,0,0,0,100,100,100,100,100,,100,6,2026
+Utah,Deer,DB1034,"Pine Valley — Limited-entry Buck Deer, Muzzleloader",muzzle,12,151,15,4,0,0,0,0,8.3,0,22.2,0,20,0,100,100,2,60,20,19,0,0,0,0,0,0,0,0,0,0,0,100,,53.3,15,2026
+Utah,Deer,DB1037,"San Juan, Elk Ridge — Limited-entry Buck Deer, Muzzleloader",muzzle,15,229,20,2,0,0,8.3,0,0,0,0,5.6,11.1,8.3,6.7,100,2,133,24,9,0,0,0,0,0,0,0,0,0,0,0,0,,87.5,16,2026
+Utah,Deer,DB1038,"Diamond Mtn — Limited-entry Buck Deer, Muzzleloader",muzzle,21,127,14,1,0,38.5,0,11.1,25,14.3,0,0,0,0,100,100,2,32,,16,0,0,0,0,0,0,0,0,0,0,0,33.3,,91.3,23,2026
+Utah,Deer,DB1039,"Yellowstone — Limited-entry Buck Deer, Muzzleloader",muzzle,6,60,10,4,0,0,0,0,33.3,0,12.5,0,100,100,100,100,1,2,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,100,7,2026
+Utah,Deer,DB1040,"Southwest Desert — Limited-entry Buck Deer, Muzzleloader",muzzle,4,61,16,1,0,20,0,12.5,0,0,0,0,0,0,50,100,1,30,,8,0,0,0,0,0,0,0,20,0,0,0,0,,60,5,2026
+Utah,Deer,DB1041,"Wasatch Mtns, East — Limited-entry Buck Deer, Muzzleloader",muzzle,29,219,10,1,0,3.3,0,4.5,4.5,19.2,7.1,18.2,100,100,100,100,3,18,5,5,0,0,0,0,0,100,100,100,0,0,100,100,,63.3,30,2026
+Utah,Deer,DB1042,"West Desert, Vernon — Limited-entry Buck Deer, Muzzleloader",muzzle,45,305,15,1,0,6.7,0,3.7,0,3.8,21.7,12,0,5.9,100,100,4,53,21,6,0,0,0,0,0,0,50,0,0,0,0,0,,88,50,2026
+Utah,Deer,DB1043,"Zion — Limited-entry Buck Deer, Muzzleloader",muzzle,14,82,14,4,0,0,0,0,22.2,0,0,12.5,0,50,100,100,2,15,20,20,0,0,0,0,0,0,0,0,0,0,0,100,,46.7,15,2026
+Utah,Deer,DB1044,"Book Cliffs — Multiseason LE Buck Deer, Archery, Muzzleloader, Any Legal Weapon",archery,8,262,21,11,0,0,0,0,0,0,0,0,0,0,0,25,1,110,,17,0,0,0,0,0,0,0,0,0,0,0,0,,100,9,2026
+Utah,Deer,DB1045,"Fillmore, Oak Creek LE — Multiseason LE Buck Deer, Archery, Muzzleloader, Any Legal Weapon",archery,2,266,26,21,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,3,2026
+Utah,Deer,DB1046,"San Juan, Elk Ridge — Multiseason LE Buck Deer, Archery, Muzzleloader, Any Legal Weapon",archery,2,96,25,17,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,66.7,3,2026
+Utah,Deer,DB1047,"Diamond Mtn — Multiseason LE Buck Deer, Archery, Muzzleloader, Any Legal Weapon",archery,4,82,18,12,0,0,0,0,0,0,0,0,0,25,0,100,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Deer,DB1048,"West Desert, Vernon — Multiseason LE Buck Deer, Archery, Muzzleloader, Any Legal Weapon",archery,7,173,21,13,0,0,0,0,0,0,0,0,0,0,25,75,1,45,,17,0,0,0,0,0,0,0,0,0,0,0,0,,77.8,9,2026
+Utah,Deer,DB1053,"Mt Dutton — Limited-entry Buck Deer, Muzzleloader",muzzle,4,28,9,0,20,0,0,0,0,0,100,0,0,100,100,100,1,12,5,5,0,0,0,0,0,100,0,0,0,0,0,0,,80,5,2026
+Utah,Deer,DB1054,"Ogden — Limited-entry Buck Deer, Muzzleloader",muzzle,13,40,7,0,7.1,33.3,0,28.6,33.3,66.7,66.7,100,100,100,100,100,1,2,9,9,0,0,0,0,0,0,0,0,100,100,100,100,,54.5,11,2026
+Utah,Deer,DB1055,"Fishlake — Limited-entry Buck Deer, Muzzleloader",muzzle,6,58,13,0,7.7,0,0,0,33.3,0,0,0,0,0,100,100,1,11,,14,0,0,0,0,0,0,0,0,0,0,33.3,33.3,,66.7,6,2026
+Utah,Deer,DB1058,"Paunsaugunt — Cactus Buck Deer, Any Legal Weapon",rifle,18,124,9,2,0,0,4.5,21.4,17.6,20,0,0,100,100,100,100,2,56,20,3,0,0,0,14.3,0,0,0,0,0,0,0,100,,37,27,2026
+Utah,Deer,DB1065,"North Slope — Limited-entry Buck Deer, Muzzleloader",muzzle,14,58,9,2,0,0,11.1,25,20,0,25,33.3,100,100,100,100,2,5,17,0,50,0,0,0,0,0,0,0,0,0,0,100,,80,15,2026
+Utah,Deer,DB1073,"Paunsaugunt — Management Buck Deer, Archery",archery,10,94,14,4,0,0,0,0,28.6,8.3,16.7,0,25,0,100,100,1,37,,12,0,0,0,0,0,0,0,0,0,33.3,0,0,,88.9,9,2026
+Utah,Deer,DB1074,"Paunsaugunt — Management Buck Deer, Muzzleloader",muzzle,10,75,12,0,9.1,20,11.1,0,0,0,14.3,33.3,0,100,100,100,1,49,18,18,0,0,0,0,0,0,0,0,0,0,0,100,,55.6,9,2026
+Utah,Deer,DB1077,"Box Elder — Limited-entry Buck Deer, Muzzleloader",muzzle,23,47,6,0,15.4,50,100,25,57.1,57.1,100,100,100,100,100,100,3,13,2,2,0,0,100,100,100,0,0,0,0,100,0,100,,56.5,23,2026
+Utah,Deer,DB1078,"Cache — Limited-entry Buck Deer, Muzzleloader",muzzle,11,133,14,0,3.8,0,0,0,0,14.3,11.1,0,0,16.7,100,100,1,16,,8,0,0,0,0,0,0,0,33.3,0,0,0,0,,80,10,2026
+Utah,Deer,DB1079,"Manti/San Rafael — Limited-entry Buck Deer, Muzzleloader",muzzle,39,264,11,2,0,0,13.8,7.4,15.4,10.3,6.3,7.7,90.9,100,100,100,5,37,16,7,0,0,0,0,0,0,0,50,0,0,0,100,,82.5,40,2026
+Utah,Deer,DB1080,"Nebo — Limited-entry Buck Deer, Muzzleloader",muzzle,23,89,8,0,11.8,0,0,10,25,40,28.6,100,100,100,100,100,3,7,2,1,0,50,100,100,100,100,100,100,100,100,0,100,,77.8,27,2026
+Utah,Deer,DB1081,"La Sal Mtns — Limited-entry Buck Deer, Muzzleloader",muzzle,8,33,9,2,0,0,20,0,0,0,100,25,100,100,100,100,1,18,2,2,0,0,100,0,0,0,0,0,0,0,0,0,,55.6,9,2026
+Utah,Deer,DB1083,"Panguitch Lake — Limited-entry Buck Deer, Muzzleloader",muzzle,12,47,11,1,0,33.3,0,0,50,50,50,33.3,50,100,100,100,1,20,,13,0,0,0,0,0,0,0,0,0,0,0,0,,45.5,11,2026
+Utah,Deer,DB1084,"Boulder/Kaiparowits — Limited-entry Buck Deer, Muzzleloader",muzzle,12,44,8,0,11.1,0,0,25,50,100,33.3,100,100,100,100,100,1,20,,1,0,33.3,0,0,0,0,0,0,0,0,0,0,,66.7,12,2026
+Utah,Deer,DB1085,"San Juan, Abajo Mtns — Limited-entry Buck Deer, Muzzleloader",muzzle,13,22,3,1,0,33.3,50,100,100,100,100,100,100,100,100,100,1,9,,15,0,0,0,0,0,0,0,0,0,0,50,50,,66.7,12,2026
+Utah,Deer,DB1086,"Vernal/Bonanza — Limited-entry Buck Deer, Muzzleloader",muzzle,6,30,7,1,0,33.3,0,20,0,25,16.7,100,100,100,100,100,1,5,12,12,0,0,0,0,0,0,0,0,0,100,100,100,,80,5,2026
+Utah,Deer,DB1087,"Wasatch Mtns, West — Limited-entry Buck Deer, Muzzleloader",muzzle,35,68,5,0,16.7,46.2,35.7,75,75,100,100,100,100,100,100,100,4,4,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,66.7,30,2026
+Utah,Deer,DB1090,"Book Cliffs, Floy Canyon — Limited-entry Buck Deer, H.A.M.S.S",other,6,109,17,1,0,12.5,0,0,0,0,0,25,0,0,0,100,1,59,,16,0,0,0,0,0,0,0,0,0,0,0,0,,100,7,2026
+Utah,Deer,DB1091,"Kaiparowits HAMSS — Limited-entry Buck Deer, H.A.M.S.S",other,4,79,17,0,14.3,0,0,0,0,0,0,0,0,0,0,100,1,49,,12,0,0,0,0,0,0,0,0,0,33.3,0,0,,60,5,2026
+Utah,Deer,DB1100,"Chalk Creek — Limited-entry Buck Deer, Muzzleloader",muzzle,10,72,10,1,0,20,12.5,0,0,0,9.1,25,100,100,100,100,1,4,13,13,0,0,0,0,0,0,0,0,0,0,100,100,,81.8,11,2026
+Utah,Deer,DB1101,"East Canyon — Limited-entry Buck Deer, Muzzleloader",muzzle,9,28,9,1,0,25,66.7,66.7,0,25,25,25,100,100,100,100,,,,,,,,,,,,,,,,,,60,10,2026
+Utah,Deer,DB1103,"Morgan-South Rich — Limited-entry Buck Deer, Muzzleloader",muzzle,7,19,6,1,0,33.3,33.3,0,100,66.7,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,37.5,8,2026
+Utah,Deer,DB1105,"East Canyon — Limited-entry Buck Deer, H.A.M.S.S",other,6,52,10,3,0,0,0,12.5,0,33.3,0,0,100,100,100,100,1,11,8,8,0,0,0,0,0,0,0,100,100,100,0,0,,83.3,6,2026
+Utah,Deer,DB1106,"Thousand Lakes — Limited-entry Buck Deer, Restricted Archery",archery,20,4,0,0,100,100,100,100,100,100,100,100,100,100,100,100,2,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,16.7,18,2026
+Utah,Deer,DB1107,"Thousand Lakes — Limited-entry Buck Deer, Restricted Muzzleloader",muzzle,20,13,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,27.8,18,2026
+Utah,Deer,DB1108,"Thousand Lakes — Limited-entry Buck Deer, Restricted Rifle",rifle,27,62,3,0,15.4,15.4,71.4,100,100,100,100,100,100,100,100,100,3,23,,13,0,0,0,0,0,0,0,0,0,0,0,50,,54.5,22,2026
+Utah,Deer,DB1109,"Thousand Lakes — Multiseason LE Buck Deer, Restricted Archery, Restricted Muzzleloader, Restricted Rifle",archery,2,17,9,9,0,0,0,0,0,0,0,0,0,100,100,100,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Deer,DB1110,"Beaver, East — Limited-entry Buck Deer, Muzzleloader",muzzle,10,42,10,0,20,0,33.3,0,0,0,0,50,100,100,100,100,1,12,,10,0,0,0,0,0,0,0,0,50,50,50,50,,40,10,2026
+Utah,Deer,DB1111,"Beaver, West — Limited-entry Buck Deer, Muzzleloader",muzzle,4,36,15,1,0,12.5,25,0,0,0,0,0,0,33.3,100,100,1,6,5,5,0,0,0,0,0,100,100,100,100,0,0,0,,100,5,2026
+Utah,Deer,DB1112,"West Desert, Swasey — Limited-entry Buck Deer, Muzzleloader",muzzle,4,11,5,2,0,0,50,66.7,66.7,100,100,100,100,100,100,100,1,2,0,0,100,0,0,0,0,0,0,0,0,0,0,0,,25,4,2026
+Utah,Deer,DB1113,"Oquirrh/Tintic — Limited-entry Buck Deer, Muzzleloader",muzzle,10,70,10,4,0,0,0,0,11.1,16.7,25,16.7,100,100,100,100,1,3,8,8,0,0,0,0,0,0,0,100,100,100,100,100,,100,11,2026
+Utah,Deer,DB1114,"Cedar/Stansbury — Limited-entry Buck Deer, Muzzleloader",muzzle,5,30,13,7,0,0,0,0,0,0,0,50,40,40,100,100,1,5,5,5,0,0,0,0,0,100,100,0,0,0,0,0,,33.3,6,2026
+Utah,Deer,DB1115,"Little Rockies — Limited-entry Buck Deer, Any Legal Weapon",rifle,4,53,21,2,0,0,16.7,0,0,50,0,0,0,0,0,33.3,1,79,,16,0,0,0,0,0,0,0,0,0,0,0,0,,40,5,2026
+Utah,Deer,DB1116,"San Juan, Mancos Mesa — Limited-entry Buck Deer, H.A.M.S.S",other,4,44,17,15,0,0,0,0,0,0,0,0,0,0,50,100,1,25,,15,0,0,0,0,0,0,0,0,0,0,50,0,,50,4,2026
+Utah,Deer,DB1119,"Moab Valley — Limited-entry Buck Deer, Any Legal Weapon",rifle,9,46,8,1,0,11.1,30,0,0,0,33.3,100,100,100,100,100,1,46,,5,0,0,0,0,0,16.7,0,0,0,0,0,0,,44.4,9,2026
+Utah,Deer,DB1120,"Castle Valley — Limited-entry Buck Deer, Any Legal Weapon",rifle,13,70,11,0,7.1,0,0,0,33.3,0,66.7,0,0,100,100,100,2,37,21,17,0,0,0,0,0,0,0,0,0,0,0,0,,80,15,2026
+Utah,Deer,DB1121,"Antelope Island — Management Buck Deer, Any Legal Weapon",rifle,2,198,29,16,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Deer,DB1200,"Alton — Premium CWMU Buck Deer, CWMU",other,3,309,28,22,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,90,20,2026
+Utah,Deer,DB1201,"Alton — CWMU Mngmnt Buck Deer, CWMU",other,1,42,,14,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Deer,DB1202,"Antelope Creek — CWMU Buck Deer, CWMU",other,1,6,2,2,0,0,100,100,100,100,100,100,100,0,0,0,,,,,,,,,,,,,,,,,,50,2,2026
+Utah,Deer,DB1203,"Avintaquin Canyon — CWMU Buck Deer, CWMU",other,1,6,1,1,0,100,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Deer,DB1204,"Bally Watts — CWMU Buck Deer, CWMU",other,1,28,,16,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,77.8,9,2026
+Utah,Deer,DB1205,"Bar J Ranch — CWMU Buck Deer, CWMU",other,1,4,,0,50,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,50,4,2026
+Utah,Deer,DB1206,"Bear Mountain — CWMU Buck Deer, CWMU",other,1,7,13,13,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,100,11,2026
+Utah,Deer,DB1207,"Bear Springs — CWMU Buck Deer, CWMU",other,1,13,15,15,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,66.7,3,2026
+Utah,Deer,DB1208,"Blackhawk — CWMU Buck Deer, CWMU",other,2,12,4,4,0,0,0,0,100,0,0,0,100,100,100,100,,,,,,,,,,,,,,,,,,100,7,2026
+Utah,Deer,DB1209,"Blind Springs — CWMU Buck Deer, CWMU",other,1,6,,5,0,0,0,0,0,50,50,50,50,50,50,50,,,,,,,,,,,,,,,,,,80,5,2026
+Utah,Deer,DB1211,"Blue Spring Hills — CWMU Buck Deer, CWMU",other,1,7,3,3,0,0,0,100,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,10,2026
+Utah,Deer,DB1212,"Bluebell — CWMU Buck Deer, CWMU",other,1,12,10,10,0,0,0,0,0,0,0,0,100,100,0,0,,,,,,,,,,,,,,,,,,100,10,2026
+Utah,Deer,DB1213,"Boobe Hole — CWMU Buck Deer, CWMU",other,2,5,2,2,0,0,100,0,0,0,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,44.4,18,2026
+Utah,Deer,DB1215,"Buckhorn Ranch — CWMU Buck Deer, CWMU",other,1,17,,4,0,0,0,0,50,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,60,5,2026
+Utah,Deer,DB1216,"Castle Valley Outdoors — CWMU Buck Deer, CWMU",other,1,26,10,10,0,0,0,0,0,0,0,0,100,0,0,0,,,,,,,,,,,,,,,,,,100,7,2026
+Utah,Deer,DB1217,"Causey Spring — CWMU Buck Deer, CWMU",other,1,23,11,11,0,0,0,0,0,0,0,0,0,100,100,100,,,,,,,,,,,,,,,,,,92.3,13,2026
+Utah,Deer,DB1219,"Chimney Rock — CWMU Buck Deer, CWMU",other,2,50,17,10,0,0,0,0,0,0,0,0,25,0,0,100,,,,,,,,,,,,,,,,,,86.7,15,2026
+Utah,Deer,DB1222,"Coldwater Ranch — CWMU Buck Deer, CWMU",other,2,84,,16,0,0,0,0,0,0,0,0,0,0,0,25,,,,,,,,,,,,,,,,,,100,12,2026
+Utah,Deer,DB1224,"Cotton Thomas — CWMU Buck Deer, CWMU",other,1,9,,4,0,0,0,0,50,50,50,0,0,0,0,0,,,,,,,,,,,,,,,,,,90,10,2026
+Utah,Deer,DB1227,"Deer Haven — CWMU Buck Deer, CWMU",other,2,26,,8,0,0,0,0,0,0,0,100,0,0,0,33.3,,,,,,,,,,,,,,,,,,100,13,2026
+Utah,Deer,DB1228,"Deseret — CWMU Buck Deer, CWMU",other,13,256,20,4,0,0,0,0,7.7,0,0,0,0,0,12.5,100,,,,,,,,,,,,,,,,,,84.3,83,2026
+Utah,Deer,DB1229,"Dilly Ranch — CWMU Buck Deer, CWMU",other,1,15,3,3,0,0,0,100,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,90,10,2026
+Utah,Deer,DB1230,"Double R Ranch — CWMU Buck Deer, CWMU",other,2,24,15,4,0,0,0,0,50,50,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,87.5,16,2026
+Utah,Deer,DB1231,"Dove Creek — CWMU Buck Deer, CWMU",other,2,26,14,9,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,90,10,2026
+Utah,Deer,DB1232,"Durst Mountain — CWMU Buck Deer, CWMU",other,2,42,17,6,0,0,0,0,0,0,50,0,0,0,0,100,,,,,,,,,,,,,,,,,,71.4,7,2026
+Utah,Deer,DB1233,"East Fork Chalk Creek — CWMU Buck Deer, CWMU",other,4,25,7,4,0,0,0,0,50,0,20,100,100,100,100,100,,,,,,,,,,,,,,,,,,77.5,40,2026
+Utah,Deer,DB1234,"East Zion — CWMU Buck Deer, CWMU",other,1,17,14,14,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,80,10,2026
+Utah,Deer,DB1236,"Engineer Springs — CWMU Buck Deer, CWMU",other,1,15,,2,0,0,100,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Utah,Deer,DB1237,"Ensign Ranches — CWMU Buck Deer, CWMU",other,3,119,23,1,0,11.1,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,90.3,31,2026
+Utah,Deer,DB1238,"Folley Ridge — CWMU Buck Deer, CWMU",other,3,26,13,2,0,0,100,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,76.9,13,2026
+Utah,Deer,DB1239,"Fort Ranch — CWMU Buck Deer, CWMU",other,1,16,5,5,0,0,0,0,0,100,100,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Deer,DB1240,"George Creek — CWMU Buck Deer, CWMU",other,1,8,1,1,0,100,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,50,6,2026
+Utah,Deer,DB1241,"Golden Spike — CWMU Buck Deer, CWMU",other,1,25,,3,0,0,0,16.7,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Deer,DB1242,"Grass Valley/Clark Canyon — CWMU Buck Deer, CWMU",other,14,138,13,1,0,10,0,12.5,0,0,14.3,0,0,25,100,100,,,,,,,,,,,,,,,,,,91.2,102,2026
+Utah,Deer,DB1243,"Grazing Pasture — CWMU Buck Deer, CWMU",other,1,3,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,70,10,2026
+Utah,Deer,DB1244,"Green Canyon — CWMU Buck Deer, CWMU",other,1,22,11,11,0,0,0,0,0,0,0,0,0,100,100,0,,,,,,,,,,,,,,,,,,71.4,7,2026
+Utah,Deer,DB1245,"Guildersleeve — CWMU Buck Deer, CWMU",other,1,34,13,13,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,80,10,2026
+Utah,Deer,DB1246,"Hardscrabble — CWMU Buck Deer, CWMU",other,2,10,10,4,0,0,0,0,50,50,50,0,100,100,100,100,,,,,,,,,,,,,,,,,,61.5,13,2026
+Utah,Deer,DB1248,"Heaston East — CWMU Buck Deer, CWMU",other,2,115,26,17,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,90,20,2026
+Utah,Deer,DB1249,"Hiawatha — CWMU Buck Deer, CWMU",other,1,12,,1,0,16.7,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,85.7,7,2026
+Utah,Deer,DB1250,"Indian Creek — CWMU Buck Deer, CWMU",other,1,4,3,3,0,0,0,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,66.7,3,2026
+Utah,Deer,DB1251,"Indian Head — CWMU Buck Deer, CWMU",other,2,43,23,7,0,0,0,0,0,0,0,33.3,0,0,0,0,,,,,,,,,,,,,,,,,,85.7,14,2026
+Utah,Deer,DB1252,"Ingham Peak — CWMU Buck Deer, CWMU",other,3,39,7,1,0,20,0,0,0,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,32,2026
+Utah,Deer,DB1253,"Circle E Ranch — CWMU Buck Deer, CWMU",other,1,19,10,10,0,0,0,0,0,0,0,0,100,0,0,0,,,,,,,,,,,,,,,,,,100,7,2026
+Utah,Deer,DB1256,"Junction Valley — CWMU Buck Deer, CWMU",other,5,48,9,7,0,0,0,0,0,0,0,50,100,100,100,100,,,,,,,,,,,,,,,,,,72.3,47,2026
+Utah,Deer,DB1258,"Little Red Creek — CWMU Buck Deer, CWMU",other,1,41,,4,0,0,0,0,25,25,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,77.8,9,2026
+Utah,Deer,DB1259,"Tunnel Hollow — CWMU Buck Deer, CWMU",other,1,43,,7,0,0,0,0,0,0,0,50,0,0,0,0,,,,,,,,,,,,,,,,,,87.5,8,2026
+Utah,Deer,DB1260,"Middle Ridge — CWMU Buck Deer, CWMU",other,1,4,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,66.7,9,2026
+Utah,Deer,DB1261,"Minnie Maud Ridge — CWMU Buck Deer, CWMU",other,5,20,13,3,0,0,0,50,0,0,0,0,66.7,66.7,100,100,,,,,,,,,,,,,,,,,,60,45,2026
+Utah,Deer,DB1263,"Moon Ranch — CWMU Buck Deer, CWMU",other,1,10,15,15,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,100,10,2026
+Utah,Deer,DB1264,"Mountain Meadow — CWMU Buck Deer, CWMU",other,1,6,1,1,0,100,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,6,2026
+Utah,Deer,DB1265,"Mountain Top — CWMU Buck Deer, CWMU",other,2,9,13,7,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,50,10,2026
+Utah,Deer,DB1266,"Mt Carmel — CWMU Buck Deer, CWMU",other,3,34,14,11,0,0,0,0,0,0,0,0,0,100,100,100,,,,,,,,,,,,,,,,,,66.7,21,2026
+Utah,Deer,DB1269,"North Promontory — CWMU Buck Deer, CWMU",other,1,25,16,16,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,6,2026
+Utah,Deer,DB1270,"Nucor West — CWMU Buck Deer, CWMU",other,1,22,11,11,0,0,0,0,0,0,0,0,0,100,100,100,,,,,,,,,,,,,,,,,,100,11,2026
+Utah,Deer,DB1271,"Oak Ranch — CWMU Buck Deer, CWMU",other,3,11,4,3,0,0,0,25,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,75,4,2026
+Utah,Deer,DB1272,"Old Woman Plateau — CWMU Buck Deer, CWMU",other,3,7,3,1,0,50,50,100,100,100,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,66.7,12,2026
+Utah,Deer,DB1273,"Park Valley Hereford — CWMU Buck Deer, CWMU",other,6,18,3,0,14.3,0,33.3,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,73.9,23,2026
+Utah,Deer,DB1274,"Patmos Ridge — CWMU Buck Deer, CWMU",other,1,19,11,11,0,0,0,0,0,0,0,0,0,100,0,0,,,,,,,,,,,,,,,,,,85.7,7,2026
+Utah,Deer,DB1275,"Pine Canyon — CWMU Buck Deer, CWMU",other,2,10,9,3,0,0,0,33.3,0,0,0,0,100,100,100,100,,,,,,,,,,,,,,,,,,65,20,2026
+Utah,Deer,DB1277,"Pocatello Valley — CWMU Buck Deer, CWMU",other,1,21,,3,0,0,0,50,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,6,2026
+Utah,Deer,DB1279,"Preston Nutter Ranch — CWMU Buck Deer, CWMU",other,1,65,,13,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Deer,DB1280,"Promontory Point — CWMU Buck Deer, CWMU",other,1,34,,6,0,0,0,0,0,0,33.3,0,0,0,0,0,,,,,,,,,,,,,,,,,,90,10,2026
+Utah,Deer,DB1281,"Rattlesnake Pass — CWMU Buck Deer, CWMU",other,2,23,17,3,0,0,0,20,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,100,15,2026
+Utah,Deer,DB1282,"Redd Ranches — CWMU Buck Deer, CWMU",other,2,15,15,4,0,0,0,0,50,50,50,0,0,0,100,100,,,,,,,,,,,,,,,,,,93.3,15,2026
+Utah,Deer,DB1283,"Roan Cliffs — CWMU Buck Deer, CWMU",other,1,12,,7,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,72.7,11,2026
+Utah,Deer,DB1285,"Sand Creek — CWMU Buck Deer, CWMU",other,1,12,7,7,0,0,0,0,0,0,0,100,0,0,0,0,,,,,,,,,,,,,,,,,,50,6,2026
+Utah,Deer,DB1286,"Pisgah Mountain — CWMU Buck Deer, CWMU",other,2,25,14,4,0,0,0,0,33.3,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,75,12,2026
+Utah,Deer,DB1287,"Scofield Canyons — CWMU Buck Deer, CWMU",other,1,18,7,7,0,0,0,0,0,0,0,100,0,0,0,0,,,,,,,,,,,,,,,,,,100,9,2026
+Utah,Deer,DB1288,"Scofield West — CWMU Buck Deer, CWMU",other,2,39,12,12,0,0,0,0,0,0,0,0,0,100,0,50,,,,,,,,,,,,,,,,,,100,15,2026
+Utah,Deer,DB1289,"Sharp Mountain — CWMU Buck Deer, CWMU",other,2,55,18,4,0,0,0,0,33.3,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,87.5,16,2026
+Utah,Deer,DB1290,"Skull Crack — CWMU Buck Deer, CWMU",other,1,68,,12,0,0,0,0,0,0,0,0,0,100,0,0,,,,,,,,,,,,,,,,,,100,8,2026
+Utah,Deer,DB1291,"Skull Valley South — CWMU Buck Deer, CWMU",other,1,10,6,6,0,0,0,0,0,0,100,0,0,0,0,0,,,,,,,,,,,,,,,,,,50,4,2026
+Utah,Deer,DB1292,"Soldier Summit — CWMU Buck Deer, CWMU",other,2,31,15,8,0,0,0,0,0,0,0,100,0,0,100,100,,,,,,,,,,,,,,,,,,100,11,2026
+Utah,Deer,DB1293,"South Canyon — CWMU Buck Deer, CWMU",other,1,18,,4,0,0,0,0,100,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,10,2026
+Utah,Deer,DB1294,"Spring Creek Acres — CWMU Buck Deer, CWMU",other,1,13,5,5,0,0,0,0,0,100,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,75,4,2026
+Utah,Deer,DB1295,"Spring Creek/Dodge — CWMU Buck Deer, CWMU",other,6,61,15,5,0,0,0,0,0,16.7,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,89.3,56,2026
+Utah,Deer,DB1298,"Strawberry Ridge — CWMU Buck Deer, CWMU",other,1,20,,6,0,0,0,0,0,0,33.3,0,0,0,0,0,,,,,,,,,,,,,,,,,,80,5,2026
+Utah,Deer,DB1299,"Summit Point — CWMU Buck Deer, CWMU",other,3,10,3,1,0,25,0,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,95.7,23,2026
+Utah,Deer,DB1300,"Thatcher Mountain — CWMU Buck Deer, CWMU",other,1,52,,6,0,0,0,0,0,0,33.3,0,0,0,0,0,,,,,,,,,,,,,,,,,,50,4,2026
+Utah,Deer,DB1301,"Three C — CWMU Buck Deer, CWMU",other,2,44,19,7,0,0,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,80,20,2026
+Utah,Deer,DB1303,"North Peaks — CWMU Buck Deer, CWMU",other,1,6,8,8,0,0,0,0,0,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,80,5,2026
+Utah,Deer,DB1304,"Two Bear — CWMU Buck Deer, CWMU",other,1,29,,14,0,0,0,0,0,0,0,0,0,0,25,0,,,,,,,,,,,,,,,,,,100,10,2026
+Utah,Deer,DB1305,"Wallsburg — CWMU Buck Deer, CWMU",other,1,6,5,5,0,0,0,0,0,100,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,60,5,2026
+Utah,Deer,DB1306,"Washakie — CWMU Buck Deer, CWMU",other,1,50,,6,0,0,0,0,0,0,25,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,10,2026
+Utah,Deer,DB1308,"West Hills — CWMU Buck Deer, CWMU",other,2,49,,9,0,0,0,0,0,0,0,0,0,0,50,50,,,,,,,,,,,,,,,,,,92.9,14,2026
+Utah,Deer,DB1309,"West Willow Creek Ranch — CWMU Buck Deer, CWMU",other,5,83,17,14,0,0,0,0,0,0,0,0,0,0,16.7,100,,,,,,,,,,,,,,,,,,95.7,23,2026
+Utah,Deer,DB1310,"White's Valley — CWMU Buck Deer, CWMU",other,1,51,,9,0,0,0,0,0,0,0,0,50,0,0,0,,,,,,,,,,,,,,,,,,90,10,2026
+Utah,Deer,DB1312,"Woodruff Creek South — CWMU Buck Deer, CWMU",other,1,18,,7,0,0,0,0,0,0,0,50,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Deer,DB1317,"Jacob's Creek — CWMU Buck Deer, CWMU",other,2,4,2,2,0,0,100,0,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,70,10,2026
+Utah,Deer,DB1322,"Pahvant Ensign — CWMU Buck Deer, CWMU",other,1,21,,5,0,0,0,0,0,50,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,80,10,2026
+Utah,Deer,DB1323,"Rock House — CWMU Buck Deer, CWMU",other,1,5,,3,0,0,0,50,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,4,2026
+Utah,Deer,DB1325,"Double Cone — CWMU Buck Deer, CWMU",other,1,4,,2,50,50,50,50,50,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,57.1,7,2026
+Utah,Deer,DB1326,"Rosette — CWMU Buck Deer, CWMU",other,1,5,4,4,0,0,0,0,100,100,100,100,0,0,0,0,,,,,,,,,,,,,,,,,,75,4,2026
+Utah,Deer,DB1327,"Mountain Sky Ranch — CWMU Buck Deer, CWMU",other,1,10,,9,0,0,0,0,0,0,0,0,50,50,50,0,,,,,,,,,,,,,,,,,,71.4,7,2026
+Utah,Deer,DB1328,"Clear Creek — CWMU Buck Deer, CWMU",other,1,9,6,6,0,0,0,0,0,0,100,0,0,0,0,0,,,,,,,,,,,,,,,,,,20,5,2026
+Utah,Deer,DB1330,"Iron Spring — CWMU Buck Deer, CWMU",other,1,15,,4,0,0,0,0,50,50,50,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Utah,Deer,DB1331,"Raft River — CWMU Buck Deer, CWMU",other,2,11,4,4,0,0,0,0,100,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,90,10,2026
+Utah,Deer,DB1332,"West Ridge — CWMU Buck Deer, CWMU",other,5,18,10,3,0,0,0,50,100,100,33.3,33.3,100,100,100,100,,,,,,,,,,,,,,,,,,60,35,2026
+Utah,Deer,DB1333,"5S — CWMU Buck Deer, CWMU",other,2,5,7,2,0,0,50,50,50,50,50,100,100,100,100,100,,,,,,,,,,,,,,,,,,31.3,16,2026
+Utah,Deer,DB1334,"Alton — CWMU Cactus Buck Deer, Any Legal Weapon",rifle,1,10,4,4,0,0,0,0,100,100,100,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Deer,DB1335,"Big Piney Ranch — CWMU Buck Deer, CWMU",other,1,17,12,12,0,0,0,0,0,0,0,0,0,100,0,0,,,,,,,,,,,,,,,,,,100,4,2026
+Utah,Deer,DB1336,"First Light — CWMU Buck Deer, CWMU",other,1,4,2,2,0,0,100,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,75,8,2026
+Utah,Deer,DB1337,"Little Pole Canyon — CWMU Buck Deer, CWMU",other,1,36,,3,0,0,0,33.3,33.3,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,0,2,2026
+Utah,Deer,DB1341,"Dry Creek — CWMU Buck Deer, CWMU",other,1,25,14,14,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,80,10,2026
+Utah,Deer,DB1342,"Faust Valley — CWMU Buck Deer, CWMU",other,1,30,,6,0,0,0,0,0,0,20,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,4,2026
+Utah,Deer,DB1347,"The Rose of Snowville — CWMU Buck Deer, CWMU",other,2,6,2,2,0,0,100,100,0,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,66.7,6,2026
+Utah,Deer,DB1349,"Weber Florence Creek/Stillman Creek — CWMU Buck Deer, CWMU",other,9,89,14,4,0,0,0,0,9.1,0,0,25,50,25,100,100,,,,,,,,,,,,,,,,,,76,75,2026
+Utah,Deer,DB1351,"The Dirty Dozen — CWMU Buck Deer, Any Legal Weapon",rifle,2,5,5,5,0,0,0,0,0,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Deer,DB0008,"Deer Extended Archery Only — General Buck Deer, Archery",archery,1781,461,3,0,98.7,100,94.1,100,100,100,100,100,100,100,100,100,197,36,1,0,96.8,100,100,100,100,100,100,100,100,100,100,100,,21.3,1352,2026
+Utah,Deer,DB1501,"Box Elder — General Buck Deer, Archery",archery,802,338,1,0,98.8,100,100,100,100,100,100,100,100,100,100,100,89,28,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,23.1,711,2026
+Utah,Deer,DB1502,"Cache — General Buck Deer, Archery",archery,836,997,1,0,90.5,100,100,100,100,100,100,100,100,100,100,100,93,28,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,15.8,755,2026
+Utah,Deer,DB1503,"Manti/San Rafael — General Buck Deer, Archery",archery,1081,2028,2,0,16.8,99.2,100,100,100,100,100,100,100,100,100,100,120,125,1,0,98.9,100,100,100,100,100,100,100,100,100,100,100,,21.4,1168,2026
+Utah,Deer,DB1504,"Nebo — General Buck Deer, Archery",archery,683,612,2,0,98,97.5,100,100,100,100,100,100,100,100,100,100,76,35,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,19.2,641,2026
+Utah,Deer,DB1506,"Fillmore — General Buck Deer, Archery",archery,274,435,3,0,39.9,99.4,95,100,100,100,100,100,100,100,100,100,31,39,1,0,81.5,100,100,100,100,100,100,100,100,100,100,100,,32,316,2026
+Utah,Deer,DB1508,"Kamas — General Buck Deer, Archery",archery,128,247,2,0,38.1,98.4,100,100,100,100,100,100,100,100,100,100,14,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,16.5,176,2026
+Utah,Deer,DB1509,"La Sal, La Sal Mtns — General Buck Deer, Archery",archery,220,398,1,0,23.5,100,100,100,100,100,100,100,100,100,100,100,25,76,3,0,20,0,25,100,100,100,100,100,100,100,100,100,,48.3,232,2026
+Utah,Deer,DB1510,"Monroe — General Buck Deer, Archery",archery,132,282,2,0,14.9,34.7,100,100,100,100,100,100,100,100,100,100,15,29,3,0,12.5,0,60,100,100,100,100,100,100,100,100,100,,38,50,2026
+Utah,Deer,DB1511,"Mt Dutton — General Buck Deer, Archery",archery,45,100,2,1,0,70.6,100,100,100,100,100,100,100,100,100,100,5,22,4,2,0,0,20,20,100,100,100,100,100,100,100,100,,19.6,56,2026
+Utah,Deer,DB1512,"Nine Mile — General Buck Deer, Archery",archery,170,157,1,0,97.7,100,100,100,100,100,100,100,100,100,100,100,19,12,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,29.9,147,2026
+Utah,Deer,DB1513,"North Slope — General Buck Deer, Archery",archery,424,570,2,0,78.3,96.5,100,100,100,100,100,100,100,100,100,100,47,22,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,13.3,384,2026
+Utah,Deer,DB1514,"Ogden — General Buck Deer, Archery",archery,377,441,2,0,91.2,97.6,100,100,100,100,100,100,100,100,100,100,42,8,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,19.9,296,2026
+Utah,Deer,DB1516,"Panguitch Lake — General Buck Deer, Archery",archery,295,755,3,0,5.5,59.1,96.6,100,100,100,100,100,100,100,100,100,33,131,6,0,11.1,0,0,0,0,54.5,100,100,100,100,100,100,,36.7,384,2026
+Utah,Deer,DB1517,"Pine Valley — General Buck Deer, Archery",archery,341,643,4,0,11.4,98.8,100,97,100,100,100,100,100,100,100,100,38,110,4,0,5,0,0,15.4,100,100,100,100,100,100,100,100,,26.5,434,2026
+Utah,Deer,DB1518,"Boulder/Kaiparowits — General Buck Deer, Archery",archery,457,580,2,0,69.1,99.4,100,100,100,100,100,100,100,100,100,100,51,77,1,0,34.3,100,100,100,100,100,100,100,100,100,100,100,,32,378,2026
+Utah,Deer,DB1519,"Fishlake — General Buck Deer, Archery",archery,148,388,2,0,1.6,59.7,100,100,100,100,100,100,100,100,100,100,17,40,2,0,5.6,50,100,100,100,100,100,100,100,100,100,100,,25.6,219,2026
+Utah,Deer,DB1521,"San Juan, Abajo Mtns — General Buck Deer, Archery",archery,392,517,3,0,68.9,99.1,96.6,100,100,100,100,100,100,100,100,100,44,94,2,0,5.4,23.5,100,100,100,100,100,100,100,100,100,100,,37.6,412,2026
+Utah,Deer,DB1522,"Vernal/Bonanza — General Buck Deer, Archery",archery,251,618,5,0,2.2,70.6,96.1,100,90.9,100,100,100,100,100,100,100,28,34,1,0,76,100,100,100,100,100,100,100,100,100,100,100,,39.4,327,2026
+Utah,Deer,DB1523,"Yellowstone — General Buck Deer, Archery",archery,166,505,3,0,2.4,44.1,96.3,100,100,100,100,100,100,100,100,100,19,29,1,0,41.2,100,100,100,100,100,100,100,100,100,100,100,,30.2,205,2026
+Utah,Deer,DB1524,"Southwest Desert — General Buck Deer, Archery",archery,57,95,1,0,44.6,100,100,100,100,100,100,100,100,100,100,100,7,16,2,0,20,0,100,100,100,100,100,100,100,100,100,100,,17.2,64,2026
+Utah,Deer,DB1525,"Wasatch Mtns, East — General Buck Deer, Archery",archery,802,1385,5,0,31.9,97.7,98.9,100,75,100,100,100,100,100,100,100,89,78,1,0,98.6,100,100,100,100,100,100,100,100,100,100,100,,20.3,789,2026
+Utah,Deer,DB1526,"Wasatch Mtns, West — General Buck Deer, Archery",archery,1129,1148,2,0,97.9,97.8,100,100,100,100,100,100,100,100,100,100,126,54,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,18.1,900,2026
+Utah,Deer,DB1529,"Zion — General Buck Deer, Archery",archery,392,450,1,0,83.8,100,100,100,100,100,100,100,100,100,100,100,44,73,1,0,15.2,100,100,100,100,100,100,100,100,100,100,100,,38.8,405,2026
+Utah,Deer,DB1531,"Box Elder — General Buck Deer, Any Legal Weapon",rifle,1603,2295,2,0,64.2,99.5,100,100,100,100,100,100,100,100,100,100,178,150,5,0,99,100,100,100,75,100,100,100,100,100,100,100,,33.8,1695,2026
+Utah,Deer,DB1533,"Manti/San Rafael — General Buck Deer, Any Legal Weapon",rifle,3241,9085,5,0,4.8,43.1,99,100,98.4,100,100,100,100,100,100,100,360,511,2,0,57,96.2,100,100,100,100,100,100,100,100,100,100,,47.3,4060,2026
+Utah,Deer,DB1534,"Nebo — General Buck Deer, Any Legal Weapon",rifle,2045,3363,4,0,40,99.4,99.5,97.5,100,100,100,100,100,0,0,0,227,127,1,0,99.1,100,100,100,100,100,100,100,100,100,100,100,,45.3,2544,2026
+Utah,Deer,DB1536,"Fillmore — General Buck Deer, Any Legal Weapon",rifle,547,2161,8,0,7.5,0,43.3,99.7,100,100,80,100,100,100,100,100,59,131,3,0,11.1,34.6,95.2,100,100,100,100,100,100,100,100,100,,58.8,842,2026
+Utah,Deer,DB1538,"Kamas — General Buck Deer, Any Legal Weapon",rifle,254,692,2,0,8.6,99.5,100,100,100,100,100,100,100,100,100,100,28,31,1,0,93.1,100,100,100,100,100,100,100,100,100,100,100,,25.5,381,2026
+Utah,Deer,DB1539,"La Sal, La Sal Mtns — General Buck Deer, Any Legal Weapon",rifle,660,1489,4,0,3.6,73.6,99.2,93.2,100,100,100,100,100,100,100,100,72,235,4,0,6.8,0,0,55.2,100,100,100,100,100,100,100,100,,53.8,827,2026
+Utah,Deer,DB1540,"Monroe — General Buck Deer, Any Legal Weapon",rifle,393,1969,6,0,10.9,0,0,6.9,99.7,98.5,100,100,100,100,100,100,42,130,6,0,24,0,0,0,0,62.1,100,100,100,100,100,100,,76,487,2026
+Utah,Deer,DB1541,"Mt Dutton — General Buck Deer, Any Legal Weapon",rifle,135,807,5,0,14.7,0,0,66.9,94.9,100,100,100,100,100,100,100,14,112,9,0,20,0,0,0,0,0,0,28.6,100,100,100,100,,55.3,206,2026
+Utah,Deer,DB1542,"Nine Mile — General Buck Deer, Any Legal Weapon",rifle,336,708,3,0,6,96.6,97.5,100,100,100,100,100,100,100,100,100,36,38,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,53.5,467,2026
+Utah,Deer,DB1543,"North Slope — General Buck Deer, Any Legal Weapon",rifle,848,1447,4,0,40.7,99.7,100,96.9,100,100,100,100,100,100,100,100,94,66,1,0,98.3,100,100,100,100,100,100,100,100,100,100,100,,40.9,959,2026
+Utah,Deer,DB1544,"Ogden — General Buck Deer, Any Legal Weapon",rifle,1131,1668,2,0,66.1,99,100,100,100,100,100,100,100,100,100,100,125,41,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,37.5,1164,2026
+Utah,Deer,DB1546,"Panguitch Lake — General Buck Deer, Any Legal Weapon",rifle,588,1987,6,0,7.7,0,83.2,98.9,93.2,90.9,100,100,100,100,100,100,64,284,6,0,6.2,0,0,0,0,30.2,100,100,100,100,100,100,,60.3,785,2026
+Utah,Deer,DB1547,"Pine Valley — General Buck Deer, Any Legal Weapon",rifle,680,3426,8,0,18.4,0,0,23.6,99.2,97.2,100,100,100,100,100,100,75,432,10,0,20.9,0,0,0,0,0,0,100,100,100,100,100,,38.9,1034,2026
+Utah,Deer,DB1549,"Fishlake — General Buck Deer, Any Legal Weapon",rifle,296,1754,5,0,10.6,0,0.3,67.5,97.7,100,100,100,100,100,100,100,31,87,4,0,14.7,0,86.7,75,100,100,100,100,100,100,100,100,,52.6,392,2026
+Utah,Deer,DB1551,"San Juan, Abajo Mtns — General Buck Deer, Any Legal Weapon",rifle,1172,1430,5,0,79.8,99.1,98.1,100,80,100,100,100,100,100,100,100,129,221,3,0,5.3,77.3,98.1,100,100,100,100,100,100,100,100,100,,51.4,1280,2026
+Utah,Deer,DB1552,"Vernal/Bonanza — General Buck Deer, Any Legal Weapon",rifle,417,2711,8,0,4.7,0,0,26,97.9,93.1,91.7,100,100,100,100,100,45,123,3,0,7.7,0,27.3,100,100,100,100,100,100,100,100,100,,78.3,498,2026
+Utah,Deer,DB1553,"Yellowstone — General Buck Deer, Any Legal Weapon",rifle,497,1837,11,0,4.5,0.2,84.4,99.4,100,100,66.7,66.7,66.7,100,100,100,54,113,3,0,16.4,96.3,92.9,100,100,100,100,100,100,100,100,100,,63.1,623,2026
+Utah,Deer,DB1554,"Southwest Desert — General Buck Deer, Any Legal Weapon",rifle,170,916,6,0,11.8,0,0,38.8,100,85.7,100,100,100,100,100,100,17,146,8,0,10.7,0,0,0,0,0,0,100,100,100,100,100,,43.3,245,2026
+Utah,Deer,DB1555,"Wasatch Mtns, East — General Buck Deer, Any Legal Weapon",rifle,2404,5655,6,0,5.4,73.4,99,100,97.6,92.3,100,100,100,100,100,100,267,250,1,0,94.2,100,100,100,100,100,100,100,100,100,100,100,,42.8,2995,2026
+Utah,Deer,DB1556,"Wasatch Mtns, West — General Buck Deer, Any Legal Weapon",rifle,3386,3182,3,0,98.8,98.8,99.3,100,100,100,100,100,100,100,100,100,375,68,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,28.2,2928,2026
+Utah,Deer,DB1559,"Zion — General Buck Deer, Any Legal Weapon",rifle,780,2628,6,0,15.4,0,77.5,99,96.7,90,100,100,100,100,100,100,85,280,5,0,23.5,0,0,0,83.3,100,100,100,100,100,100,100,,62.2,1116,2026
+Utah,Deer,DB1561,"Box Elder — General Buck Deer, Muzzleloader",muzzle,802,370,3,0,99.4,100,80,100,100,100,100,100,100,100,100,100,89,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,24.1,680,2026
+Utah,Deer,DB1563,"Manti/San Rafael — General Buck Deer, Muzzleloader",muzzle,1081,1671,4,0,50.9,98.4,97.5,95.5,100,100,100,100,100,100,100,100,120,85,4,0,97.1,90.9,90.9,90.9,100,100,100,50,100,100,100,100,,29.1,1194,2026
+Utah,Deer,DB1564,"Nebo — General Buck Deer, Muzzleloader",muzzle,683,501,1,0,97.4,100,100,100,100,100,100,100,100,100,100,100,76,12,0,0,100,100,100,0,0,0,0,0,0,0,0,0,,21.7,649,2026
+Utah,Deer,DB1566,"Fillmore — General Buck Deer, Muzzleloader",muzzle,274,398,4,0,56.8,100,97.2,90,100,100,100,100,100,100,100,100,31,39,1,0,74.1,100,100,100,100,100,100,100,100,100,100,100,,38.2,314,2026
+Utah,Deer,DB1568,"Kamas — General Buck Deer, Muzzleloader",muzzle,128,135,0,0,100,100,100,100,100,100,100,100,100,100,100,100,14,4,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,21.9,160,2026
+Utah,Deer,DB1569,"La Sal, La Sal Mtns — General Buck Deer, Muzzleloader",muzzle,220,315,3,0,57.7,97.9,94.1,100,100,100,100,100,100,100,100,100,25,43,2,0,15.4,58.3,100,100,100,100,100,100,100,100,100,100,,53.7,216,2026
+Utah,Deer,DB1570,"Monroe — General Buck Deer, Muzzleloader",muzzle,132,347,5,0,29.3,0,45.8,98.1,93.9,100,100,0,0,0,0,0,15,19,1,0,87.5,100,100,100,100,100,100,100,100,100,100,100,,62,92,2026
+Utah,Deer,DB1571,"Mt Dutton — General Buck Deer, Muzzleloader",muzzle,45,133,2,0,16.3,23.5,100,100,100,100,100,100,100,100,100,100,5,17,6,2,0,0,25,60,60,60,100,100,100,100,100,100,,28.6,56,2026
+Utah,Deer,DB1572,"Nine Mile — General Buck Deer, Muzzleloader",muzzle,170,123,1,0,99.1,100,100,100,100,100,100,100,100,100,100,100,19,9,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,24.9,169,2026
+Utah,Deer,DB1573,"North Slope — General Buck Deer, Muzzleloader",muzzle,424,437,2,0,98.7,95.5,100,100,100,100,100,100,100,100,100,100,47,9,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,23.2,410,2026
+Utah,Deer,DB1574,"Ogden — General Buck Deer, Muzzleloader",muzzle,377,262,1,0,97.9,100,100,100,100,100,100,100,100,100,100,100,42,3,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,21.2,330,2026
+Utah,Deer,DB1576,"Panguitch Lake — General Buck Deer, Muzzleloader",muzzle,295,547,3,0,18.5,99,96.6,100,100,100,100,100,100,100,100,100,33,76,4,0,9.5,0,0,42.9,100,100,100,100,100,100,100,100,,40.8,346,2026
+Utah,Deer,DB1577,"Pine Valley — General Buck Deer, Muzzleloader",muzzle,341,563,5,0,33.9,97.9,98.3,95.5,75,100,100,100,100,100,100,100,38,90,5,0,41.2,0,0,0,57.1,100,100,100,100,100,100,100,,32.6,442,2026
+Utah,Deer,DB1579,"Fishlake — General Buck Deer, Muzzleloader",muzzle,148,357,3,0,16,39.6,98.7,100,100,100,100,100,100,100,100,100,17,22,1,1,0,100,100,100,100,100,100,100,100,100,100,100,,42.5,186,2026
+Utah,Deer,DB1581,"San Juan, Abajo Mtns — General Buck Deer, Muzzleloader",muzzle,392,446,2,0,91.2,98.3,100,100,100,100,100,100,100,100,100,100,44,77,2,0,8.3,50,100,100,100,100,100,100,100,100,100,100,,44.5,398,2026
+Utah,Deer,DB1582,"Vernal/Bonanza — General Buck Deer, Muzzleloader",muzzle,168,383,4,0,11.8,68.9,98.5,91.2,100,100,100,100,100,100,100,100,19,14,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,62.5,184,2026
+Utah,Deer,DB1583,"Yellowstone — General Buck Deer, Muzzleloader",muzzle,166,391,3,0,8.6,93.6,97.7,100,100,100,100,100,100,100,100,100,19,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,43.6,204,2026
+Utah,Deer,DB1584,"Southwest Desert — General Buck Deer, Muzzleloader",muzzle,57,105,2,0,19.5,80.6,100,100,100,100,100,100,100,100,100,100,7,15,5,0,100,0,0,0,75,100,100,100,100,100,100,100,,27.4,73,2026
+Utah,Deer,DB1585,"Wasatch Mtns, East — General Buck Deer, Muzzleloader",muzzle,802,1163,3,0,62.8,99,98.6,100,100,100,100,100,100,100,100,100,89,53,1,0,95.9,100,100,100,100,100,100,100,100,100,100,100,,27.5,789,2026
+Utah,Deer,DB1586,"Wasatch Mtns, West — General Buck Deer, Muzzleloader",muzzle,1129,499,2,0,98.8,97,100,100,100,100,100,100,100,100,100,100,126,14,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,19.7,947,2026
+Utah,Deer,DB1589,"Zion — General Buck Deer, Muzzleloader",muzzle,392,375,2,0,98.2,98.6,100,100,100,100,100,100,100,100,100,100,44,46,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,43.7,423,2026
+Utah,Deer,DB1591,"Fillmore — General Buck Deer, Early Any Legal Weapon",rifle,274,824,3,0,5.7,0,93,100,100,100,100,100,100,100,100,100,31,89,4,3,0,0,0,70,100,100,100,100,100,100,100,100,,48.6,323,2026
+Utah,Deer,DB1592,"Kamas — General Buck Deer, Early Any Legal Weapon",rifle,128,322,1,0,7.8,100,100,100,100,100,100,100,100,100,100,100,14,13,1,0,87.5,100,100,100,100,100,100,100,100,100,100,100,,19.6,194,2026
+Utah,Deer,DB1593,"Nine Mile — General Buck Deer, Early Any Legal Weapon",rifle,170,232,1,0,53.6,100,100,100,100,100,100,100,100,100,100,100,19,31,1,0,38.9,100,100,100,100,100,100,100,100,100,100,100,,36.5,181,2026
+Utah,Deer,DB1594,"Panguitch Lake — General Buck Deer, Early Any Legal Weapon",rifle,295,930,5,0,10,3.4,100,100,88.2,100,100,100,100,100,100,100,33,168,6,0,5.1,0,0,0,0,52.2,100,100,100,100,100,100,,53.4,348,2026
+Utah,Deer,DB1595,"Pine Valley — General Buck Deer, Early Any Legal Weapon",rifle,341,1017,4,0,13.8,0,60.2,98.4,100,100,100,100,100,100,100,100,38,176,8,0,7.9,0,0,0,0,0,0,100,100,100,100,100,,35.4,441,2026
+Utah,Deer,DB1596,"Fishlake — General Buck Deer, Early Any Legal Weapon",rifle,148,760,4,0,7.1,0,0,82.9,100,100,100,100,100,100,100,100,17,61,5,0,29.2,0,0,0,25,100,100,100,100,100,100,100,,49.7,191,2026
+Utah,Deer,DB1597,"Zion — General Buck Deer, Early Any Legal Weapon",rifle,392,740,4,0,13.8,99.1,98.9,97.4,100,100,100,100,100,100,100,100,44,71,2,0,7.1,18.8,100,100,100,100,100,100,100,100,100,100,,49.3,479,2026
+Utah,Deer,DB1598,"North Slope — General Buck Deer, Early Any Legal Weapon",rifle,424,663,4,0,48.6,100,100,93.3,100,100,100,100,100,100,100,100,47,39,1,0,96,100,100,100,100,100,100,100,100,100,100,100,,31,474,2026
+Utah,Deer,DB1599,"Chalk Creek — General Buck Deer, Any Legal Weapon",rifle,675,661,1,0,98.3,100,100,100,100,100,100,100,100,100,100,100,73,12,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,43,709,2026
+Utah,Deer,DB1600,"Chalk Creek — General Buck Deer, Archery",archery,338,232,0,0,100,100,100,100,100,100,100,100,100,100,100,100,38,8,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,18.8,352,2026
+Utah,Deer,DB1601,"Chalk Creek — General Buck Deer, Early Any Legal Weapon",rifle,338,244,0,0,100,100,100,100,100,100,100,100,100,100,100,100,38,4,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,32,325,2026
+Utah,Deer,DB1602,"Chalk Creek — General Buck Deer, Muzzleloader",muzzle,338,172,2,0,99.4,85.7,100,100,100,100,100,100,100,100,100,100,38,8,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,25.3,225,2026
+Utah,Deer,DB1603,"East Canyon — General Buck Deer, Any Legal Weapon",rifle,509,1024,4,0,35.3,98.4,98,94.4,100,100,100,100,100,100,100,100,54,12,2,0,81.8,81.8,100,100,100,100,100,100,100,100,100,100,,32.7,626,2026
+Utah,Deer,DB1604,"East Canyon — General Buck Deer, Archery",archery,256,376,1,0,69.7,100,100,100,100,100,100,100,100,100,100,100,29,8,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,15.5,238,2026
+Utah,Deer,DB1605,"East Canyon — General Buck Deer, Early Any Legal Weapon",rifle,256,372,1,0,68.1,100,100,100,100,100,100,100,100,100,100,100,29,11,1,0,83.3,100,100,100,100,100,100,100,100,100,100,100,,23.7,274,2026
+Utah,Deer,DB1606,"East Canyon — General Buck Deer, Muzzleloader",muzzle,256,125,1,0,97.3,100,100,100,100,100,100,100,100,100,100,100,29,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,7.4,242,2026
+Utah,Deer,DB1607,"Morgan-South Rich — General Buck Deer, Any Legal Weapon",rifle,481,653,4,0,82.5,98.1,100,91.7,100,100,100,100,100,100,100,100,53,8,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,30,516,2026
+Utah,Deer,DB1608,"Morgan-South Rich — General Buck Deer, Archery",archery,242,142,1,0,98.5,100,100,100,100,100,100,100,100,100,100,100,27,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,13.9,223,2026
+Utah,Deer,DB1609,"Morgan-South Rich — General Buck Deer, Early Any Legal Weapon",rifle,242,193,2,0,98.8,95.7,100,100,100,100,100,100,100,100,100,100,27,3,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,20.8,226,2026
+Utah,Deer,DB1610,"Morgan-South Rich — General Buck Deer, Muzzleloader",muzzle,242,98,1,0,97.7,100,100,100,100,100,100,100,100,100,100,100,27,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,12.1,149,2026
+Utah,Deer,DB1611,"Beaver, East — General Buck Deer, Archery",archery,267,379,2,0,57.2,98.2,100,100,100,100,100,100,100,100,100,100,30,64,2,0,4.2,45,100,100,100,100,100,100,100,100,100,100,,29.5,258,2026
+Utah,Deer,DB1612,"Beaver, East — General Buck Deer, Muzzleloader",muzzle,267,359,6,0,63.5,100,100,100,100,66.7,100,100,100,100,100,100,30,39,1,0,41.7,100,100,100,100,100,100,100,100,100,100,100,,33.8,275,2026
+Utah,Deer,DB1613,"Beaver, East — General Buck Deer, Any Legal Weapon",rifle,797,1794,5,0,7,46.1,97.6,97.1,96.8,100,100,100,100,100,100,100,87,261,5,0,1.5,0,0,0,76.2,100,100,100,100,100,100,100,,49.9,989,2026
+Utah,Deer,DB1614,"Beaver, West — General Buck Deer, Archery",archery,81,97,1,0,78.1,100,100,100,100,100,100,100,100,100,100,100,9,15,1,1,0,100,100,100,100,100,100,100,100,100,100,100,,28.2,85,2026
+Utah,Deer,DB1615,"Beaver, West — General Buck Deer, Restricted Muzzleloader",muzzle,81,110,1,0,69.5,100,100,100,0,100,100,100,100,100,100,100,9,8,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,39.2,79,2026
+Utah,Deer,DB1616,"Beaver, West — General Buck Deer, Restricted Rifle",rifle,239,478,3,0,22.1,98.4,96.4,100,100,100,100,100,100,100,100,100,26,42,1,0,50,100,100,100,100,100,100,100,100,100,100,100,,51.8,276,2026
+Utah,Deer,DB1617,"West Desert, Swasey — General Buck Deer, Archery",archery,53,28,0,0,100,100,100,100,100,100,100,100,100,100,100,100,6,1,3,3,100,100,100,100,100,100,100,100,100,100,100,100,,38.2,55,2026
+Utah,Deer,DB1618,"West Desert, Swasey — General Buck Deer, Muzzleloader",muzzle,53,47,0,0,100,100,100,100,100,100,100,100,100,100,100,100,6,4,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,22.2,54,2026
+Utah,Deer,DB1619,"West Desert, Swasey — General Buck Deer, Any Legal Weapon",rifle,156,316,2,0,5.1,80.5,100,100,100,100,100,100,100,100,100,100,17,32,3,0,25,100,66.7,100,100,100,100,100,100,100,100,100,,23.2,190,2026
+Utah,Deer,DB1620,"Oquirrh/Tintic — General Buck Deer, Archery",archery,272,389,2,0,68.6,97.5,100,100,100,100,100,100,100,100,100,100,31,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,27.1,310,2026
+Utah,Deer,DB1621,"Oquirrh/Tintic — General Buck Deer, Muzzleloader",muzzle,272,350,3,0,84.1,96.8,95.5,100,100,100,100,100,100,100,100,100,31,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,33.4,341,2026
+Utah,Deer,DB1622,"Oquirrh/Tintic — General Buck Deer, Any Legal Weapon",rifle,816,2430,5,0,4.5,37.2,98.6,98.4,95.5,100,100,100,100,100,100,100,89,52,1,0,91.1,100,100,100,100,100,100,100,100,100,100,100,,47.1,1270,2026
+Utah,Deer,DB1623,"Cedar/Stansbury — General Buck Deer, Archery",archery,153,231,2,0,48.6,98.6,100,100,100,100,100,100,100,100,100,100,17,15,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,25.8,155,2026
+Utah,Deer,DB1624,"Cedar/Stansbury — General Buck Deer, Muzzleloader",muzzle,153,172,2,0,87.2,94.2,100,100,100,100,100,100,100,100,100,100,17,16,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,22.5,173,2026
+Utah,Deer,DB1625,"Cedar/Stansbury — General Buck Deer, Any Legal Weapon",rifle,456,1664,4,0,4.4,0,66.7,98.4,100,100,100,100,100,100,100,100,50,77,1,0,22.6,100,100,100,100,100,100,100,100,100,100,100,,37,559,2026
+Utah,Deer,DB1627,"Cache — General Buck Deer, Restricted Rifle",rifle,2504,2892,3,0,97.6,99.2,99.4,100,100,100,100,100,100,100,100,100,278,61,1,0,98.2,100,100,100,100,100,100,100,100,100,100,100,,27.7,2413,2026
+Utah,Deer,DB1628,"Cache — General Buck Deer, Restricted Muzzleloader",muzzle,836,472,3,0,99.3,100,93.3,100,100,100,100,100,100,100,100,100,93,19,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,25.9,428,2026
+Utah,Deer,DB1629,"Boulder/Kaiparowits — General Buck Deer, Restricted Rifle",rifle,609,1357,3,0,19.1,97.9,99,100,100,100,100,0,0,0,0,0,67,132,1,0,15.4,100,100,100,100,100,100,100,100,100,100,100,,40.9,1119,2026
+Utah,Deer,DB1630,"Boulder/Kaiparowits — General Buck Deer, Restricted Muzzleloader",muzzle,457,311,3,0,96.7,96.9,95.2,100,100,100,100,100,100,100,100,100,51,26,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,32.4,352,2026
+Utah,Deer,DB1631,"Box Elder — General Buck Deer, Early Any Legal Weapon",rifle,802,622,2,0,99.2,97.2,100,100,100,100,100,100,100,100,100,100,89,44,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,28.3,784,2026
+Utah,Deer,DB1770,"Box Elder  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,768,38,1,0,97.2,100,100,100,100,100,100,100,100,100,100,100,768,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,37.2,78,2026
+Utah,Deer,DB1771,"Cache  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,846,117,1,0,98,100,100,100,100,100,100,100,100,100,100,100,846,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,23.1,281,2026
+Utah,Deer,DB1772,"Manti/San Rafael  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,1323,837,4,0,19.9,99.1,98.8,89.5,100,100,100,100,100,100,100,100,1323,8,,0,12.5,12.5,12.5,12.5,12.5,12.5,12.5,12.5,12.5,12.5,12.5,12.5,,39.2,1001,2026
+Utah,Deer,DB1773,"Nebo  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,789,205,1,0,97.8,100,100,100,100,100,100,100,100,100,100,100,789,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,39.6,518,2026
+Utah,Deer,DB1775,"Fillmore — Dedicated Hunter Buck Deer, Dedicated Hunter",other,335,287,5,3,0,0,0,39.3,88.9,100,100,100,100,100,100,100,335,3,,,0,0,0,0,0,0,0,0,0,0,0,0,,43.3,284,2026
+Utah,Deer,DB1777,"Kamas  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,147,24,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,33.3,96,2026
+Utah,Deer,DB1778,"La Sal, La Sal Mtns — Dedicated Hunter Buck Deer, Dedicated Hunter",other,269,76,1,0,66.7,100,100,100,100,100,100,100,100,100,100,100,269,12,1,0,66.7,100,100,100,100,100,100,100,100,100,100,100,,47.7,199,2026
+Utah,Deer,DB1779,"Monroe  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,160,182,4,3,0,0,0,13.5,100,100,100,100,100,100,100,100,160,5,,,0,0,0,0,0,0,0,0,0,0,0,0,,56.4,55,2026
+Utah,Deer,DB1780,"Mt Dutton  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,54,84,5,3,0,0,0,11.1,83.3,100,100,100,100,100,100,100,54,6,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,57.4,47,2026
+Utah,Deer,DB1781,"Nine Mile  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,206,49,1,0,97.9,100,100,100,100,100,100,100,100,100,100,100,206,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,40.4,156,2026
+Utah,Deer,DB1782,"North Slope — Dedicated Hunter Buck Deer, Dedicated Hunter",other,450,68,0,0,100,100,100,100,100,100,100,100,100,100,100,100,450,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,31.5,127,2026
+Utah,Deer,DB1783,"Ogden  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,395,77,0,0,100,100,100,100,100,100,100,100,100,100,100,100,395,1,1,1,100,100,100,100,100,100,100,100,100,100,100,100,,30,120,2026
+Utah,Deer,DB1785,"Panguitch Lake  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,359,273,,1,0,1.2,31.8,96.9,100,88.9,88.9,88.9,88.9,88.9,88.9,88.9,359,27,3,2,0,0,20,100,100,100,100,100,100,100,100,100,,40.4,282,2026
+Utah,Deer,DB1786,"Pine Valley — Dedicated Hunter Buck Deer, Dedicated Hunter",other,416,513,6,4,0,0,0,0,33.3,98.9,100,100,100,100,100,100,416,63,5,4,0,0,0,0,25,100,100,100,100,100,100,100,,45.1,384,2026
+Utah,Deer,DB1787,"Boulder/Kaiparowits  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,350,115,2,1,0,95.7,100,100,100,100,100,100,100,100,100,100,350,3,1,1,0,100,100,100,100,100,100,100,100,100,100,100,,23.5,251,2026
+Utah,Deer,DB1788,"Fishlake  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,180,126,3,2,0,0,47.4,100,100,100,100,100,100,100,100,100,180,3,,,0,0,0,0,0,0,0,0,0,0,0,0,,39.6,149,2026
+Utah,Deer,DB1790,"San Juan, Abajo Mtns  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,412,47,1,0,93,100,100,100,100,100,100,100,100,100,100,100,412,11,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,32.1,162,2026
+Utah,Deer,DB1791,"Vernal/Bonanza — Dedicated Hunter Buck Deer, Dedicated Hunter",other,204,152,2,1,0,14.3,100,100,100,100,100,100,100,100,100,100,204,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,47.9,144,2026
+Utah,Deer,DB1792,"Yellowstone — Dedicated Hunter Buck Deer, Dedicated Hunter",other,202,132,3,1,0,93.8,90.9,100,100,100,100,100,100,100,100,100,202,3,1,1,100,100,100,100,100,100,100,100,100,100,100,100,,37.1,151,2026
+Utah,Deer,DB1793,"Southwest Desert  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,68,102,4,3,0,0,0,17.2,100,100,100,100,100,100,100,100,68,5,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,31.4,51,2026
+Utah,Deer,DB1794,"Wasatch Mtns, East — Dedicated Hunter Buck Deer, Dedicated Hunter",other,955,376,2,0,35.1,98.3,100,100,100,100,100,100,100,100,100,100,955,6,,0,50,50,50,50,50,50,50,50,50,50,50,50,,32.6,748,2026
+Utah,Deer,DB1795,"Wasatch Mtns, West  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,1175,144,2,0,95.3,93.3,100,100,100,100,100,100,100,100,100,100,1175,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,33.3,505,2026
+Utah,Deer,DB1798,"Zion  — Dedicated Hunter Buck Deer, Dedicated Hunter",other,478,274,4,0,8,100,95.1,98,100,100,100,100,100,100,100,100,478,26,1,0,7.1,100,100,100,100,100,100,100,100,100,100,100,,46.9,337,2026
+Utah,Deer,DB1799,"Chalk Creek — Dedicated Hunter Buck Deer, Dedicated Hunter",other,327,27,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,28.3,46,2026
+Utah,Deer,DB1800,"East Canyon — Dedicated Hunter Buck Deer, Dedicated Hunter",other,282,46,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,34,103,2026
+Utah,Deer,DB1801,"Morgan-South Rich — Dedicated Hunter Buck Deer, Dedicated Hunter",other,234,11,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,13.6,22,2026
+Utah,Deer,DB1802,"Beaver, East — Dedicated Hunter Buck Deer, Dedicated Hunter",other,325,171,3,2,0,0,90.6,100,100,100,100,100,100,100,100,100,325,8,,,0,0,0,0,0,0,0,0,0,0,0,0,,32.8,232,2026
+Utah,Deer,DB1803,"Beaver, West — Dedicated Hunter Buck Deer, Dedicated Hunter",other,94,38,3,0,95.8,100,80,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,27.8,54,2026
+Utah,Deer,DB1804,"Cedar/Stansbury — Dedicated Hunter Buck Deer, Dedicated Hunter",other,186,130,4,3,0,0,0,87.5,100,100,100,100,100,100,100,100,186,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,30.7,127,2026
+Utah,Deer,DB1805,"Oquirrh/Tintic — Dedicated Hunter Buck Deer, Dedicated Hunter",other,332,133,4,1,0,100,100,90.9,100,100,100,100,100,100,100,100,332,1,1,1,100,100,100,100,100,100,100,100,100,100,100,100,,37.2,258,2026
+Utah,Deer,DB1806,"West Desert, Swasey — Dedicated Hunter Buck Deer, Dedicated Hunter",other,60,25,1,0,88.2,100,100,100,100,100,100,100,100,100,100,100,60,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,20.6,34,2026
+Utah,Deer,DA1001,"Box Elder, West Bear River — Antlerless Deer, Archery, Muzzleloader, Shotgun",archery,30,80,3,2,0,0,65.2,100,100,100,100,100,100,100,100,100,30,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,22.7,22,2026
+Utah,Deer,DA1002,"Box Elder, West Bear River — Antlerless Deer, Archery, Muzzleloader, Shotgun",archery,30,130,3,2,0,0,5.9,100,100,100,100,100,100,100,100,100,30,2,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,17.6,17,2026
+Utah,Deer,DA1003,"Monroe/Plateau, Sevier Valley — Antlerless Deer, Archery, Muzzleloader, Shotgun",archery,15,332,7,6,0,0,0,0,0,0,44.4,100,100,100,100,100,15,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,14.3,7,2026
+Utah,Deer,DA1009,"Pine Valley, Enterprise — Antlerless Deer, Any Legal Weapon",rifle,20,1617,9,8,0,0,0,0,0,0,0,52.4,100,100,100,100,20,103,,8,0,0,0,0,0,0,0,33.3,33.3,33.3,33.3,33.3,,100,23,2026
+Utah,Deer,DA1011,"George Creek — CWMU Antlerless Deer, CWMU",other,5,67,9,8,0,0,0,0,0,0,0,75,100,100,100,100,,,,,,,,,,,,,,,,,,80,5,2026
+Utah,Deer,DA1012,"Junction Valley — CWMU Two Doe Antlerless, CWMU",other,15,649,11,10,0,0,0,0,0,0,0,0,55.6,100,100,100,,,,,,,,,,,,,,,,,,100,14,2026
+Utah,Deer,DA1013,"Mt Carmel — CWMU Antlerless Deer, CWMU",other,5,135,9,9,0,0,0,0,0,0,0,0,100,100,100,100,,,,,,,,,,,,,,,,,,75,4,2026
+Utah,Deer,DA1018,"Pine Valley, New Harmony — Antlerless Deer, Archery, Muzzleloader, Shotgun",archery,15,146,6,5,0,0,0,0,0,33.3,100,100,100,100,100,100,15,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,53.3,15,2026
+Utah,Deer,DA1027,"East Canyon, Davis-North Salt Lake — Antlerless Deer, Any Legal Weapon",rifle,30,2598,8,7,0,0,0,0,0,0,0,100,100,100,100,100,30,14,,,0,0,0,0,0,0,0,0,0,0,0,0,,70.4,27,2026
+Utah,Deer,DA1030,"Nine Mile, Price River Valley — Antlerless Deer, Archery",archery,25,55,3,2,0,0,83.3,100,100,100,100,100,100,100,100,100,25,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,14.3,14,2026
+Utah,Deer,DA1031,"Oquirrh-Stansbury, Settlement Cyn — Antlerless Deer, Archery",archery,20,396,7,6,0,0,0,0,0,0,11.8,100,100,100,100,100,20,7,,,0,0,0,0,0,0,0,0,0,0,0,0,,73.3,15,2026
+Utah,Deer,DA1033,"San Juan, Monticello — Antlerless Deer, Archery",archery,10,51,4,3,0,0,0,50,100,100,100,100,100,100,100,100,10,3,,,0,0,0,0,0,0,0,0,0,0,0,0,,80,5,2026
+Utah,Deer,DA1041,"Nine Mile, Green River Valley — Antlerless Deer, Any Legal Weapon",rifle,15,289,5,4,0,0,0,0,5.9,100,100,100,100,100,100,100,15,14,,,0,0,0,0,0,0,0,0,0,0,0,0,,60,10,2026
+Utah,Deer,DA1042,"San Juan, Monticello — Antlerless Deer, Archery",archery,5,36,5,5,0,0,0,0,0,100,100,100,100,100,100,100,5,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,4,2026
+Utah,Deer,DA1045,"Fillmore, Oak City — Antlerless Deer, Archery",archery,20,67,3,2,0,0,50,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,41.7,12,2026
+Utah,Deer,DA1046,"Nine Mile, Price River Valley — Antlerless Deer, Archery, Muzzleloader, Shotgun",archery,25,118,4,3,0,0,0,93.8,100,100,100,100,100,100,100,100,25,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,50,20,2026
+Utah,Deer,DA1047,"Vernal-Ouray Valley — Antlerless Deer, Any Legal Weapon",rifle,25,746,6,5,0,0,0,0,0,10.3,100,100,100,100,100,100,25,30,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,26.7,15,2026
+Utah,Deer,DA1048,"Fillmore City — Antlerless Deer, Archery",archery,15,48,3,2,0,0,63.6,100,100,100,100,100,100,100,100,100,15,1,7,7,100,100,100,100,100,100,100,100,100,100,100,100,,25,8,2026
+Utah,Deer,DA1049,"Vernal, Ashley Valley — Antlerless Deer, Archery",archery,35,169,3,2,0,0,44.4,100,100,100,100,100,100,100,100,100,35,5,,,0,0,0,0,0,0,0,0,0,0,0,0,,33.3,27,2026
+Utah,Deer,DA1050,"The Rose of Snowville — CWMU Antlerless Deer, CWMU",other,8,212,8,7,0,0,0,0,0,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,75,8,2026
+Utah,Deer,DA1051,"Beaver City — Antlerless Deer, Archery",archery,10,59,6,6,0,0,0,0,0,0,100,100,100,100,100,100,10,5,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026

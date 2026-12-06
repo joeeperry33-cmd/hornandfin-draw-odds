@@ -1,0 +1,17 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Utah,Bison,BI6500,"Antelope Island — Antelope Island Bison, Any Legal Weapon",rifle,2,3339,32,15,0,0,0,0,0,0,0,0,0,0,1.9,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Bison,BI6503,"Henry Mtns — Bison (Hunter's Choice), Any Legal Weapon",rifle,3,4269,,26,0,0,0,0,0,0,0,0,0,0,0,0,2,3023,,13,0,0,0,0,0,0,0,0,0,0,0,0,,93.3,15,2026
+Utah,Bison,BI6504,"Henry Mtns — Bison (Hunter's Choice), Any Legal Weapon",rifle,5,2329,,3,0,0,0,0.6,0,0,0,0,0,0,0,0,2,2007,29,5,0,0,0,0,0,0.7,0,0,0,0,0,0,,100,13,2026
+Utah,Bison,BI6505,"Henry Mtns — Bison (Cow Only), Any Legal Weapon",rifle,8,396,22,6,0,0,0,0,0,0,2.6,6.7,0,0,0,0,2,326,26,13,0,0,0,0,0,0,0,0,0,0,0,0,,78.6,28,2026
+Utah,Bison,BI6506,"Henry Mtns — Bison (Cow Only), Any Legal Weapon",rifle,11,175,18,0,3.6,0,4.2,0,6.7,0,0,0,33.3,0,0,100,,,,,,,,,,,,,,,,,,93.1,29,2026
+Utah,Bison,BI6509,"Henry Mtns — Bison (Hunter's Choice), Archery",archery,5,427,21,4,0,0,0,0,3.3,0,3,0,0,0,0,25,,,,,,,,,,,,,,,,,,66.7,3,2026
+Utah,Bison,BI6516,"Henry Mtns — Bison (Hunter's Choice), Any Legal Weapon",rifle,6,1496,29,3,0,0,0,0.9,0,0,0,0,0,2.9,0,0,,,,,,,,,,,,,,,,,,100,13,2026
+Utah,Bison,BI6528,"Book Cliffs, Little Creek/South — Bison (Hunter's Choice), Archery",archery,6,126,23,11,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Bison,BI6529,"Book Cliffs, Little Creek/South — Bison (Cow Only), Any Legal Weapon",rifle,8,110,17,3,0,0,0,6.3,9.1,0,0,0,0,25,0,100,,,,,,,,,,,,,,,,,,80,5,2026
+Utah,Bison,BI6531,"Book Cliffs, Little Creek/South — Bison (Hunter's Choice), Any Legal Weapon",rifle,9,405,27,3,0,0,0,2.8,0,0,0,0,0,0,12.5,0,,,,,,,,,,,,,,,,,,85.7,7,2026
+Utah,Bison,BI6532,"Book Cliffs, Bitter Creek — Bison (Hunter's Choice), Archery",archery,6,226,25,5,0,0,0,0,0,8.3,0,6.3,0,0,0,0,,,,,,,,,,,,,,,,,,100,3,2026
+Utah,Bison,BI6534,"Book Cliffs, Bitter Creek — Bison (Hunter's Choice), Any Legal Weapon",rifle,10,917,28,0,0.6,1.2,0,0,0,0,0,1.6,0,0,0,0,,,,,,,,,,,,,,,,,,100,4,2026
+Utah,Bison,BI6535,"Book Cliffs, Bitter Creek — Bison (Hunter's Choice), Any Legal Weapon",rifle,8,810,27,3,0,0,0,1.8,0,0,0,0,0,5.6,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Bison,BI6536,"Book Cliffs, Bitter Creek — Bison (Cow Only), Any Legal Weapon",rifle,14,209,23,5,0,0,0,0,0,5.3,0,0,11.1,20,100,75,,,,,,,,,,,,,,,,,,66.7,3,2026
+Utah,Bison,BI6537,"Book Cliffs, Little Creek/South — Bison (Hunter's Choice), Any Legal Weapon",rifle,8,444,27,9,0,0,0,0,0,0,0,0,15.4,0,0,0,7,2347,28,5,0,0,0,0,0,0.8,0,0,0,0,0,0,,90.9,11,2026
+Utah,Bison,BI6539,"Henry Mtns — Bison (Cow Only), Any Legal Weapon",rifle,11,200,16,4,0,0,0,0,4.5,11.1,5,0,0,0,50,100,,,,,,,,,,,,,,,,,,,,2026

@@ -1,0 +1,91 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Utah,Black bear,BR7000,"Beaver — Bear Spring, Any Legal Weapon",rifle,9,141,10,1,0,3,0,0,0,7.1,0,25,100,100,100,100,1,20,,0,14.3,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Utah,Black bear,BR7001,"Book Cliffs, Bitter Creek/South — Bear Spring, Any Legal Weapon",rifle,49,177,6,0,7.3,18.6,16.7,46.2,18.2,50,100,100,100,100,100,100,5,29,14,6,0,0,0,0,0,0,33.3,33.3,33.3,33.3,100,100,,,,2026
+Utah,Black bear,BR7003,"Manti, North — Bear Spring, Any Legal Weapon",rifle,17,94,7,2,0,0,22.2,16.7,0,0,33.3,100,100,100,100,100,2,6,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7004,"Manti, South/San Rafael, North — Bear Spring, Any Legal Weapon",rifle,18,157,10,1,0,8.3,5.6,7.1,0,0,8.3,33.3,100,100,100,100,2,8,7,2,0,0,50,0,0,0,0,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7005,"Nebo — Bear Spring, Any Legal Weapon",rifle,7,97,10,1,0,4.3,0,10,11.1,0,0,0,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7007,"Fillmore, Pahvant — Bear Spring, Any Legal Weapon",rifle,1,11,,3,0,0,0,50,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7009,"Mt Dutton — Bear Spring, Any Legal Weapon",rifle,4,19,8,1,0,16.7,50,50,50,50,50,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7010,"Panguitch Lake/Zion — Bear Spring, Any Legal Weapon",rifle,9,57,7,1,0,9.5,20,0,0,33.3,33.3,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7011,"Paunsaugunt — Bear Spring, Any Legal Weapon",rifle,4,26,8,2,0,0,50,0,0,25,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7012,"Boulder/Kaiparowits — Bear Spring, Any Legal Weapon",rifle,20,57,5,1,0,30,41.7,22.2,50,100,100,100,100,100,100,100,2,13,8,3,0,0,0,50,0,0,0,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7013,"Fishlake/Thousand Lakes — Bear Spring, Any Legal Weapon",rifle,7,66,8,1,0,15.4,0,0,0,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7014,"San Juan — Bear Spring, Any Legal Weapon",rifle,35,246,11,0,1.5,5.3,9.4,3.6,25,15.4,11.8,22.2,57.1,100,100,100,3,28,13,6,0,0,0,0,0,0,100,0,50,50,100,100,,,,2026
+Utah,Black bear,BR7015,"Diamond Mtn/Vernal/Bonanza — Bear Spring, Any Legal Weapon",rifle,7,40,11,1,0,22.2,12.5,0,0,60,60,60,60,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7016,"Wasatch Mtns, West-Central — Bear Spring, Any Legal Weapon",rifle,36,201,7,0,4.3,6.3,12.5,20,0,33.3,66.7,100,100,100,100,100,4,5,1,0,50,100,100,100,100,100,100,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7017,"Cache/Ogden — Bear Spring, Any Legal Weapon",rifle,2,40,9,2,0,0,16.7,0,0,0,0,0,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7018,"Kamas/North Slope, Summit — Bear Spring, Any Legal Weapon",rifle,5,36,4,0,5,0,25,25,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7020,"Monroe — Bear Spring, Any Legal Weapon",rifle,1,7,4,4,0,0,0,0,100,100,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7021,"Dolores Triangle — Bear Spring, Any Legal Weapon",rifle,2,5,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7022,"La Sal Mtns — Bear Spring, Any Legal Weapon",rifle,40,335,11,0,1.3,2,4.8,11.4,6.3,21.4,5.3,0,80,100,100,100,3,35,10,0,9.1,0,0,0,0,0,0,0,100,100,100,100,,,,2026
+Utah,Black bear,BR7100,"Beaver — Bear Summer, Any Legal Weapon",rifle,9,254,18,0,1.9,0,0,0,0,0,0,28.6,0,50,50,100,1,9,,10,0,0,0,0,0,0,0,0,50,50,50,50,,,,2026
+Utah,Black bear,BR7101,"Book Cliffs, Bitter Creek/South — Bear Summer, Any Legal Weapon",rifle,14,155,9,0,2.4,4.3,0,0,7.7,0,11.1,14.3,100,100,100,100,1,5,1,1,0,100,0,0,0,0,0,0,0,0,0,0,,,,2026
+Utah,Black bear,BR7102,"Book Cliffs, Little Creek Roadless — Bear Summer, Any Legal Weapon",rifle,5,32,11,5,0,0,0,0,0,20,0,66.7,66.7,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7104,"Manti, North — Bear Summer, Any Legal Weapon",rifle,17,236,12,1,0,2.9,7.4,0,10,7.1,0,10,0,100,100,100,1,4,8,8,0,0,0,0,0,0,0,100,0,0,0,0,,,,2026
+Utah,Black bear,BR7105,"Manti, South/San Rafael, North — Bear Summer, Any Legal Weapon",rifle,18,311,13,2,0,0,7.5,9.4,3.6,4.8,0,0,0,0,100,100,2,6,8,4,0,0,0,0,50,50,50,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7106,"Nebo — Bear Summer, Any Legal Weapon",rifle,8,378,17,1,0,3.5,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7109,"Mt Dutton — Bear Summer, Any Legal Weapon",rifle,3,39,9,3,0,0,0,33.3,0,0,0,0,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7110,"Nine Mile — Bear Summer, Any Legal Weapon",rifle,18,128,7,1,0,11.5,0,0,21.4,27.3,0,100,100,100,100,100,2,4,5,0,50,50,0,0,0,100,100,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7111,"North Slope, Three Corners/West Daggett — Bear Summer, Any Legal Weapon",rifle,1,48,,5,0,0,0,0,0,25,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7112,"Panguitch Lake/Zion — Bear Summer, Any Legal Weapon",rifle,5,96,10,6,0,0,0,0,0,0,16.7,28.6,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7113,"Paunsaugunt — Bear Summer, Any Legal Weapon",rifle,3,27,11,3,0,0,0,33.3,0,0,0,0,0,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7114,"Boulder/Kaiparowits — Bear Summer, Any Legal Weapon",rifle,13,118,8,0,2.9,0,0,10,11.1,7.1,16.7,100,100,100,100,100,1,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7115,"Fishlake/Thousand Lakes — Bear Summer, Any Legal Weapon",rifle,7,149,11,1,0,3.8,0,8.3,5.6,0,0,0,0,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7116,"San Juan — Bear Summer, Any Legal Weapon",rifle,22,254,11,0,2.2,2,5.1,4.3,0,10,7.1,11.1,71.4,100,100,100,2,16,15,7,0,0,0,0,0,0,0,0,0,0,100,100,,,,2026
+Utah,Black bear,BR7117,"Diamond Mtn/Vernal/Bonanza — Bear Summer, Any Legal Weapon",rifle,5,122,13,3,0,0,0,5.9,11.1,0,0,0,0,66.7,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7118,"Yellowstone — Bear Summer, Any Legal Weapon",rifle,5,92,,7,0,0,0,0,0,0,0,0,16.7,75,75,75,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7119,"Wasatch Mtns, Avintaquin/Currant Creek — Bear Summer, Any Legal Weapon",rifle,5,258,14,1,0,2.5,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7120,"Wasatch Mtns, West-Central — Bear Summer, Any Legal Weapon",rifle,22,604,15,2,0,0,1.5,1.4,0,8.8,5.3,10.5,4.5,0,100,100,1,10,7,7,0,0,0,0,0,0,0,100,0,0,0,0,,,,2026
+Utah,Black bear,BR7121,"Cache/Ogden — Bear Summer, Any Legal Weapon",rifle,4,63,12,2,0,0,10,0,0,0,0,0,50,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7122,"Chalk Creek/East Canyon/Morgan-South Rich — Bear Summer, Any Legal Weapon",rifle,7,92,12,4,0,0,0,0,12.5,0,33.3,0,0,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7123,"Kamas/North Slope, Summit — Bear Summer, Any Legal Weapon",rifle,6,124,13,2,0,0,7.7,0,0,0,25,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7124,"Fillmore, Pahvant — Bear Summer, Any Legal Weapon",rifle,2,36,13,4,0,0,0,0,33.3,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7125,"Monroe — Bear Summer, Any Legal Weapon",rifle,1,22,,4,0,0,0,0,50,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7126,"Dolores Triangle — Bear Summer, Any Legal Weapon",rifle,6,1,1,1,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7127,"La Sal Mtns — Bear Summer, Any Legal Weapon",rifle,25,228,9,1,0,8.3,6.7,0,3.8,7.1,16.7,10,100,100,100,100,2,22,,8,0,0,0,0,0,0,0,50,50,50,50,50,,,,2026
+Utah,Black bear,BR7200,"Beaver — Bear Fall, Any Legal Weapon",rifle,9,69,10,2,0,0,14.3,16.7,0,25,25,0,100,100,100,100,1,4,,0,25,25,25,25,25,25,25,25,25,25,25,25,,,,2026
+Utah,Black bear,BR7201,"Book Cliffs, Bitter Creek/South — Bear Fall, Any Legal Weapon",rifle,18,92,8,1,0,4.3,20,20,12.5,40,0,100,100,100,100,100,2,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7203,"Manti, North — Bear Fall, Any Legal Weapon",rifle,10,64,9,1,0,14.3,28.6,0,0,0,33.3,50,100,100,100,100,1,2,,3,50,50,50,50,50,50,50,50,50,50,50,50,,,,2026
+Utah,Black bear,BR7204,"Manti, South/San Rafael, North — Bear Fall, Any Legal Weapon",rifle,18,126,12,1,0,13.3,8.3,18.2,0,0,0,0,0,100,100,100,2,7,10,0,25,0,0,0,0,0,0,0,100,100,100,100,,,,2026
+Utah,Black bear,BR7205,"Nebo — Bear Fall, Any Legal Weapon",rifle,5,44,9,2,0,0,50,0,0,0,0,0,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7207,"Fillmore, Pahvant — Bear Fall, Any Legal Weapon",rifle,1,4,,3,0,0,0,50,50,50,50,50,50,50,50,50,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7210,"Mt Dutton — Bear Fall, Any Legal Weapon",rifle,3,3,1,1,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7211,"Nine Mile — Bear Fall, Any Legal Weapon",rifle,26,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7212,"North Slope, Three Corners/West Daggett — Bear Fall, Any Legal Weapon",rifle,2,6,5,3,0,0,0,50,50,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7213,"Panguitch Lake/Zion — Bear Fall, Any Legal Weapon",rifle,9,19,4,1,0,33.3,100,60,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7214,"Paunsaugunt — Bear Fall, Any Legal Weapon",rifle,4,12,5,0,33.3,0,33.3,0,0,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7215,"Boulder/Kaiparowits — Bear Fall, Any Legal Weapon",rifle,9,23,3,0,14.3,14.3,0,100,100,50,50,100,100,100,100,100,1,2,0,0,100,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Utah,Black bear,BR7216,"Fishlake/Thousand Lakes — Bear Fall, Any Legal Weapon",rifle,5,35,12,4,0,0,0,0,20,0,0,0,50,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7217,"San Juan — Bear Fall, Any Legal Weapon",rifle,6,103,14,7,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7218,"Diamond Mtn/Vernal/Bonanza — Bear Fall, Any Legal Weapon",rifle,7,33,7,3,0,0,0,25,0,16.7,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7219,"Yellowstone — Bear Fall, Any Legal Weapon",rifle,4,12,1,0,14.3,100,0,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7220,"Wasatch Mtns, Avintaquin/Currant Creek — Bear Fall, Any Legal Weapon",rifle,9,32,5,2,0,0,50,0,66.7,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7221,"Wasatch Mtns, West-Central — Bear Fall, Any Legal Weapon",rifle,18,78,10,1,0,16.7,0,12.5,0,14.3,22.2,50,100,100,100,100,2,4,1,1,0,100,100,100,0,0,0,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7224,"Book Cliffs, Little Creek Roadless — Bear Spring, Any Legal Weapon",rifle,14,49,5,0,10,14.3,37.5,16.7,0,100,100,100,100,100,100,100,1,4,,1,33.3,33.3,33.3,33.3,33.3,33.3,33.3,33.3,33.3,0,0,0,,,,2026
+Utah,Black bear,BR7225,"Book Cliffs, Little Creek Roadless — Bear Spot And Stalk",other,5,45,7,0,8.3,0,0,12.5,0,0,33.3,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7228,"Cache/Ogden — Bear Fall, Any Legal Weapon",rifle,1,17,13,13,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7229,"Kamas/North Slope, Summit — Bear Fall, Any Legal Weapon",rifle,4,9,4,1,0,50,50,50,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7238,"Dolores Triangle — Bear Fall, Any Legal Weapon",rifle,2,1,2,2,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7239,"La Sal Mtns — Bear Fall, Any Legal Weapon",rifle,6,152,16,5,0,0,0,0,0,9.1,0,14.3,16.7,0,40,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7300,"Book Cliffs, Bitter Creek/South — Bear Multi-season, Any Legal Weapon",rifle,9,139,18,3,0,0,0,6.3,0,50,0,0,0,25,0,100,1,8,,1,0,50,50,50,0,0,0,0,0,0,0,0,,,,2026
+Utah,Black bear,BR7301,"Book Cliffs, Little Creek Roadless — Bear Multi-season, Any Legal Weapon",rifle,5,40,,5,0,0,0,0,0,50,0,0,0,0,0,75,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7303,"Manti, North — Bear Multi-season, Any Legal Weapon",rifle,13,197,15,0,2.6,0,0,0,0,0,12.5,11.1,0,0,100,100,1,3,1,1,0,100,100,0,0,0,0,0,0,0,0,0,,,,2026
+Utah,Black bear,BR7304,"Manti, South/San Rafael, North — Bear Multi-season, Any Legal Weapon",rifle,18,252,18,1,0,2.8,5.6,7.1,0,5.3,0,0,16.7,9.1,0,100,2,4,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7305,"Nebo — Bear Multi-season, Any Legal Weapon",rifle,5,202,20,3,0,0,0,9.1,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7308,"North Slope, Three Corners/West Daggett — Bear Multi-season, Any Legal Weapon",rifle,1,17,,8,0,0,0,0,0,0,0,50,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7309,"Panguitch Lake/Zion — Bear Multi-season, Any Legal Weapon",rifle,4,67,14,7,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7310,"Boulder/Kaiparowits — Bear Multi-season, Any Legal Weapon",rifle,10,66,14,4,0,0,0,0,40,40,0,50,0,66.7,100,100,1,12,,2,0,0,50,0,0,0,0,0,0,0,0,0,,,,2026
+Utah,Black bear,BR7311,"Fishlake/Thousand Lakes — Bear Multi-season, Any Legal Weapon",rifle,3,84,,6,0,0,0,0,0,0,14.3,0,0,0,0,66.7,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7312,"San Juan — Bear Multi-season, Any Legal Weapon",rifle,11,226,19,4,0,0,0,0,12.5,7.1,0,0,11.1,0,0,100,1,32,,1,0,50,0,0,0,0,0,0,0,0,0,0,,,,2026
+Utah,Black bear,BR7313,"Diamond Mtn/Vernal/Bonanza — Bear Multi-season, Any Legal Weapon",rifle,5,83,14,3,0,0,0,16.7,20,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7314,"Yellowstone — Bear Multi-season, Any Legal Weapon",rifle,3,44,13,8,0,0,0,0,0,0,0,16.7,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7315,"Wasatch Mtns, Avintaquin/Currant Creek — Bear Multi-season, Any Legal Weapon",rifle,3,98,,7,0,0,0,0,0,0,0,0,0,0,66.7,66.7,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7316,"Wasatch Mtns, West-Central — Bear Multi-season, Any Legal Weapon",rifle,14,243,17,0,3.1,3.1,0,6.7,0,0,0,0,0,20,15.4,100,1,11,,9,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Utah,Black bear,BR7317,"Nine Mile — Bear Multi-season, Any Legal Weapon",rifle,9,51,9,1,0,11.1,50,0,25,0,0,25,100,100,100,100,1,2,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,,,2026
+Utah,Black bear,BR7318,"Beaver — Bear Multi-season, Any Legal Weapon",rifle,1,152,,7,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7320,"Cache/Ogden — Bear Multi-season, Any Legal Weapon",rifle,4,85,18,3,0,0,0,25,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7321,"Kamas/North Slope, Summit — Bear Multi-season, Any Legal Weapon",rifle,5,60,14,4,0,0,0,0,20,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7322,"Mt Dutton — Bear Multi-season, Any Legal Weapon",rifle,1,7,6,6,0,0,0,0,0,0,100,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7323,"Paunsaugunt — Bear Multi-season, Any Legal Weapon",rifle,1,14,6,6,0,0,0,0,0,0,100,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7325,"Chalk Creek/East Canyon/Morgan-South Rich — Bear Multi-season, Any Legal Weapon",rifle,1,28,14,14,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Utah,Black bear,BR7326,"La Sal Mtns — Bear Multi-season, Any Legal Weapon",rifle,13,292,19,0,1.9,0,0,7.1,0,0,0,0,8.3,16.7,0,100,1,36,,10,0,0,0,0,0,0,0,0,50,0,0,0,,,,2026

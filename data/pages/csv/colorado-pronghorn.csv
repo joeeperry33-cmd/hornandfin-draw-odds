@@ -1,0 +1,293 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Colorado,Pronghorn,A-E-006-W1-R,"GMU 6, Either-sex, Rifle (season code W1)",rifle,2,141,30,30,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-E-030-O1-A,"GMU 30, Either-sex, Archery",archery,10,79,7,7,0,0,0,0,0,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-E-104-W1-R,"GMU 104, Either-sex, Rifle (season code W1)",rifle,3,381,28,27,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-E-211-W1-R,"GMU 211, Either-sex, Rifle (season code W1)",rifle,1,34,,24,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-F-001-O1-M,"GMU 1, Antlerless (female), Muzzleloader",muzzle,9,12,3,1,0,50,50,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,66.7,3,2026
+Colorado,Pronghorn,A-F-006-O1-A,"GMU 6, Antlerless (female), Archery",archery,29,13,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,11.5,26,2026
+Colorado,Pronghorn,A-F-006-O1-M,"GMU 6, Antlerless (female), Muzzleloader",muzzle,67,91,1,0,26.5,100,100,100,100,100,100,100,100,100,100,100,1,2,,0,50,50,50,50,50,50,50,50,50,50,50,50,,57.4,68,2026
+Colorado,Pronghorn,A-F-006-O1-R,"GMU 6, Antlerless (female), 1st Rifle",rifle,24,95,8,3,0,0,0,13,87.5,88.9,88.9,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,23,2026
+Colorado,Pronghorn,A-F-006-O2-R,"GMU 6, Antlerless (female), 2nd Rifle",rifle,61,340,4,3,0,0,0,7.5,100,100,100,100,100,100,100,100,3,13,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,,,2026
+Colorado,Pronghorn,A-F-006-W1-R,"GMU 6, Antlerless (female), Rifle (season code W1)",rifle,7,58,7,7,0,0,0,0,0,0,0,100,100,100,100,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-F-007-O1-M,"GMU 7, Antlerless (female), Muzzleloader",muzzle,10,7,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,66.7,3,2026
+Colorado,Pronghorn,A-F-007-O1-R,"GMU 7, Antlerless (female), 1st Rifle",rifle,9,12,2,1,0,75,100,100,100,100,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,60,5,2026
+Colorado,Pronghorn,A-F-007-P1-R,"GMU 7, Antlerless (female), Private Land Only Rifle (P1)",rifle,9,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,12,2026
+Colorado,Pronghorn,A-F-008-O1-R,"GMU 8, Antlerless (female), 1st Rifle",rifle,9,14,1,0,41.7,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,4,2026
+Colorado,Pronghorn,A-F-008-P1-R,"GMU 8, Antlerless (female), Private Land Only Rifle (P1)",rifle,19,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,44.4,9,2026
+Colorado,Pronghorn,A-F-009-L1-R,"GMU 9, Antlerless (female), Late Rifle",rifle,88,117,1,0,26.6,100,100,100,100,100,100,100,100,100,100,100,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,33.3,51,2026
+Colorado,Pronghorn,A-F-009-O1-M,"GMU 9, Antlerless (female), Muzzleloader",muzzle,8,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,0,2026
+Colorado,Pronghorn,A-F-009-P1-R,"GMU 9, Antlerless (female), Private Land Only Rifle (P1)",rifle,29,31,1,0,58.3,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,63.9,36,2026
+Colorado,Pronghorn,A-F-011-O1-A,"GMU 11, Antlerless (female), Archery",archery,5,12,,2,0,0,83.3,83.3,83.3,83.3,83.3,83.3,83.3,83.3,83.3,83.3,,,,,,,,,,,,,,,,,,0,5,2026
+Colorado,Pronghorn,A-F-011-O1-M,"GMU 11, Antlerless (female), Muzzleloader",muzzle,5,12,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,4,2026
+Colorado,Pronghorn,A-F-011-O1-R,"GMU 11, Antlerless (female), 1st Rifle",rifle,8,83,8,6,0,0,0,0,0,0,16.7,100,100,100,100,100,,,,,,,,,,,,,,,,,,88.9,9,2026
+Colorado,Pronghorn,A-F-011-W2-R,"GMU 11, Antlerless (female), Rifle (season code W2)",rifle,1,22,,6,0,0,0,0,0,0,50,50,50,50,50,50,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-F-012-O1-M,"GMU 12, Antlerless (female), Muzzleloader",muzzle,5,4,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,60,5,2026
+Colorado,Pronghorn,A-F-012-O1-R,"GMU 12, Antlerless (female), 1st Rifle",rifle,8,22,5,4,0,0,0,0,80,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,50,10,2026
+Colorado,Pronghorn,A-F-012-P5-R,"GMU 12, Antlerless (female), Private Land Only Rifle (P5)",rifle,8,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,8,2026
+Colorado,Pronghorn,A-F-015-O1-R,"GMU 15, Antlerless (female), 1st Rifle",rifle,13,16,1,0,37.5,100,100,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,80,15,2026
+Colorado,Pronghorn,A-F-015-P5-R,"GMU 15, Antlerless (female), Private Land Only Rifle (P5)",rifle,13,7,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-F-016-O1-R,"GMU 16, Antlerless (female), 1st Rifle",rifle,28,93,4,3,0,0,0,59.1,100,100,100,100,100,100,100,100,1,2,3,3,0,0,0,100,100,100,100,100,100,100,100,100,,87.5,32,2026
+Colorado,Pronghorn,A-F-018-O1-A,"GMU 18, Antlerless (female), Archery",archery,24,3,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,32,2026
+Colorado,Pronghorn,A-F-018-O1-M,"GMU 18, Antlerless (female), Muzzleloader",muzzle,46,8,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,15,40,2026
+Colorado,Pronghorn,A-F-018-O1-R,"GMU 18, Antlerless (female), 1st Rifle",rifle,84,159,2,1,0,94.3,100,100,100,100,100,100,100,100,100,100,1,2,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,23.1,108,2026
+Colorado,Pronghorn,A-F-018-P5-R,"GMU 18, Antlerless (female), Private Land Only Rifle (P5)",rifle,31,9,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,57.1,35,2026
+Colorado,Pronghorn,A-F-048-O1-A,"GMU 48, Antlerless (female), Archery",archery,34,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,26,2026
+Colorado,Pronghorn,A-F-048-O1-M,"GMU 48, Antlerless (female), Muzzleloader",muzzle,19,8,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,30,10,2026
+Colorado,Pronghorn,A-F-048-O1-R,"GMU 48, Antlerless (female), 1st Rifle",rifle,19,41,3,2,0,0,85.7,100,100,100,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,33.3,6,2026
+Colorado,Pronghorn,A-F-049-O1-A,"GMU 49, Antlerless (female), Archery",archery,24,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,23,2026
+Colorado,Pronghorn,A-F-049-O1-M,"GMU 49, Antlerless (female), Muzzleloader",muzzle,8,17,2,1,0,33.3,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,55.6,9,2026
+Colorado,Pronghorn,A-F-049-O1-R,"GMU 49, Antlerless (female), 1st Rifle",rifle,8,102,8,7,0,0,0,0,0,0,0,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,77.8,9,2026
+Colorado,Pronghorn,A-F-057-O1-A,"GMU 57, Antlerless (female), Archery",archery,24,3,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,19,2026
+Colorado,Pronghorn,A-F-057-O1-M,"GMU 57, Antlerless (female), Muzzleloader",muzzle,8,12,1,0,33.3,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,25,8,2026
+Colorado,Pronghorn,A-F-057-O1-R,"GMU 57, Antlerless (female), 1st Rifle",rifle,16,137,7,5,0,0,0,0,0,58.8,50,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,65.5,29,2026
+Colorado,Pronghorn,A-F-059-O1-R,"GMU 59, Antlerless (female), 1st Rifle",rifle,9,14,2,1,0,33.3,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,0,2026
+Colorado,Pronghorn,A-F-069-O1-M,"GMU 69, Antlerless (female), Muzzleloader",muzzle,47,11,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,20,45,2026
+Colorado,Pronghorn,A-F-069-O1-R,"GMU 69, Antlerless (female), 1st Rifle",rifle,155,94,2,0,98.7,81.8,100,100,100,100,100,100,100,100,100,100,2,1,1,1,100,100,100,100,100,100,100,100,100,100,100,100,,33.9,183,2026
+Colorado,Pronghorn,A-F-069-P1-R,"GMU 69, Antlerless (female), Private Land Only Rifle (P1)",rifle,162,40,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,58.6,87,2026
+Colorado,Pronghorn,A-F-069-P2-R,"GMU 69, Antlerless (female), Private Land Only Rifle (P2)",rifle,104,28,0,0,100,100,100,100,100,100,100,100,100,100,100,100,3,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,60,70,2026
+Colorado,Pronghorn,A-F-079-P5-R,"GMU 79, Antlerless (female), Private Land Only Rifle (P5)",rifle,16,12,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,31.3,16,2026
+Colorado,Pronghorn,A-F-082-O1-A,"GMU 82, Antlerless (female), Archery",archery,6,5,3,0,75,75,75,100,100,100,100,100,100,100,100,100,2,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,60,5,2026
+Colorado,Pronghorn,A-F-082-O1-R,"GMU 82, Antlerless (female), 1st Rifle",rifle,8,58,6,6,0,0,0,0,0,0,100,100,0,0,0,0,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,62.5,8,2026
+Colorado,Pronghorn,A-F-082-P5-R,"GMU 82, Antlerless (female), Private Land Only Rifle (P5)",rifle,7,11,1,0,16.7,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,5,2026
+Colorado,Pronghorn,A-F-087-O1-A,"GMU 87, Antlerless (female), Archery",archery,16,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,58.3,12,2026
+Colorado,Pronghorn,A-F-087-O1-M,"GMU 87, Antlerless (female), Muzzleloader",muzzle,37,43,1,0,51.5,100,100,100,100,100,100,100,100,100,100,100,1,2,,0,50,50,50,50,50,50,50,50,50,50,50,50,,37.2,43,2026
+Colorado,Pronghorn,A-F-087-O1-R,"GMU 87, Antlerless (female), 1st Rifle",rifle,42,293,,4,0,0,0,0,42.2,81.3,33.3,33.3,33.3,33.3,33.3,33.3,0,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,62.8,43,2026
+Colorado,Pronghorn,A-F-087-P1-R,"GMU 87, Antlerless (female), Private Land Only Rifle (P1)",rifle,23,37,2,1,0,73.3,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,78.1,32,2026
+Colorado,Pronghorn,A-F-087-P5-R,"GMU 87, Antlerless (female), Private Land Only Rifle (P5)",rifle,67,140,4,1,0,63.2,93.3,93.3,100,100,100,100,100,100,100,100,1,3,,1,0,50,50,50,50,50,50,50,50,50,50,50,,60,80,2026
+Colorado,Pronghorn,A-F-088-O1-A,"GMU 88, Antlerless (female), Archery",archery,19,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,11,2026
+Colorado,Pronghorn,A-F-088-O1-R,"GMU 88, Antlerless (female), 1st Rifle",rifle,20,100,7,4,0,0,0,0,93.3,33.3,33.3,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,66.7,27,2026
+Colorado,Pronghorn,A-F-088-P1-R,"GMU 88, Antlerless (female), Private Land Only Rifle (P1)",rifle,20,21,1,0,60,100,100,100,100,100,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,75,28,2026
+Colorado,Pronghorn,A-F-088-P5-R,"GMU 88, Antlerless (female), Private Land Only Rifle (P5)",rifle,30,50,1,1,0,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,41.9,31,2026
+Colorado,Pronghorn,A-F-089-O1-R,"GMU 89, Antlerless (female), 1st Rifle",rifle,15,58,4,2,0,0,21.1,85.7,100,100,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,84,25,2026
+Colorado,Pronghorn,A-F-089-P5-R,"GMU 89, Antlerless (female), Private Land Only Rifle (P5)",rifle,8,30,3,2,0,0,37.5,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,72.7,11,2026
+Colorado,Pronghorn,A-F-090-O1-R,"GMU 90, Antlerless (female), 1st Rifle",rifle,7,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,55.6,9,2026
+Colorado,Pronghorn,A-F-095-O1-R,"GMU 95, Antlerless (female), 1st Rifle",rifle,12,30,3,2,0,0,71.4,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,42.9,14,2026
+Colorado,Pronghorn,A-F-095-P5-R,"GMU 95, Antlerless (female), Private Land Only Rifle (P5)",rifle,8,27,5,3,0,0,0,57.1,57.1,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,80,10,2026
+Colorado,Pronghorn,A-F-097-L1-R,"GMU 97, Antlerless (female), Late Rifle",rifle,15,18,1,0,50,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,50,14,2026
+Colorado,Pronghorn,A-F-099-O1-M,"GMU 99, Antlerless (female), Muzzleloader",muzzle,8,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,66.7,6,2026
+Colorado,Pronghorn,A-F-099-O1-R,"GMU 99, Antlerless (female), 1st Rifle",rifle,8,41,3,2,0,0,83.3,100,100,100,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,50,30,2026
+Colorado,Pronghorn,A-F-100-O1-R,"GMU 100, Antlerless (female), 1st Rifle",rifle,8,17,2,1,0,75,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,40,15,2026
+Colorado,Pronghorn,A-F-101-O1-R,"GMU 101, Antlerless (female), 1st Rifle",rifle,7,9,1,0,40,100,100,100,100,100,100,100,100,100,100,100,1,1,3,3,0,0,0,100,100,100,100,100,100,100,100,100,,22.2,9,2026
+Colorado,Pronghorn,A-F-102-O1-R,"GMU 102, Antlerless (female), 1st Rifle",rifle,8,8,2,0,50,50,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,57.1,7,2026
+Colorado,Pronghorn,A-F-104-O1-M,"GMU 104, Antlerless (female), Muzzleloader",muzzle,43,3,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,31.5,89,2026
+Colorado,Pronghorn,A-F-104-O1-R,"GMU 104, Antlerless (female), 1st Rifle",rifle,75,55,2,0,100,80,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,43,121,2026
+Colorado,Pronghorn,A-F-104-W1-R,"GMU 104, Antlerless (female), Rifle (season code W1)",rifle,13,71,8,7,0,0,0,0,0,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-F-105-L1-R,"GMU 105, Antlerless (female), Late Rifle",rifle,79,116,1,0,37.9,100,100,100,100,100,100,100,100,100,100,100,4,7,,0,57.1,57.1,57.1,57.1,57.1,57.1,57.1,57.1,57.1,57.1,57.1,57.1,,53.5,101,2026
+Colorado,Pronghorn,A-F-105-O1-R,"GMU 105, Antlerless (female), 1st Rifle",rifle,222,137,2,0,100,92.3,100,100,100,100,100,100,100,100,100,100,3,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,66.9,329,2026
+Colorado,Pronghorn,A-F-106-O1-M,"GMU 106, Antlerless (female), Muzzleloader",muzzle,9,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,25,20,2026
+Colorado,Pronghorn,A-F-106-O1-R,"GMU 106, Antlerless (female), 1st Rifle",rifle,56,20,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,34.4,125,2026
+Colorado,Pronghorn,A-F-107-O1-R,"GMU 107, Antlerless (female), 1st Rifle",rifle,136,52,0,0,100,100,100,100,100,100,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,37.2,121,2026
+Colorado,Pronghorn,A-F-109-O1-R,"GMU 109, Antlerless (female), 1st Rifle",rifle,22,3,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,27.3,22,2026
+Colorado,Pronghorn,A-F-110-L1-R,"GMU 110, Antlerless (female), Late Rifle",rifle,203,103,0,0,100,100,100,100,100,100,100,100,100,100,100,100,1,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,30.9,139,2026
+Colorado,Pronghorn,A-F-110-O1-M,"GMU 110, Antlerless (female), Muzzleloader",muzzle,44,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,2,1,1,1,100,100,100,100,100,100,100,100,100,100,100,100,,31,229,2026
+Colorado,Pronghorn,A-F-110-O1-R,"GMU 110, Antlerless (female), 1st Rifle",rifle,154,50,2,0,100,90,100,100,100,100,100,100,100,100,100,100,5,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,39.1,128,2026
+Colorado,Pronghorn,A-F-111-L1-R,"GMU 111, Antlerless (female), Late Rifle",rifle,144,63,0,0,100,100,100,100,100,100,100,100,100,100,100,100,1,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,47.1,121,2026
+Colorado,Pronghorn,A-F-111-O1-R,"GMU 111, Antlerless (female), 1st Rifle",rifle,130,93,0,0,100,100,100,100,100,100,100,100,100,100,100,100,2,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,61.7,128,2026
+Colorado,Pronghorn,A-F-112-L1-R,"GMU 112, Antlerless (female), Late Rifle",rifle,59,18,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,15.6,256,2026
+Colorado,Pronghorn,A-F-112-O1-R,"GMU 112, Antlerless (female), 1st Rifle",rifle,205,31,1,0,92.6,100,100,100,100,100,100,100,100,100,100,100,8,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,30.7,508,2026
+Colorado,Pronghorn,A-F-116-L1-R,"GMU 116, Antlerless (female), Late Rifle",rifle,141,49,0,0,100,100,100,100,100,100,100,100,100,100,100,100,4,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,34.5,113,2026
+Colorado,Pronghorn,A-F-116-O1-R,"GMU 116, Antlerless (female), 1st Rifle",rifle,127,38,0,0,100,100,100,100,100,100,100,100,100,100,100,100,5,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,61.9,105,2026
+Colorado,Pronghorn,A-F-118-L1-R,"GMU 118, Antlerless (female), Late Rifle",rifle,246,167,0,0,100,100,100,100,100,100,100,100,100,100,100,100,1,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,34.8,201,2026
+Colorado,Pronghorn,A-F-118-O1-R,"GMU 118, Antlerless (female), 1st Rifle",rifle,167,58,1,0,98,100,100,100,100,100,100,100,100,100,100,100,2,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,49.7,147,2026
+Colorado,Pronghorn,A-F-119-O1-R,"GMU 119, Antlerless (female), 1st Rifle",rifle,160,121,1,0,99,100,100,100,100,100,100,100,100,100,100,100,3,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,25.4,138,2026
+Colorado,Pronghorn,A-F-120-L1-R,"GMU 120, Antlerless (female), Late Rifle",rifle,8,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,3,2026
+Colorado,Pronghorn,A-F-120-O1-M,"GMU 120, Antlerless (female), Muzzleloader",muzzle,10,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,41.5,41,2026
+Colorado,Pronghorn,A-F-120-O1-R,"GMU 120, Antlerless (female), 1st Rifle",rifle,12,53,4,2,0,0,12.5,87.5,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,33.3,15,2026
+Colorado,Pronghorn,A-F-120-P1-R,"GMU 120, Antlerless (female), Private Land Only Rifle (P1)",rifle,214,60,1,0,97.7,100,100,100,100,100,100,100,100,100,100,100,1,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,37.8,209,2026
+Colorado,Pronghorn,A-F-120-P5-R,"GMU 120, Antlerless (female), Private Land Only Rifle (P5)",rifle,72,13,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,38.3,154,2026
+Colorado,Pronghorn,A-F-123-L1-R,"GMU 123, Antlerless (female), Late Rifle",rifle,105,42,0,0,100,100,100,100,100,100,100,100,100,100,100,100,1,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,60,80,2026
+Colorado,Pronghorn,A-F-123-O1-R,"GMU 123, Antlerless (female), 1st Rifle",rifle,26,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,53.7,54,2026
+Colorado,Pronghorn,A-F-124-O1-R,"GMU 124, Antlerless (female), 1st Rifle",rifle,81,21,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,61,146,2026
+Colorado,Pronghorn,A-F-128-O1-M,"GMU 128, Antlerless (female), Muzzleloader",muzzle,19,7,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,40,10,2026
+Colorado,Pronghorn,A-F-128-O1-R,"GMU 128, Antlerless (female), 1st Rifle",rifle,52,40,0,0,100,100,100,100,100,100,100,100,100,100,100,100,1,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,21.5,65,2026
+Colorado,Pronghorn,A-F-128-P5-R,"GMU 128, Antlerless (female), Private Land Only Rifle (P5)",rifle,20,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,57.1,14,2026
+Colorado,Pronghorn,A-F-129-P1-R,"GMU 129, Antlerless (female), Private Land Only Rifle (P1)",rifle,8,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,8,2026
+Colorado,Pronghorn,A-F-130-L1-R,"GMU 130, Antlerless (female), Late Rifle",rifle,9,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,9,2026
+Colorado,Pronghorn,A-F-130-O1-M,"GMU 130, Antlerless (female), Muzzleloader",muzzle,30,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,3,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,13.3,45,2026
+Colorado,Pronghorn,A-F-130-O1-R,"GMU 130, Antlerless (female), 1st Rifle",rifle,9,20,2,1,0,36.4,100,100,100,100,100,100,100,100,100,100,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,33.3,9,2026
+Colorado,Pronghorn,A-F-130-P1-R,"GMU 130, Antlerless (female), Private Land Only Rifle (P1)",rifle,20,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,45.5,44,2026
+Colorado,Pronghorn,A-F-132-O1-R,"GMU 132, Antlerless (female), 1st Rifle",rifle,7,9,1,0,50,100,100,100,100,100,100,100,100,100,100,100,1,1,1,1,100,100,100,100,100,100,100,100,100,100,100,100,,28.6,7,2026
+Colorado,Pronghorn,A-F-132-P1-R,"GMU 132, Antlerless (female), Private Land Only Rifle (P1)",rifle,15,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,41.5,82,2026
+Colorado,Pronghorn,A-F-132-P5-R,"GMU 132, Antlerless (female), Private Land Only Rifle (P5)",rifle,15,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,28.9,38,2026
+Colorado,Pronghorn,A-F-133-O1-R,"GMU 133, Antlerless (female), 1st Rifle",rifle,45,15,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,26.7,75,2026
+Colorado,Pronghorn,A-F-133-P5-R,"GMU 133, Antlerless (female), Private Land Only Rifle (P5)",rifle,39,24,0,0,100,100,100,100,100,100,100,100,100,100,100,100,2,1,2,2,100,100,100,100,100,100,100,100,100,100,100,100,,50,86,2026
+Colorado,Pronghorn,A-F-134-O1-R,"GMU 134, Antlerless (female), 1st Rifle",rifle,20,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,27.5,40,2026
+Colorado,Pronghorn,A-F-135-O1-R,"GMU 135, Antlerless (female), 1st Rifle",rifle,24,120,5,3,0,0,0,57.1,80,100,100,100,100,100,100,100,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,59,39,2026
+Colorado,Pronghorn,A-F-135-P1-R,"GMU 135, Antlerless (female), Private Land Only Rifle (P1)",rifle,5,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,10,10,2026
+Colorado,Pronghorn,A-F-136-L1-R,"GMU 136, Antlerless (female), Late Rifle",rifle,8,12,1,0,22.2,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,23.5,17,2026
+Colorado,Pronghorn,A-F-136-O1-R,"GMU 136, Antlerless (female), 1st Rifle",rifle,8,18,2,1,0,60,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,21.4,14,2026
+Colorado,Pronghorn,A-F-136-P1-R,"GMU 136, Antlerless (female), Private Land Only Rifle (P1)",rifle,15,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,43.2,44,2026
+Colorado,Pronghorn,A-F-136-W2-R,"GMU 136, Antlerless (female), Rifle (season code W2)",rifle,3,30,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-F-137-L1-R,"GMU 137, Antlerless (female), Late Rifle",rifle,9,26,3,2,0,0,10,100,100,100,100,100,100,100,100,100,0,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,60,5,2026
+Colorado,Pronghorn,A-F-137-O1-R,"GMU 137, Antlerless (female), 1st Rifle",rifle,9,47,6,3,0,0,0,46.2,46.2,46.2,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,50,10,2026
+Colorado,Pronghorn,A-F-137-P1-R,"GMU 137, Antlerless (female), Private Land Only Rifle (P1)",rifle,20,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,2,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,28.6,21,2026
+Colorado,Pronghorn,A-F-137-P5-R,"GMU 137, Antlerless (female), Private Land Only Rifle (P5)",rifle,12,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,38.9,36,2026
+Colorado,Pronghorn,A-F-140-O1-R,"GMU 140, Antlerless (female), 1st Rifle",rifle,15,11,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,20.8,53,2026
+Colorado,Pronghorn,A-F-141-P1-R,"GMU 141, Antlerless (female), Private Land Only Rifle (P1)",rifle,2,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,50,10,2026
+Colorado,Pronghorn,A-F-142-O1-M,"GMU 142, Antlerless (female), Muzzleloader",muzzle,9,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,30,10,2026
+Colorado,Pronghorn,A-F-142-O1-R,"GMU 142, Antlerless (female), 1st Rifle",rifle,13,25,3,2,0,0,66.7,100,100,100,100,100,100,100,100,100,2,3,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,0,0,2026
+Colorado,Pronghorn,A-F-161-O1-R,"GMU 161, Antlerless (female), 1st Rifle",rifle,41,136,4,3,0,0,0,66.7,100,100,100,100,100,100,100,100,1,3,,,0,0,0,0,0,0,0,0,0,0,0,0,,86.7,45,2026
+Colorado,Pronghorn,A-F-201-O1-A,"GMU 201, Antlerless (female), Archery",archery,9,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,1,1,1,1,0,100,100,100,100,100,100,100,100,100,100,100,,60,5,2026
+Colorado,Pronghorn,A-F-201-O1-R,"GMU 201, Antlerless (female), 1st Rifle",rifle,21,63,6,5,0,0,0,0,0,37.5,100,100,100,100,100,100,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,78.9,19,2026
+Colorado,Pronghorn,A-F-211-W1-R,"GMU 211, Antlerless (female), Rifle (season code W1)",rifle,3,16,19,5,0,0,0,0,0,50,50,0,0,0,0,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-F-951-O1-R,"GMU 951, Antlerless (female), 1st Rifle",rifle,27,28,1,0,55.6,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,80.6,36,2026
+Colorado,Pronghorn,A-F-951-P5-R,"GMU 951, Antlerless (female), Private Land Only Rifle (P5)",rifle,23,30,1,0,40,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,34.8,23,2026
+Colorado,Pronghorn,A-M-001-O1-M,"GMU 1, Antlered (male), Muzzleloader",muzzle,7,43,18,8,0,0,0,0,0,0,0,50,0,0,0,100,1,30,21,21,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Colorado,Pronghorn,A-M-003-O1-A,"GMU 3, Antlered (male), Archery",archery,22,183,8,7,0,0,0,0,0,0,0,100,100,100,100,100,2,36,8,7,0,0,0,0,0,0,0,100,100,100,100,100,,27.6,29,2026
+Colorado,Pronghorn,A-M-003-O1-M,"GMU 3, Antlered (male), Muzzleloader",muzzle,17,70,8,7,0,0,0,0,0,0,0,100,100,100,100,100,4,32,,8,0,0,0,0,0,0,0,66.7,66.7,66.7,66.7,66.7,,40,15,2026
+Colorado,Pronghorn,A-M-003-O1-R,"GMU 3, Antlered (male), 1st Rifle",rifle,32,1374,20,5,0,0,0,0,0,1.5,1.3,0,1.4,3.2,0,100,8,297,19,17,0,0,0,0,0,0,0,0,0,0,0,100,,76.6,47,2026
+Colorado,Pronghorn,A-M-003-P5-R,"GMU 3, Antlered (male), Private Land Only Rifle (P5)",rifle,85,224,4,3,0,0,0,70.1,100,100,100,100,100,100,100,100,16,42,4,3,0,0,0,66.7,100,100,100,100,100,100,100,100,,80.4,56,2026
+Colorado,Pronghorn,A-M-003-W1-R,"GMU 3, Antlered (male), Rifle (season code W1)",rifle,3,64,20,19,0,0,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-004-O1-A,"GMU 4, Antlered (male), Archery",archery,12,85,,5,0,0,0,0,0,50,50,50,50,50,50,50,1,15,5,5,0,0,0,0,0,100,100,100,100,100,100,100,,46.7,15,2026
+Colorado,Pronghorn,A-M-004-O1-M,"GMU 4, Antlered (male), Muzzleloader",muzzle,16,41,6,5,0,0,0,0,0,50,100,100,100,100,100,100,5,20,7,7,0,0,0,0,0,0,0,50,100,100,100,100,,80,15,2026
+Colorado,Pronghorn,A-M-004-O1-R,"GMU 4, Antlered (male), 1st Rifle",rifle,23,441,17,12,0,0,0,0,0,0,0,0,0,9.1,100,0,1,84,13,13,0,0,0,0,0,0,0,0,0,0,0,0,,100,14,2026
+Colorado,Pronghorn,A-M-004-P5-R,"GMU 4, Antlered (male), Private Land Only Rifle (P5)",rifle,26,68,4,3,0,0,0,93.8,100,100,100,100,100,100,100,100,11,25,4,3,0,0,0,75,100,100,100,100,100,100,100,100,,80,20,2026
+Colorado,Pronghorn,A-M-004-W1-R,"GMU 4, Antlered (male), Rifle (season code W1)",rifle,2,64,,23,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-004-W2-R,"GMU 4, Antlered (male), Rifle (season code W2)",rifle,2,33,21,21,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-005-W1-R,"GMU 5, Antlered (male), Rifle (season code W1)",rifle,1,109,28,28,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-005-W2-R,"GMU 5, Antlered (male), Rifle (season code W2)",rifle,2,50,26,26,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-006-O1-A,"GMU 6, Antlered (male), Archery",archery,55,300,6,5,0,0,0,0,0,60.4,100,100,100,100,100,100,17,76,6,5,0,0,0,0,0,85.7,100,100,100,100,100,100,,58,81,2026
+Colorado,Pronghorn,A-M-006-O1-M,"GMU 6, Antlered (male), Muzzleloader",muzzle,30,224,12,9,0,0,0,0,0,0,0,0,100,100,100,0,7,55,11,9,0,0,0,0,0,0,0,0,40,100,100,100,,97.5,40,2026
+Colorado,Pronghorn,A-M-006-O1-R,"GMU 6, Antlered (male), 1st Rifle",rifle,11,474,23,8,0,0,0,0,0,0,0,5.9,0,0,0,0,2,134,26,26,0,0,0,0,0,0,0,0,0,0,0,0,,100,15,2026
+Colorado,Pronghorn,A-M-007-O1-M,"GMU 7, Antlered (male), Muzzleloader",muzzle,8,33,5,4,0,0,0,0,60,100,0,0,100,100,100,100,2,7,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,62.5,8,2026
+Colorado,Pronghorn,A-M-007-O1-R,"GMU 7, Antlered (male), 1st Rifle",rifle,7,109,11,10,0,0,0,0,0,0,0,0,14.3,100,100,100,1,15,15,15,0,0,0,0,0,0,0,0,0,0,100,100,,100,7,2026
+Colorado,Pronghorn,A-M-007-P1-R,"GMU 7, Antlered (male), Private Land Only Rifle (P1)",rifle,12,7,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,41.7,12,2026
+Colorado,Pronghorn,A-M-008-O1-R,"GMU 8, Antlered (male), 1st Rifle",rifle,7,90,9,9,0,0,0,0,0,0,0,0,100,100,100,100,1,17,9,9,0,0,0,0,0,0,0,0,100,100,100,100,,100,8,2026
+Colorado,Pronghorn,A-M-008-P1-R,"GMU 8, Antlered (male), Private Land Only Rifle (P1)",rifle,13,32,2,1,0,53.8,100,100,100,100,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,20,15,2026
+Colorado,Pronghorn,A-M-009-O1-M,"GMU 9, Antlered (male), Muzzleloader",muzzle,24,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,4,1,3,3,100,100,100,100,100,100,100,100,100,100,100,100,,36.4,22,2026
+Colorado,Pronghorn,A-M-009-P1-R,"GMU 9, Antlered (male), Private Land Only Rifle (P1)",rifle,107,100,1,0,81.7,100,100,100,100,100,100,100,100,100,100,100,10,13,1,0,66.7,100,100,100,100,100,100,100,100,100,100,100,,77.3,110,2026
+Colorado,Pronghorn,A-M-010-O1-R,"GMU 10, Antlered (male), 1st Rifle",rifle,4,176,25,16,0,0,0,0,0,0,0,0,0,0,0,0,1,78,26,26,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Colorado,Pronghorn,A-M-010-P5-R,"GMU 10, Antlered (male), Private Land Only Rifle (P5)",rifle,5,16,6,5,0,0,0,0,0,57.1,100,100,100,100,100,100,0,12,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Colorado,Pronghorn,A-M-011-O1-A,"GMU 11, Antlered (male), Archery",archery,5,30,11,8,0,0,0,0,0,0,0,25,66.7,100,100,100,0,8,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Colorado,Pronghorn,A-M-011-O1-M,"GMU 11, Antlered (male), Muzzleloader",muzzle,5,36,9,9,0,0,0,0,0,0,0,0,100,100,100,100,0,11,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Colorado,Pronghorn,A-M-011-O1-R,"GMU 11, Antlered (male), 1st Rifle",rifle,20,336,18,5,0,0,0,0,0,3.1,0,0,0,0,0,100,4,99,20,19,0,0,0,0,0,0,0,0,0,0,0,100,,100,18,2026
+Colorado,Pronghorn,A-M-011-W2-R,"GMU 11, Antlered (male), Rifle (season code W2)",rifle,1,23,24,24,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-012-O1-A,"GMU 12, Antlered (male), Archery",archery,5,8,3,0,25,25,25,100,100,100,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,0,2,2026
+Colorado,Pronghorn,A-M-012-O1-M,"GMU 12, Antlered (male), Muzzleloader",muzzle,5,10,4,3,0,0,0,33.3,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,5,2026
+Colorado,Pronghorn,A-M-012-O1-R,"GMU 12, Antlered (male), 1st Rifle",rifle,7,105,12,9,0,0,0,0,0,0,0,0,0,100,100,100,1,21,13,13,0,0,0,0,0,0,0,0,0,0,100,100,,55.6,9,2026
+Colorado,Pronghorn,A-M-012-P5-R,"GMU 12, Antlered (male), Private Land Only Rifle (P5)",rifle,19,12,0,0,100,100,100,100,100,100,100,100,100,100,100,100,2,2,7,7,0,0,0,0,0,0,0,100,100,100,100,100,,100,12,2026
+Colorado,Pronghorn,A-M-013-O1-A,"GMU 13, Antlered (male), Archery",archery,5,2,3,3,100,100,100,100,100,100,100,100,100,100,100,100,3,3,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,0,2,2026
+Colorado,Pronghorn,A-M-013-O1-M,"GMU 13, Antlered (male), Muzzleloader",muzzle,8,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,22.2,9,2026
+Colorado,Pronghorn,A-M-013-O1-R,"GMU 13, Antlered (male), 1st Rifle",rifle,10,19,2,1,0,83.3,100,100,100,100,100,100,100,100,100,100,3,4,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,25,12,2026
+Colorado,Pronghorn,A-M-013-P5-R,"GMU 13, Antlered (male), Private Land Only Rifle (P5)",rifle,7,17,2,2,0,0,100,100,100,100,100,100,100,100,100,100,1,6,3,3,0,0,0,100,100,100,100,100,100,100,100,100,,100,9,2026
+Colorado,Pronghorn,A-M-015-O1-M,"GMU 15, Antlered (male), Muzzleloader",muzzle,6,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,2,1,3,3,100,100,100,100,100,100,100,100,100,100,100,100,,,,2026
+Colorado,Pronghorn,A-M-015-O1-R,"GMU 15, Antlered (male), 1st Rifle",rifle,7,40,6,5,0,0,0,0,0,50,100,100,100,100,100,100,1,5,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,66.7,9,2026
+Colorado,Pronghorn,A-M-016-O1-R,"GMU 16, Antlered (male), 1st Rifle",rifle,28,439,17,6,0,0,0,0,0,0,3.4,5.7,6.7,0,0,100,4,86,21,5,0,0,0,0,0,14.3,0,10,0,0,0,0,,97.5,40,2026
+Colorado,Pronghorn,A-M-018-O1-A,"GMU 18, Antlered (male), Archery",archery,23,34,2,1,0,91.7,100,100,100,100,100,100,100,100,100,100,1,4,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,14.3,28,2026
+Colorado,Pronghorn,A-M-018-O1-M,"GMU 18, Antlered (male), Muzzleloader",muzzle,38,58,1,0,35.5,100,100,100,100,100,100,100,100,100,100,100,2,1,1,1,100,100,100,100,100,100,100,100,100,100,100,100,,37.8,45,2026
+Colorado,Pronghorn,A-M-018-O1-R,"GMU 18, Antlered (male), 1st Rifle",rifle,35,320,8,5,0,0,0,0,0,4.9,100,100,100,50,50,100,5,20,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,37.5,56,2026
+Colorado,Pronghorn,A-M-018-P5-R,"GMU 18, Antlered (male), Private Land Only Rifle (P5)",rifle,31,24,0,0,100,100,100,100,100,100,100,100,100,100,100,100,6,5,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,54.5,33,2026
+Colorado,Pronghorn,A-M-030-O1-R,"GMU 30, Antlered (male), 1st Rifle",rifle,3,472,26,25,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-030-P5-R,"GMU 30, Antlered (male), Private Land Only Rifle (P5)",rifle,3,8,1,1,0,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-048-O1-A,"GMU 48, Antlered (male), Archery",archery,32,51,1,0,32.1,100,100,100,100,100,100,100,100,100,100,100,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,28.6,35,2026
+Colorado,Pronghorn,A-M-048-O1-M,"GMU 48, Antlered (male), Muzzleloader",muzzle,6,25,3,2,0,0,50,100,100,100,100,100,100,100,100,100,2,4,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,70,10,2026
+Colorado,Pronghorn,A-M-048-O1-R,"GMU 48, Antlered (male), 1st Rifle",rifle,7,186,10,10,0,0,0,0,0,0,0,0,100,100,0,100,1,7,9,9,0,0,0,0,0,0,0,0,100,100,100,100,,100,10,2026
+Colorado,Pronghorn,A-M-049-O1-A,"GMU 49, Antlered (male), Archery",archery,15,97,6,5,0,0,0,0,0,81.8,100,100,100,100,100,100,1,10,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,25,20,2026
+Colorado,Pronghorn,A-M-049-O1-M,"GMU 49, Antlered (male), Muzzleloader",muzzle,7,46,8,7,0,0,0,0,0,0,0,100,100,100,100,100,1,3,7,7,0,0,0,0,0,0,0,100,100,100,100,100,,60,10,2026
+Colorado,Pronghorn,A-M-049-O1-R,"GMU 49, Antlered (male), 1st Rifle",rifle,13,568,15,6,0,0,0,0,0,0,1.8,0,0,0,100,100,3,50,18,18,0,0,0,0,0,0,0,0,0,0,0,100,,94.1,17,2026
+Colorado,Pronghorn,A-M-055-O1-A,"GMU 55, Antlered (male), Archery",archery,3,28,6,5,0,0,0,0,0,66.7,100,100,100,100,100,100,0,3,,,0,0,0,0,0,0,0,0,0,0,0,0,,66.7,3,2026
+Colorado,Pronghorn,A-M-057-O1-A,"GMU 57, Antlered (male), Archery",archery,12,65,4,3,0,0,0,4.5,100,100,100,100,100,100,100,100,4,11,5,4,0,0,0,0,75,100,100,100,100,100,100,100,,17.6,17,2026
+Colorado,Pronghorn,A-M-057-O1-M,"GMU 57, Antlered (male), Muzzleloader",muzzle,6,46,7,6,0,0,0,0,0,0,33.3,100,100,100,100,100,2,10,7,7,0,0,0,0,0,0,0,100,100,100,100,100,,100,9,2026
+Colorado,Pronghorn,A-M-057-O1-R,"GMU 57, Antlered (male), 1st Rifle",rifle,31,628,14,6,0,0,0,0,0,0,3.1,0,5.1,36.4,100,100,1,43,13,13,0,0,0,0,0,0,0,0,0,0,100,100,,85,40,2026
+Colorado,Pronghorn,A-M-059-O1-M,"GMU 59, Antlered (male), Muzzleloader",muzzle,10,8,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,60,5,2026
+Colorado,Pronghorn,A-M-059-O1-R,"GMU 59, Antlered (male), 1st Rifle",rifle,13,111,5,4,0,0,0,0,70,100,100,100,100,100,100,100,0,3,,,0,0,0,0,0,0,0,0,0,0,0,0,,0,0,2026
+Colorado,Pronghorn,A-M-066-O1-A,"GMU 66, Antlered (male), Archery",archery,2,31,10,10,0,0,0,0,0,0,0,0,100,100,100,100,0,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,0,1,2026
+Colorado,Pronghorn,A-M-066-O1-M,"GMU 66, Antlered (male), Muzzleloader",muzzle,2,6,10,8,0,0,0,0,0,0,0,50,100,100,100,100,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Pronghorn,A-M-066-O1-R,"GMU 66, Antlered (male), 1st Rifle",rifle,2,85,24,19,0,0,0,0,0,0,0,0,0,0,0,50,0,10,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Colorado,Pronghorn,A-M-067-O1-A,"GMU 67, Antlered (male), Archery",archery,8,48,9,8,0,0,0,0,0,0,0,50,100,100,100,100,0,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,83.3,6,2026
+Colorado,Pronghorn,A-M-067-O1-M,"GMU 67, Antlered (male), Muzzleloader",muzzle,5,33,18,11,0,0,0,0,0,0,0,0,0,0,40,100,0,5,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Colorado,Pronghorn,A-M-067-O1-R,"GMU 67, Antlered (male), 1st Rifle",rifle,11,311,25,5,0,0,0,0,0,5.3,0,0,0,0,0,0,2,70,23,23,0,0,0,0,0,0,0,0,0,0,0,0,,100,9,2026
+Colorado,Pronghorn,A-M-068-O1-A,"GMU 68, Antlered (male), Archery",archery,8,45,7,6,0,0,0,0,0,0,75,100,100,100,100,100,0,10,,,0,0,0,0,0,0,0,0,0,0,0,0,,30,10,2026
+Colorado,Pronghorn,A-M-068-O1-M,"GMU 68, Antlered (male), Muzzleloader",muzzle,11,122,12,6,0,0,0,0,0,0,7.7,0,0,100,100,100,2,33,15,15,0,0,0,0,0,0,0,0,0,0,100,100,,57.1,14,2026
+Colorado,Pronghorn,A-M-068-O1-R,"GMU 68, Antlered (male), 1st Rifle",rifle,7,433,24,16,0,0,0,0,0,0,0,0,0,0,0,0,1,106,27,27,0,0,0,0,0,0,0,0,0,0,0,0,,100,9,2026
+Colorado,Pronghorn,A-M-069-O1-M,"GMU 69, Antlered (male), Muzzleloader",muzzle,42,87,2,1,0,45.7,100,100,100,100,100,100,100,100,100,100,6,11,2,1,0,57.1,100,100,100,100,100,100,100,100,100,100,,50,48,2026
+Colorado,Pronghorn,A-M-069-O1-R,"GMU 69, Antlered (male), 1st Rifle",rifle,127,622,5,4,0,0,0,0,81.6,100,100,100,100,100,100,100,17,69,5,4,0,0,0,0,80,100,100,100,100,100,100,100,,69.4,173,2026
+Colorado,Pronghorn,A-M-069-P1-R,"GMU 69, Antlered (male), Private Land Only Rifle (P1)",rifle,61,221,3,2,0,0,28,100,100,100,100,100,100,100,100,100,3,13,3,3,0,0,0,100,100,100,100,100,100,100,100,100,,84.2,76,2026
+Colorado,Pronghorn,A-M-079-O1-A,"GMU 79, Antlered (male), Archery",archery,7,35,4,4,0,0,0,0,100,100,100,100,100,100,100,100,1,3,5,5,0,0,0,0,0,100,100,100,100,100,100,100,,33.3,6,2026
+Colorado,Pronghorn,A-M-079-O1-R,"GMU 79, Antlered (male), 1st Rifle",rifle,7,214,19,11,0,0,0,0,0,0,0,0,0,0,0,100,1,40,18,18,0,0,0,0,0,0,0,0,0,0,0,100,,100,9,2026
+Colorado,Pronghorn,A-M-080-O1-A,"GMU 80, Antlered (male), Archery",archery,7,11,4,3,0,0,0,50,100,100,100,100,100,100,100,100,1,15,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,0,5,2026
+Colorado,Pronghorn,A-M-080-O1-R,"GMU 80, Antlered (male), 1st Rifle",rifle,7,130,12,9,0,0,0,0,0,0,0,0,0,100,100,100,1,27,12,12,0,0,0,0,0,0,0,0,0,100,100,100,,30,10,2026
+Colorado,Pronghorn,A-M-080-P1-R,"GMU 80, Antlered (male), Private Land Only Rifle (P1)",rifle,13,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,46.2,13,2026
+Colorado,Pronghorn,A-M-081-O1-A,"GMU 81, Antlered (male), Archery",archery,15,84,10,6,0,0,0,0,0,0,14.3,75,100,100,100,100,1,36,,6,0,0,0,0,0,0,20,0,0,0,0,0,,62.5,16,2026
+Colorado,Pronghorn,A-M-081-O1-R,"GMU 81, Antlered (male), 1st Rifle",rifle,32,538,18,5,0,0,0,0,0,4,4.3,5,0,0,0,100,8,105,,19,0,0,0,0,0,0,0,0,0,0,0,75,,94.7,38,2026
+Colorado,Pronghorn,A-M-082-O1-A,"GMU 82, Antlered (male), Archery",archery,15,88,7,5,0,0,0,0,0,50,75,100,100,100,100,100,1,4,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,42.1,19,2026
+Colorado,Pronghorn,A-M-082-O1-R,"GMU 82, Antlered (male), 1st Rifle",rifle,58,765,12,10,0,0,0,0,0,0,0,0,48.1,100,100,100,6,66,11,10,0,0,0,0,0,0,0,0,60,100,100,100,,94.9,79,2026
+Colorado,Pronghorn,A-M-083-O1-A,"GMU 83, Antlered (male), Archery",archery,7,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,1,1,1,1,0,100,100,100,100,100,100,100,100,100,100,100,,0,5,2026
+Colorado,Pronghorn,A-M-083-O1-R,"GMU 83, Antlered (male), 1st Rifle",rifle,12,154,7,6,0,0,0,0,0,0,22.2,100,100,100,100,100,1,16,9,9,0,0,0,0,0,0,0,0,100,100,100,100,,100,15,2026
+Colorado,Pronghorn,A-M-087-O1-A,"GMU 87, Antlered (male), Archery",archery,95,136,1,0,15.7,100,100,100,100,100,100,100,100,100,100,100,9,12,1,0,50,100,100,100,100,100,100,100,100,100,100,100,,16.3,80,2026
+Colorado,Pronghorn,A-M-087-O1-M,"GMU 87, Antlered (male), Muzzleloader",muzzle,34,143,4,3,0,0,0,46.2,100,100,100,100,100,100,100,100,11,52,5,4,0,0,0,0,83.3,100,100,100,100,100,100,100,,69,84,2026
+Colorado,Pronghorn,A-M-087-O1-R,"GMU 87, Antlered (male), 1st Rifle",rifle,128,1617,14,6,0,0,0,0,0,0,24.7,100,80,100,100,0,42,173,10,6,0,0,0,0,0,0,31.8,87.5,100,100,100,100,,69,226,2026
+Colorado,Pronghorn,A-M-087-O2-R,"GMU 87, Antlered (male), 2nd Rifle",rifle,96,345,9,4,0,0,0,0,34.4,97.6,93.8,80,100,100,100,100,17,36,5,4,0,0,0,0,25,100,100,100,100,100,100,100,,47.7,155,2026
+Colorado,Pronghorn,A-M-088-O1-A,"GMU 88, Antlered (male), Archery",archery,56,46,0,0,100,100,100,100,100,100,100,100,100,100,100,100,7,4,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,6.8,44,2026
+Colorado,Pronghorn,A-M-088-O1-R,"GMU 88, Antlered (male), 1st Rifle",rifle,38,562,9,7,0,0,0,0,0,0,0,85.7,100,100,0,100,12,65,8,7,0,0,0,0,0,0,0,100,100,100,100,100,,77.6,67,2026
+Colorado,Pronghorn,A-M-088-O2-R,"GMU 88, Antlered (male), 2nd Rifle",rifle,36,121,7,4,0,0,0,0,40.9,100,88.9,100,100,100,100,100,2,7,5,5,0,0,0,0,0,100,100,100,100,100,100,100,,54.9,51,2026
+Colorado,Pronghorn,A-M-089-O1-R,"GMU 89, Antlered (male), 1st Rifle",rifle,28,273,8,6,0,0,0,0,0,0,89.3,100,100,100,100,100,2,29,,6,0,0,0,0,0,0,66.7,66.7,66.7,66.7,66.7,66.7,,94.4,36,2026
+Colorado,Pronghorn,A-M-090-O1-R,"GMU 90, Antlered (male), 1st Rifle",rifle,8,50,4,3,0,0,0,33.3,100,100,100,100,100,100,100,100,0,3,,,0,0,0,0,0,0,0,0,0,0,0,0,,64.3,14,2026
+Colorado,Pronghorn,A-M-093-O1-M,"GMU 93, Antlered (male), Muzzleloader",muzzle,6,19,2,1,0,25,100,100,100,100,100,100,100,100,100,100,2,3,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,37.5,8,2026
+Colorado,Pronghorn,A-M-093-O1-R,"GMU 93, Antlered (male), 1st Rifle",rifle,8,23,3,2,0,0,60,100,50,100,100,100,100,100,100,100,0,8,,,0,0,0,0,0,0,0,0,0,0,0,0,,62.5,8,2026
+Colorado,Pronghorn,A-M-095-O1-R,"GMU 95, Antlered (male), 1st Rifle",rifle,18,170,7,6,0,0,0,0,0,0,35,100,100,100,100,100,2,17,7,7,0,0,0,0,0,0,0,100,100,100,100,100,,73.3,15,2026
+Colorado,Pronghorn,A-M-097-O1-R,"GMU 97, Antlered (male), 1st Rifle",rifle,15,58,4,3,0,0,0,25,100,100,100,100,100,100,100,100,0,5,,,0,0,0,0,0,0,0,0,0,0,0,0,,75,16,2026
+Colorado,Pronghorn,A-M-098-O1-R,"GMU 98, Antlered (male), 1st Rifle",rifle,14,111,6,5,0,0,0,0,0,60,100,100,100,100,100,100,1,5,5,5,0,0,0,0,0,100,100,100,100,100,100,100,,100,15,2026
+Colorado,Pronghorn,A-M-099-O1-M,"GMU 99, Antlered (male), Muzzleloader",muzzle,12,30,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,50,14,2026
+Colorado,Pronghorn,A-M-099-O1-R,"GMU 99, Antlered (male), 1st Rifle",rifle,40,354,6,5,0,0,0,0,0,25.9,100,100,100,100,100,100,2,15,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,68.5,54,2026
+Colorado,Pronghorn,A-M-100-O1-R,"GMU 100, Antlered (male), 1st Rifle",rifle,19,158,7,5,0,0,0,0,0,39.1,72.7,100,100,100,100,100,1,8,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,85.7,21,2026
+Colorado,Pronghorn,A-M-101-O1-R,"GMU 101, Antlered (male), 1st Rifle",rifle,8,71,,5,0,0,0,0,0,88.9,0,0,0,0,0,0,0,6,,,0,0,0,0,0,0,0,0,0,0,0,0,,50,8,2026
+Colorado,Pronghorn,A-M-102-O1-R,"GMU 102, Antlered (male), 1st Rifle",rifle,8,43,4,4,0,0,0,0,100,100,100,100,100,100,100,100,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,55.6,9,2026
+Colorado,Pronghorn,A-M-104-O1-M,"GMU 104, Antlered (male), Muzzleloader",muzzle,54,61,1,0,75,100,100,100,100,100,100,100,100,100,100,100,6,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,82,89,2026
+Colorado,Pronghorn,A-M-104-O1-R,"GMU 104, Antlered (male), 1st Rifle",rifle,65,253,4,2,0,0,58.5,88.9,100,100,100,100,100,100,100,100,3,11,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,90.5,95,2026
+Colorado,Pronghorn,A-M-105-O1-R,"GMU 105, Antlered (male), 1st Rifle",rifle,180,626,3,2,0,0,96.5,100,100,100,100,100,100,100,100,100,30,66,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,80.5,384,2026
+Colorado,Pronghorn,A-M-106-O1-M,"GMU 106, Antlered (male), Muzzleloader",muzzle,16,12,0,0,100,100,100,100,100,100,100,100,100,100,100,100,7,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,63.2,19,2026
+Colorado,Pronghorn,A-M-106-O1-R,"GMU 106, Antlered (male), 1st Rifle",rifle,169,120,0,0,100,100,100,100,100,100,100,100,100,100,100,100,38,35,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,69.8,225,2026
+Colorado,Pronghorn,A-M-107-O1-R,"GMU 107, Antlered (male), 1st Rifle",rifle,116,198,2,0,4.2,98.6,100,100,100,100,100,100,100,100,100,100,16,19,1,0,12.5,100,100,100,100,100,100,100,100,100,100,100,,44.4,142,2026
+Colorado,Pronghorn,A-M-109-O1-R,"GMU 109, Antlered (male), 1st Rifle",rifle,23,44,3,1,0,81.3,80,100,100,100,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,60,15,2026
+Colorado,Pronghorn,A-M-110-O1-M,"GMU 110, Antlered (male), Muzzleloader",muzzle,306,121,0,0,100,100,100,100,100,100,100,100,100,100,100,100,16,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,49.6,377,2026
+Colorado,Pronghorn,A-M-110-O1-R,"GMU 110, Antlered (male), 1st Rifle",rifle,110,283,2,1,0,36.8,100,100,100,100,100,100,100,100,100,100,3,13,2,1,0,25,100,100,100,100,100,100,100,100,100,100,,58.8,114,2026
+Colorado,Pronghorn,A-M-111-O1-R,"GMU 111, Antlered (male), 1st Rifle",rifle,126,341,2,1,0,13.4,100,100,100,100,100,100,100,100,100,100,6,19,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,69.5,151,2026
+Colorado,Pronghorn,A-M-112-O1-M,"GMU 112, Antlered (male), Muzzleloader",muzzle,18,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,7,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,40.5,37,2026
+Colorado,Pronghorn,A-M-112-O1-R,"GMU 112, Antlered (male), 1st Rifle",rifle,259,347,2,0,42.1,99.2,100,100,100,100,100,100,100,100,100,100,35,49,1,0,50,100,100,100,100,100,100,100,100,100,100,100,,66.1,333,2026
+Colorado,Pronghorn,A-M-116-O1-M,"GMU 116, Antlered (male), Muzzleloader",muzzle,34,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,4,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,50,34,2026
+Colorado,Pronghorn,A-M-116-O1-R,"GMU 116, Antlered (male), 1st Rifle",rifle,104,269,2,1,0,10.8,100,100,100,100,100,100,100,100,100,100,16,46,4,1,0,15,90,33.3,100,100,100,100,100,100,100,100,,66,141,2026
+Colorado,Pronghorn,A-M-118-O1-R,"GMU 118, Antlered (male), 1st Rifle",rifle,147,236,1,0,11.7,100,100,100,100,100,100,100,100,100,100,100,6,11,1,0,16.7,100,100,100,100,100,100,100,100,100,100,100,,84.3,140,2026
+Colorado,Pronghorn,A-M-119-O1-R,"GMU 119, Antlered (male), 1st Rifle",rifle,118,305,2,1,0,9.1,100,100,100,100,100,100,100,100,100,100,14,42,2,1,0,23.1,100,100,100,100,100,100,100,100,100,100,,58.2,158,2026
+Colorado,Pronghorn,A-M-120-O1-M,"GMU 120, Antlered (male), Muzzleloader",muzzle,27,21,0,0,100,100,100,100,100,100,100,100,100,100,100,100,11,11,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,56.8,37,2026
+Colorado,Pronghorn,A-M-120-O1-R,"GMU 120, Antlered (male), 1st Rifle",rifle,15,245,6,5,0,0,0,0,0,62.5,100,100,100,100,100,100,5,32,6,5,0,0,0,0,0,33.3,100,100,100,100,100,100,,69.6,23,2026
+Colorado,Pronghorn,A-M-120-P1-R,"GMU 120, Antlered (male), Private Land Only Rifle (P1)",rifle,186,280,1,0,31.3,100,100,100,100,100,100,100,100,100,100,100,39,51,1,0,45.8,100,100,100,100,100,100,100,100,100,100,100,,68.1,279,2026
+Colorado,Pronghorn,A-M-123-O1-R,"GMU 123, Antlered (male), 1st Rifle",rifle,64,54,0,0,100,100,100,100,100,100,100,100,100,100,100,100,26,25,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,56.3,71,2026
+Colorado,Pronghorn,A-M-124-O1-R,"GMU 124, Antlered (male), 1st Rifle",rifle,166,163,1,0,87,100,100,100,100,100,100,100,100,100,100,100,7,6,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,73.1,182,2026
+Colorado,Pronghorn,A-M-128-O1-M,"GMU 128, Antlered (male), Muzzleloader",muzzle,21,52,2,1,0,26.7,100,100,100,100,100,100,100,100,100,100,6,17,2,1,0,16.7,100,100,100,100,100,100,100,100,100,100,,31.7,41,2026
+Colorado,Pronghorn,A-M-128-O1-R,"GMU 128, Antlered (male), 1st Rifle",rifle,81,252,3,2,0,0,66.7,100,100,100,100,50,100,100,100,100,6,22,6,2,0,0,60,60,60,60,100,100,100,100,100,100,,68,100,2026
+Colorado,Pronghorn,A-M-129-P1-R,"GMU 129, Antlered (male), Private Land Only Rifle (P1)",rifle,8,17,2,1,0,85.7,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,9,2026
+Colorado,Pronghorn,A-M-130-O1-M,"GMU 130, Antlered (male), Muzzleloader",muzzle,22,22,0,0,100,100,100,100,100,100,100,100,100,100,100,100,16,13,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,47.4,38,2026
+Colorado,Pronghorn,A-M-130-O1-R,"GMU 130, Antlered (male), 1st Rifle",rifle,7,72,5,4,0,0,0,0,20,100,100,100,100,100,100,100,1,6,10,10,0,0,0,0,0,0,0,0,100,100,100,100,,40,10,2026
+Colorado,Pronghorn,A-M-130-P1-R,"GMU 130, Antlered (male), Private Land Only Rifle (P1)",rifle,81,72,0,0,100,100,100,100,100,100,100,100,100,100,100,100,9,9,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,50,110,2026
+Colorado,Pronghorn,A-M-131-P1-R,"GMU 131, Antlered (male), Private Land Only Rifle (P1)",rifle,3,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,33.3,3,2026
+Colorado,Pronghorn,A-M-132-O1-M,"GMU 132, Antlered (male), Muzzleloader",muzzle,,,,,,,,,,,,,,,,,4,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,6.7,15,2026
+Colorado,Pronghorn,A-M-132-O1-R,"GMU 132, Antlered (male), 1st Rifle",rifle,6,81,5,4,0,0,0,0,16.7,100,100,100,100,100,100,100,2,17,5,5,0,0,0,0,0,100,100,100,100,100,100,100,,77.8,9,2026
+Colorado,Pronghorn,A-M-132-P1-R,"GMU 132, Antlered (male), Private Land Only Rifle (P1)",rifle,73,57,0,0,100,100,100,100,100,100,100,100,100,100,100,100,22,22,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,63.6,88,2026
+Colorado,Pronghorn,A-M-133-O1-R,"GMU 133, Antlered (male), 1st Rifle",rifle,71,66,0,0,100,100,100,100,100,100,100,100,100,100,100,100,39,42,1,0,76.7,100,100,100,100,100,100,100,100,100,100,100,,55.5,110,2026
+Colorado,Pronghorn,A-M-134-O1-R,"GMU 134, Antlered (male), 1st Rifle",rifle,72,55,0,0,100,100,100,100,100,100,100,100,100,100,100,100,18,17,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,72.1,86,2026
+Colorado,Pronghorn,A-M-135-O1-R,"GMU 135, Antlered (male), 1st Rifle",rifle,31,436,8,7,0,0,0,0,0,0,0,100,100,100,100,100,4,66,8,7,0,0,0,0,0,0,0,100,100,100,100,100,,58.3,36,2026
+Colorado,Pronghorn,A-M-135-P1-R,"GMU 135, Antlered (male), Private Land Only Rifle (P1)",rifle,27,12,0,0,100,100,100,100,100,100,100,100,100,100,100,100,3,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,40,25,2026
+Colorado,Pronghorn,A-M-136-O1-R,"GMU 136, Antlered (male), 1st Rifle",rifle,26,49,2,1,0,68.2,100,100,100,100,100,100,100,100,100,100,4,8,3,1,0,75,75,100,100,100,100,100,100,100,100,100,,27.5,51,2026
+Colorado,Pronghorn,A-M-136-P1-R,"GMU 136, Antlered (male), Private Land Only Rifle (P1)",rifle,39,10,0,0,100,100,100,100,100,100,100,100,100,100,100,100,4,1,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,49.4,77,2026
+Colorado,Pronghorn,A-M-136-W2-R,"GMU 136, Antlered (male), Rifle (season code W2)",rifle,1,139,29,29,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-137-O1-R,"GMU 137, Antlered (male), 1st Rifle",rifle,23,235,15,6,0,0,0,0,0,0,64.7,80,50,50,100,100,7,55,,7,0,0,0,0,0,0,0,66.7,66.7,66.7,66.7,66.7,,61.1,36,2026
+Colorado,Pronghorn,A-M-137-P1-R,"GMU 137, Antlered (male), Private Land Only Rifle (P1)",rifle,45,41,0,0,100,100,100,100,100,100,100,100,100,100,100,100,12,12,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,54.7,64,2026
+Colorado,Pronghorn,A-M-140-O1-R,"GMU 140, Antlered (male), 1st Rifle",rifle,56,34,0,0,100,100,100,100,100,100,100,100,100,100,100,100,46,37,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,60.4,91,2026
+Colorado,Pronghorn,A-M-141-P1-R,"GMU 141, Antlered (male), Private Land Only Rifle (P1)",rifle,15,12,0,0,100,100,100,100,100,100,100,100,100,100,100,100,16,16,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,66.7,45,2026
+Colorado,Pronghorn,A-M-142-O1-M,"GMU 142, Antlered (male), Muzzleloader",muzzle,8,26,3,2,0,0,16.7,100,100,100,100,100,100,100,100,100,2,7,,2,0,0,66.7,66.7,66.7,66.7,66.7,66.7,66.7,66.7,66.7,66.7,,35.7,14,2026
+Colorado,Pronghorn,A-M-142-O1-R,"GMU 142, Antlered (male), 1st Rifle",rifle,16,92,10,9,0,0,0,0,0,0,0,0,100,100,100,100,4,17,14,14,0,0,0,0,0,0,0,0,0,0,100,100,,0,0,2026
+Colorado,Pronghorn,A-M-161-O1-R,"GMU 161, Antlered (male), 1st Rifle",rifle,17,444,23,5,0,0,0,0,0,2.3,0,0,0,0,0,22.2,4,122,25,25,0,0,0,0,0,0,0,0,0,0,0,0,,92,25,2026
+Colorado,Pronghorn,A-M-201-O1-A,"GMU 201, Antlered (male), Archery",archery,8,80,21,6,0,0,0,0,0,0,14.3,0,0,0,0,0,0,32,,,0,0,0,0,0,0,0,0,0,0,0,0,,40,5,2026
+Colorado,Pronghorn,A-M-201-O1-R,"GMU 201, Antlered (male), 1st Rifle",rifle,30,934,30,6,0,0,0,0,0,0,3.2,1.4,0,0,0,0,7,424,28,26,0,0,0,0,0,0,0,0,0,0,0,0,,86.4,44,2026
+Colorado,Pronghorn,A-M-214-O1-A,"GMU 214, Antlered (male), Archery",archery,6,12,3,1,0,71.4,71.4,100,100,100,100,100,100,100,100,100,2,2,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,71.4,7,2026
+Colorado,Pronghorn,A-M-214-O1-M,"GMU 214, Antlered (male), Muzzleloader",muzzle,6,10,1,0,42.9,100,100,100,100,100,100,100,100,100,100,100,2,6,3,1,0,50,50,100,100,100,100,100,100,100,100,100,,77.8,9,2026
+Colorado,Pronghorn,A-M-214-O1-R,"GMU 214, Antlered (male), 1st Rifle",rifle,8,45,5,4,0,0,0,0,40,100,100,100,100,100,100,100,0,3,,,0,0,0,0,0,0,0,0,0,0,0,0,,87.5,8,2026
+Colorado,Pronghorn,A-M-214-P5-R,"GMU 214, Antlered (male), Private Land Only Rifle (P5)",rifle,7,30,4,3,0,0,0,22.2,100,100,100,100,100,100,100,100,1,7,8,8,0,0,0,0,0,0,0,100,100,100,100,100,,0,3,2026
+Colorado,Pronghorn,A-M-214-W2-R,"GMU 214, Antlered (male), Rifle (season code W2)",rifle,1,41,25,25,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-301-W1-R,"GMU 301, Antlered (male), Rifle (season code W1)",rifle,2,28,22,22,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-301-W2-R,"GMU 301, Antlered (male), Rifle (season code W2)",rifle,1,22,20,20,0,0,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-441-W1-R,"GMU 441, Antlered (male), Rifle (season code W1)",rifle,2,55,22,22,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Pronghorn,A-M-551-O1-M,"GMU 551, Antlered (male), Muzzleloader",muzzle,2,14,14,14,0,0,0,0,0,0,0,0,0,0,100,100,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Colorado,Pronghorn,A-M-551-O1-R,"GMU 551, Antlered (male), 1st Rifle",rifle,4,81,20,20,0,0,0,0,0,0,0,0,0,0,0,100,0,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Colorado,Pronghorn,A-M-951-O1-R,"GMU 951, Antlered (male), 1st Rifle",rifle,18,110,4,3,0,0,0,21.7,100,100,100,100,100,100,100,100,5,11,3,3,0,0,0,100,100,100,100,100,100,100,100,100,,86.5,37,2026

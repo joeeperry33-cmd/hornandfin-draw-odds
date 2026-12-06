@@ -1,0 +1,23 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Wyoming,Bighorn sheep,Sheep 001-1,"Area 1, Type 1, Any Ram",other,13,329,21,20,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,42.2,1,41,,26,0,0,0,0,0,0,0,0,0,0,0,0,,85.7,14,2026
+Wyoming,Bighorn sheep,Sheep 002-1,"Area 2, Type 1, Any Ram",other,22,611,22,21,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,2,61,,26,0,0,0,0,0,0,0,0,0,0,0,0,,89.3,28,2026
+Wyoming,Bighorn sheep,Sheep 003-1,"Area 3, Type 1, Any Ram",other,18,400,20,19,1,1,1,1,1,1,1,1,1,1,1,100,2,65,,26,0,0,0,0,0,0,0,0,0,0,0,0,,81.8,22,2026
+Wyoming,Bighorn sheep,Sheep 004-1,"Area 4, Type 1, Any Ram",other,18,445,22,21,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,2,43,,26,0,0,0,0,0,0,0,0,0,0,0,0,,89.5,19,2026
+Wyoming,Bighorn sheep,Sheep 005-1,"Area 5, Type 1, Any Bighorn Sheep",other,36,1289,23,22,0.7,0.7,0.7,0.7,0.7,0.7,0.7,0.7,0.7,0.7,0.7,0.7,4,1727,,26,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,,77.8,36,2026
+Wyoming,Bighorn sheep,Sheep 007-1,"Area 7, Type 1, Any Bighorn Sheep",other,11,407,23,22,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,1,46,,26,0,0,0,0,0,0,0,0,0,0,0,0,,90,10,2026
+Wyoming,Bighorn sheep,Sheep 008-1,"Area 8, Type 1, Any Ram",other,1,57,22,22,0,0,0,0,0,0,0,0,0,0,0,0,1,3,9,9,0,0,0,0,0,0,0,0,100,100,100,100,,0,0,2026
+Wyoming,Bighorn sheep,Sheep 010-1,"Area 10, Type 1, Any Ram",other,4,136,24,23,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,1,23,26,26,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Wyoming,Bighorn sheep,Sheep 012-1,"Area 12, Type 1, Any Ram",other,5,426,29,28,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,4,2026
+Wyoming,Bighorn sheep,Sheep 012-2,"Area 12, Type 2, Any Ram Less Than",other,2,41,20,19,0,0,0,0,0,0,0,0,0,0,0,100,1,9,26,26,0,0,0,0,0,0,0,0,0,0,0,0,,100,4,2026
+Wyoming,Bighorn sheep,Sheep 017-1,"Area 17, Type 1, Any Ram",other,7,1235,29,28,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,1,56,,29,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Wyoming,Bighorn sheep,Sheep 017-2,"Area 17, Type 2, Any Ram Less Than",other,11,133,20,19,1.6,1.6,1.6,1.6,1.6,1.6,1.6,1.6,1.6,1.6,1.6,100,1,12,,26,0,0,0,0,0,0,0,0,0,0,0,0,,100,8,2026
+Wyoming,Bighorn sheep,Sheep 019-1,"Area 19, Type 1, Any Ram",other,9,638,29,28,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,1,62,29,29,0,0,0,0,0,0,0,0,0,0,0,0,,90.9,11,2026
+Wyoming,Bighorn sheep,Sheep 006-1,"Area 6, Type 1, Any Ram",other,1,17,17,17,0,0,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,0,1,2026
+Wyoming,Bighorn sheep,Sheep 009-1,"Area 9, Type 1, Any Ram",other,5,124,19,19,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,0.8,100,,,,,,,,,,,,,,,,,,20,5,2026
+Wyoming,Bighorn sheep,Sheep 018-1,"Area 18, Type 1, Any Ram",other,3,81,27,26,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,3,2026
+Wyoming,Bighorn sheep,Sheep 020-1,"Area 20, Type 1, Any Ram",other,3,104,29,29,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Wyoming,Bighorn sheep,Sheep 021-1,"Area 21, Type 1, Any Ram",other,2,82,,28,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Wyoming,Bighorn sheep,Sheep 022-1,"Area 22, Type 1, Any Ram",other,3,76,21,20,0,0,0,0,0,0,0,0,0,0,0,20,,,,,,,,,,,,,,,,,,60,5,2026
+Wyoming,Bighorn sheep,Sheep 024-1,"Area 24, Type 1, Any Ram",other,1,59,27,27,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Wyoming,Bighorn sheep,Sheep 026-1,"Area 26, Type 1, Any Ram",other,2,68,27,27,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Wyoming,Bighorn sheep,Sheep 026-2,"Area 26, Type 2, Any Ram Less Than",other,2,6,12,12,0,0,0,0,0,0,0,0,0,100,100,100,,,,,,,,,,,,,,,,,,,,2026

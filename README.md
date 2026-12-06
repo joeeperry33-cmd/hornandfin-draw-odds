@@ -76,3 +76,15 @@ States with fees so far: AZ, CA, CO, ID, MT, NM, NV, OR, UT, WY (checked Nov 28 
 - `scripts/stocking/ga_pdf.py`: Georgia DNR weekly trout stocking PDF (fixed URL) -> `data/stocking/ga.json`. Runs Mon/Thu in `.github/workflows/stocking-refresh.yml`; off-season 404 is skipped. Tests: `python3 -m unittest discover -s tests/stocking`.
 - `scripts/stocking/nm_pdf.py`: New Mexico weekly PDF that JP uploads -> `data/stocking/nm.json` (NM's reports are Mailchimp newsletters, which block automated readers).
 - When ga.json first appears (about March), add a GA entry to STOCKING_SEED in the Tag Alerts worker (src/hf/stocking.ts, format json, items rows) and GA to STOCK_STATES in scripts/hub/make_pages.py.
+
+## Plain odds tables (data/pages)
+
+`data/pages/<st>.json` holds every hunt per species with tags, applicants, the points everyone drew at, the
+lowest points that drew, odds at each point level (`z` = first level stored, `o` = odds from there; the last
+value holds for more points) and hunter success. `data/pages/csv/<state-name>-<species>.csv` is the same
+table as a download, and `data/pages/index.json` lists them all. `scripts/pages/build.js` builds them with
+the odds math copied from `tool/hfo.js` (same approach as the national build), and `hub-build.yml` /
+the harvest refresh rebuild them. The WordPress plugin "HF Draw Odds Tables" (project files
+draw-odds-tables/) renders them as plain pages at `/hunting-guides/draw-odds/<state>/<species>/`, prints a
+text answer on the calculator page for links like `?state=co&species=elk&res=nr&points=5`, and adds the
+pages to the sitemap and llms.txt. The tool also reads `points=` from the link now.

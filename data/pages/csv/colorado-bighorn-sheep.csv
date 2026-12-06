@@ -1,0 +1,129 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Colorado,Bighorn sheep,S-E-S01-O1-R,"Unit S1, Either-sex, Rifle",rifle,1,111,,16,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-E-S19-O1-R,"Unit S19, Either-sex, Rifle",rifle,1,73,18,18,0,0,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-F-S03-O1-A,"Unit S3, Antlerless (female), Archery",archery,5,4,0,0,100,100,100,100,100,100,100,100,100,100,100,100,1,2,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,,,2026
+Colorado,Bighorn sheep,S-F-S03-O2-R,"Unit S3, Antlerless (female), Rifle",rifle,10,30,5,3,0,0,0,50,66.7,100,100,100,100,100,100,100,2,8,4,3,0,0,0,50,100,100,100,100,100,100,100,100,,69.2,13,2026
+Colorado,Bighorn sheep,S-F-S04-O2-R,"Unit S4, Antlerless (female), Rifle",rifle,2,8,8,3,0,0,0,25,25,25,25,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-F-S06-O2-R,"Unit S6, Antlerless (female), Rifle",rifle,2,8,5,5,0,0,0,0,0,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-F-S09-O1-R,"Unit S9, Antlerless (female), Rifle",rifle,4,9,3,3,0,0,0,100,50,100,100,100,100,100,100,100,1,5,3,3,0,0,0,100,0,0,0,0,0,0,0,0,,60,5,2026
+Colorado,Bighorn sheep,S-F-S11-O1-R,"Unit S11, Antlerless (female), Rifle",rifle,2,8,,2,0,0,50,50,50,50,50,50,50,50,50,50,,,,,,,,,,,,,,,,,,0,2,2026
+Colorado,Bighorn sheep,S-F-S12-O1-R,"Unit S12, Antlerless (female), Rifle",rifle,2,20,5,3,0,0,0,25,0,100,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-F-S15-O1-R,"Unit S15, Antlerless (female), Rifle",rifle,1,12,,3,0,0,0,25,0,0,0,0,0,0,0,0,1,5,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,66.7,3,2026
+Colorado,Bighorn sheep,S-F-S16-O1-R,"Unit S16, Antlerless (female), Rifle",rifle,2,3,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,50,2,2026
+Colorado,Bighorn sheep,S-F-S17-O1-R,"Unit S17, Antlerless (female), Rifle",rifle,2,3,3,0,50,50,50,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,2,2026
+Colorado,Bighorn sheep,S-F-S21-O1-R,"Unit S21, Antlerless (female), Rifle",rifle,4,7,5,4,0,0,0,0,50,100,100,100,100,100,100,100,1,8,5,5,0,0,0,0,0,100,100,100,100,100,100,100,,20,5,2026
+Colorado,Bighorn sheep,S-F-S21-S1-R,"Unit S21, Antlerless (female), Rifle (season S1)",rifle,3,4,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,25,4,2026
+Colorado,Bighorn sheep,S-F-S22-O1-R,"Unit S22, Antlerless (female), Rifle",rifle,2,7,5,3,0,0,0,50,0,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,0,2026
+Colorado,Bighorn sheep,S-F-S29-O1-R,"Unit S29, Antlerless (female), Rifle",rifle,1,7,8,8,0,0,0,0,0,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-F-S32-O1-R,"Unit S32, Antlerless (female), Rifle",rifle,1,10,16,16,0,0,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,0,0,2026
+Colorado,Bighorn sheep,S-F-S32-O2-A,"Unit S32, Antlerless (female), Archery",archery,1,3,2,2,0,0,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-F-S33-O1-R,"Unit S33, Antlerless (female), Rifle",rifle,2,2,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,50,2,2026
+Colorado,Bighorn sheep,S-F-S33-O2-R,"Unit S33, Antlerless (female), Rifle",rifle,1,5,,1,0,50,50,50,50,50,50,50,50,50,50,50,1,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,50,2,2026
+Colorado,Bighorn sheep,S-F-S33-S1-R,"Unit S33, Antlerless (female), Rifle (season S1)",rifle,2,8,3,3,0,0,0,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,50,2,2026
+Colorado,Bighorn sheep,S-F-S33-S2-R,"Unit S33, Antlerless (female), Rifle (season S2)",rifle,2,6,3,2,0,0,50,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-F-S34-O1-A,"Unit S34, Antlerless (female), Archery",archery,2,10,7,3,0,0,0,25,25,25,25,100,100,100,100,100,,,,,,,,,,,,,,,,,,50,2,2026
+Colorado,Bighorn sheep,S-F-S36-O1-R,"Unit S36, Antlerless (female), Rifle",rifle,2,11,,3,0,0,0,40,40,40,40,40,40,40,40,40,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-F-S40-O1-R,"Unit S40, Antlerless (female), Rifle",rifle,1,12,,6,0,0,0,0,0,0,50,50,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-F-S41-O1-R,"Unit S41, Antlerless (female), Rifle",rifle,4,22,5,3,0,0,0,25,25,100,100,100,100,100,100,100,1,5,,4,0,0,0,0,50,50,50,50,50,50,50,50,,80,5,2026
+Colorado,Bighorn sheep,S-F-S42-O1-R,"Unit S42, Antlerless (female), Rifle",rifle,1,2,3,3,0,0,0,100,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-F-S42-O2-R,"Unit S42, Antlerless (female), Rifle",rifle,2,6,5,4,0,0,0,0,50,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,2,2026
+Colorado,Bighorn sheep,S-F-S51-O1-R,"Unit S51, Antlerless (female), Rifle",rifle,1,6,3,3,0,0,0,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-F-S53-O1-R,"Unit S53, Antlerless (female), Rifle",rifle,3,12,4,4,0,0,0,0,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,3,2026
+Colorado,Bighorn sheep,S-F-S57-O1-A,"Unit S57, Antlerless (female), Archery",archery,1,11,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-F-S61-S1-R,"Unit S61, Antlerless (female), Rifle (season S1)",rifle,1,3,3,3,0,0,0,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-F-S61-W1-R,"Unit S61, Antlerless (female), Rifle (season W1)",rifle,2,18,7,7,0,0,0,0,0,0,0,0,0,0,100,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-F-S61-W3-R,"Unit S61, Antlerless (female), Rifle (season W3)",rifle,1,3,4,4,0,0,0,0,100,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-F-S66-O1-R,"Unit S66, Antlerless (female), Rifle",rifle,2,14,7,7,0,0,0,0,0,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,50,2,2026
+Colorado,Bighorn sheep,S-F-S69-O1-R,"Unit S69, Antlerless (female), Rifle",rifle,3,16,7,7,0,0,0,0,0,0,0,100,100,100,100,100,,,,,,,,,,,,,,,,,,100,3,2026
+Colorado,Bighorn sheep,S-F-S69-O2-R,"Unit S69, Antlerless (female), Rifle",rifle,3,12,,4,0,0,0,0,33.3,33.3,33.3,33.3,33.3,33.3,33.3,33.3,,,,,,,,,,,,,,,,,,66.7,3,2026
+Colorado,Bighorn sheep,S-F-S73-O1-R,"Unit S73, Antlerless (female), Rifle",rifle,4,14,9,3,0,0,0,66.7,66.7,66.7,66.7,66.7,100,100,100,100,,,,,,,,,,,,,,,,,,75,4,2026
+Colorado,Bighorn sheep,S-M-S02-O1-R,"Unit S2, Antlered (male), Rifle",rifle,1,118,,18,0,0,0,0,0,0,0,0,0,0,0,50,1,166,,14,0,0,0,0,0,0,0,0,0,0,0,0,,0,1,2026
+Colorado,Bighorn sheep,S-M-S03-O1-A,"Unit S3, Antlered (male), Archery",archery,2,38,,6,0,0,0,0,0,0,33.3,0,33.3,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-M-S03-O1-R,"Unit S3, Antlered (male), Rifle",rifle,3,152,,11,0,0,0,0,0,0,0,0,0,0,0,0,1,228,,16,0,0,0,0,0,0,0,0,0,0,0,0,,75,4,2026
+Colorado,Bighorn sheep,S-M-S03-O2-R,"Unit S3, Antlered (male), Rifle",rifle,2,64,,11,0,0,0,0,0,0,0,0,0,0,0,0,1,185,,5,0,0,0,0,0,5,0,0,0,0,0,0,,100,2,2026
+Colorado,Bighorn sheep,S-M-S04-O1-R,"Unit S4, Antlered (male), Rifle",rifle,2,133,19,9,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S04-O2-R,"Unit S4, Antlered (male), Rifle",rifle,1,41,,7,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S05-O1-R,"Unit S5, Antlered (male), Rifle",rifle,2,66,21,21,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S06-O1-A,"Unit S6, Antlered (male), Archery",archery,1,28,,13,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S06-O1-R,"Unit S6, Antlered (male), Rifle",rifle,1,124,,11,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S06-O2-R,"Unit S6, Antlered (male), Rifle",rifle,1,72,,17,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S07-O1-R,"Unit S7, Antlered (male), Rifle",rifle,2,101,,10,0,0,0,0,0,0,0,0,25,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S08-O1-R,"Unit S8, Antlered (male), Rifle",rifle,3,92,,5,0,0,0,0,0,20,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,66.7,3,2026
+Colorado,Bighorn sheep,S-M-S09-O1-A,"Unit S9, Antlered (male), Archery",archery,8,182,,5,0,0,0,0,0,5.6,0,6.9,0,0,0,0,1,142,,14,0,0,0,0,0,0,0,0,0,0,0,0,,66.7,9,2026
+Colorado,Bighorn sheep,S-M-S09-O1-R,"Unit S9, Antlered (male), Rifle",rifle,8,525,,6,0,0,0,0,0,0,3.8,1.5,0,0,0,0,1,342,,13,0,0,0,0,0,0,0,0,0,0,0,0,,87.5,8,2026
+Colorado,Bighorn sheep,S-M-S10-O1-R,"Unit S10, Antlered (male), Rifle",rifle,1,94,,11,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S11-O1-R,"Unit S11, Antlered (male), Rifle",rifle,5,388,,6,0,0,0,0,0,0,2.9,3.1,0,0,7.1,0,1,297,,15,0,0,0,0,0,0,0,0,0,0,20,0,,100,6,2026
+Colorado,Bighorn sheep,S-M-S12-O1-A,"Unit S12, Antlered (male), Archery",archery,7,151,,6,0,0,0,0,0,0,7.1,4.3,14.3,0,0,0,1,192,,7,0,0,0,0,0,0,0,0,0,0,0,0,,28.6,7,2026
+Colorado,Bighorn sheep,S-M-S12-O1-R,"Unit S12, Antlered (male), Rifle",rifle,5,547,,5,0,0,0,0,0,2.3,0,0,0,0,0,0,1,563,,7,0,0,0,0,0,0,0,0,0,0,0,0,,66.7,6,2026
+Colorado,Bighorn sheep,S-M-S13-O1-R,"Unit S13, Antlered (male), Rifle",rifle,2,83,15,13,0,0,0,0,0,0,0,0,0,0,100,0,,,,,,,,,,,,,,,,,,33.3,3,2026
+Colorado,Bighorn sheep,S-M-S15-O1-R,"Unit S15, Antlered (male), Rifle",rifle,2,88,,15,0,0,0,0,0,0,0,0,0,0,66.7,0,1,188,,28,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Colorado,Bighorn sheep,S-M-S15-O2-R,"Unit S15, Antlered (male), Rifle",rifle,2,52,,8,0,0,0,0,0,0,0,25,0,0,0,0,,,,,,,,,,,,,,,,,,0,2,2026
+Colorado,Bighorn sheep,S-M-S16-O1-R,"Unit S16, Antlered (male), Rifle",rifle,2,83,,7,0,0,0,0,0,0,0,0,0,20,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S16-O2-R,"Unit S16, Antlered (male), Rifle",rifle,2,52,22,18,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S17-O1-R,"Unit S17, Antlered (male), Rifle",rifle,5,156,,7,0,0,0,0,0,0,0,8.7,0,0,0,0,1,183,,19,0,0,0,0,0,0,0,0,0,0,0,0,,80,5,2026
+Colorado,Bighorn sheep,S-M-S20-O1-A,"Unit S20, Antlered (male), Archery",archery,2,37,,7,0,0,0,0,0,0,0,20,0,0,0,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S20-O1-R,"Unit S20, Antlered (male), Rifle",rifle,2,29,11,8,0,0,0,0,0,0,0,25,0,0,0,0,,,,,,,,,,,,,,,,,,0,2,2026
+Colorado,Bighorn sheep,S-M-S21-O1-R,"Unit S21, Antlered (male), Rifle",rifle,7,450,,9,0,0,0,0,0,0,0,0,0,13.3,0,0,1,563,,24,0,0,0,0,0,0,0,0,0,0,0,0,,62.5,8,2026
+Colorado,Bighorn sheep,S-M-S22-O1-R,"Unit S22, Antlered (male), Rifle",rifle,4,264,,8,0,0,0,0,0,0,0,2.8,0,0,9.1,0,1,347,,8,0,0,0,0,0,0,0,2.2,0,0,0,0,,85.7,7,2026
+Colorado,Bighorn sheep,S-M-S23-O1-A,"Unit S23, Antlered (male), Archery",archery,1,23,22,22,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-M-S23-O1-R,"Unit S23, Antlered (male), Rifle",rifle,2,130,,8,0,0,0,0,0,0,0,7.7,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S24-O1-R,"Unit S24, Antlered (male), Rifle",rifle,4,289,,4,0,0,0,0,7.7,3.6,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,4,2026
+Colorado,Bighorn sheep,S-M-S25-O1-R,"Unit S25, Antlered (male), Rifle",rifle,1,67,,3,0,0,0,33.3,0,0,0,0,0,0,0,0,1,254,,25,0,0,0,0,0,0,0,0,0,0,0,0,,50,2,2026
+Colorado,Bighorn sheep,S-M-S26-O1-A,"Unit S26, Antlered (male), Archery",archery,2,55,14,9,0,0,0,0,0,0,0,0,0,0,100,0,,,,,,,,,,,,,,,,,,50,2,2026
+Colorado,Bighorn sheep,S-M-S28-O1-R,"Unit S28, Antlered (male), Rifle",rifle,1,43,16,16,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S29-O1-R,"Unit S29, Antlered (male), Rifle",rifle,2,109,,8,0,0,0,0,0,0,0,7.1,0,0,0,0,,,,,,,,,,,,,,,,,,50,2,2026
+Colorado,Bighorn sheep,S-M-S31-O1-R,"Unit S31, Antlered (male), Rifle",rifle,4,90,,3,0,0,0,14.3,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,50,4,2026
+Colorado,Bighorn sheep,S-M-S32-O1-A,"Unit S32, Antlered (male), Archery",archery,3,61,16,6,0,0,0,0,0,0,14.3,0,0,0,0,100,,,,,,,,,,,,,,,,,,66.7,3,2026
+Colorado,Bighorn sheep,S-M-S32-O1-R,"Unit S32, Antlered (male), Rifle",rifle,5,449,,6,0,0,0,0,0,0,2.5,0,0,0,0,20,1,250,,9,0,0,0,0,0,0,0,0,0,0,0,0,,83.3,6,2026
+Colorado,Bighorn sheep,S-M-S32-O2-A,"Unit S32, Antlered (male), Archery",archery,3,35,14,13,0,0,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,66.7,3,2026
+Colorado,Bighorn sheep,S-M-S33-O1-R,"Unit S33, Antlered (male), Rifle",rifle,6,272,,6,0,0,0,0,0,0,4.8,3.2,15.4,0,0,0,1,472,,22,0,0,0,0,0,0,0,0,0,0,0,0,,75,8,2026
+Colorado,Bighorn sheep,S-M-S33-O2-R,"Unit S33, Antlered (male), Rifle",rifle,6,132,,6,0,0,0,0,0,0,7.1,5,0,0,20,0,1,162,,8,0,0,0,0,0,0,0,5.3,0,0,0,0,,83.3,6,2026
+Colorado,Bighorn sheep,S-M-S34-O1-A,"Unit S34, Antlered (male), Archery",archery,1,84,,9,0,0,0,0,0,0,0,0,0,0,0,0,1,451,,19,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Colorado,Bighorn sheep,S-M-S34-O2-A,"Unit S34, Antlered (male), Archery",archery,3,236,,10,0,0,0,0,0,0,0,0,10,0,0,0,0,16,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Colorado,Bighorn sheep,S-M-S36-O1-R,"Unit S36, Antlered (male), Rifle",rifle,2,100,,18,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S37-O1-A,"Unit S37, Antlered (male), Archery",archery,1,31,16,16,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S37-O1-R,"Unit S37, Antlered (male), Rifle",rifle,1,51,,8,0,0,0,0,0,0,0,33.3,0,0,0,0,,,,,,,,,,,,,,,,,,0,2,2026
+Colorado,Bighorn sheep,S-M-S38-O1-A,"Unit S38, Antlered (male), Archery",archery,1,29,,15,0,0,0,0,0,0,0,0,0,0,50,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S39-O1-A,"Unit S39, Antlered (male), Archery",archery,1,8,23,23,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S40-O1-R,"Unit S40, Antlered (male), Rifle",rifle,1,43,,15,0,0,0,0,0,0,0,0,0,0,33.3,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S40-O2-R,"Unit S40, Antlered (male), Rifle",rifle,1,50,,21,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S41-O1-R,"Unit S41, Antlered (male), Rifle",rifle,1,50,,8,0,0,0,0,0,0,0,33.3,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S42-O1-R,"Unit S42, Antlered (male), Rifle",rifle,1,128,,11,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S44-O1-A,"Unit S44, Antlered (male), Archery",archery,3,52,,5,0,0,0,0,0,11.1,40,0,0,0,0,0,,,,,,,,,,,,,,,,,,0,3,2026
+Colorado,Bighorn sheep,S-M-S44-O1-R,"Unit S44, Antlered (male), Rifle",rifle,1,72,,6,0,0,0,0,0,0,10,0,0,0,0,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S47-O1-R,"Unit S47, Antlered (male), Rifle",rifle,3,159,,8,0,0,0,0,0,0,0,7.1,0,0,0,0,,,,,,,,,,,,,,,,,,100,3,2026
+Colorado,Bighorn sheep,S-M-S49-O1-A,"Unit S49, Antlered (male), Archery",archery,2,35,13,13,0,0,0,0,0,0,0,0,0,0,0,100,1,82,,4,0,0,0,0,12.5,0,0,0,0,0,0,0,,66.7,3,2026
+Colorado,Bighorn sheep,S-M-S49-O1-R,"Unit S49, Antlered (male), Rifle",rifle,2,208,,7,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S50-O1-R,"Unit S50, Antlered (male), Rifle",rifle,1,39,14,14,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S51-O1-A,"Unit S51, Antlered (male), Archery",archery,1,14,,8,0,0,0,0,0,0,0,33.3,33.3,0,0,0,,,,,,,,,,,,,,,,,,0,0,2026
+Colorado,Bighorn sheep,S-M-S51-O1-R,"Unit S51, Antlered (male), Rifle",rifle,1,67,,15,0,0,0,0,0,0,0,0,0,0,25,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S51-O2-R,"Unit S51, Antlered (male), Rifle",rifle,1,32,,8,0,0,0,0,0,0,0,12.5,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S53-O1-R,"Unit S53, Antlered (male), Rifle",rifle,2,79,17,17,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,0,2,2026
+Colorado,Bighorn sheep,S-M-S54-O1-A,"Unit S54, Antlered (male), Archery",archery,4,109,,7,0,0,0,0,0,0,0,7.1,0,0,0,25,,,,,,,,,,,,,,,,,,75,4,2026
+Colorado,Bighorn sheep,S-M-S54-O1-R,"Unit S54, Antlered (male), Rifle",rifle,3,175,,5,0,0,0,0,0,4.8,7.1,0,0,0,0,0,1,182,,14,0,0,0,0,0,0,0,0,0,0,0,0,,50,4,2026
+Colorado,Bighorn sheep,S-M-S57-O1-A,"Unit S57, Antlered (male), Archery",archery,1,128,,14,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S59-G1-R,"Unit S59, Antlered (male), Rifle (season G1)",rifle,2,2,6,6,0,0,0,0,0,0,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-M-S59-O1-R,"Unit S59, Antlered (male), Rifle",rifle,0,127,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S61-O1-R,"Unit S61, Antlered (male), Rifle",rifle,3,174,,11,0,0,0,0,0,0,0,0,0,0,8.3,0,1,908,,21,0,0,0,0,0,0,0,0,0,0,0,0,,40,5,2026
+Colorado,Bighorn sheep,S-M-S61-S1-R,"Unit S61, Antlered (male), Rifle (season S1)",rifle,1,131,,23,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-M-S61-W1-R,"Unit S61, Antlered (male), Rifle (season W1)",rifle,1,375,,25,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-M-S61-W3-R,"Unit S61, Antlered (male), Rifle (season W3)",rifle,1,130,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-M-S61-W4-R,"Unit S61, Antlered (male), Rifle (season W4)",rifle,1,134,,9,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Colorado,Bighorn sheep,S-M-S66-O1-A,"Unit S66, Antlered (male), Archery",archery,2,28,15,8,0,0,0,0,0,0,0,20,0,0,100,100,,,,,,,,,,,,,,,,,,0,2,2026
+Colorado,Bighorn sheep,S-M-S66-O1-R,"Unit S66, Antlered (male), Rifle",rifle,5,266,,6,0,0,0,0,0,0,7.1,0,0,0,0,20,1,269,,7,0,0,0,0,0,0,0,0,0,0,0,0,,83.3,6,2026
+Colorado,Bighorn sheep,S-M-S68-O1-R,"Unit S68, Antlered (male), Rifle",rifle,1,49,16,16,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S69-O1-A,"Unit S69, Antlered (male), Archery",archery,2,46,,5,0,0,0,0,0,20,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S69-O1-R,"Unit S69, Antlered (male), Rifle",rifle,2,238,,15,0,0,0,0,0,0,0,0,0,0,16.7,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S69-O2-A,"Unit S69, Antlered (male), Archery",archery,1,31,,4,0,0,0,0,50,0,0,0,0,0,0,0,1,206,,18,0,0,0,0,0,0,0,0,0,0,0,0,,50,2,2026
+Colorado,Bighorn sheep,S-M-S70-O1-R,"Unit S70, Antlered (male), Rifle",rifle,1,32,15,15,0,0,0,0,0,0,0,0,0,0,100,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S71-O1-A,"Unit S71, Antlered (male), Archery",archery,1,35,,14,0,0,0,0,0,0,0,0,0,0,50,0,,,,,,,,,,,,,,,,,,0,1,2026
+Colorado,Bighorn sheep,S-M-S71-O1-R,"Unit S71, Antlered (male), Rifle",rifle,2,81,,5,0,0,0,0,0,25,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,S-M-S73-O1-R,"Unit S73, Antlered (male), Rifle",rifle,3,328,,19,0,0,0,0,0,0,0,0,0,0,0,22.2,,,,,,,,,,,,,,,,,,100,3,2026
+Colorado,Bighorn sheep,S-M-S74-O1-R,"Unit S74, Antlered (male), Rifle",rifle,2,202,,7,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Colorado,Bighorn sheep,S-M-S75-O1-R,"Unit S75, Antlered (male), Rifle",rifle,3,269,,7,0,0,0,0,0,0,0,0,0,0,20,0,,,,,,,,,,,,,,,,,,100,3,2026
+Colorado,Bighorn sheep,S-M-S77-O1-R,"Unit S77, Antlered (male), Rifle",rifle,1,121,28,28,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,50,2,2026
+Colorado,Bighorn sheep,S-M-S80-O1-R,"Unit S80, Antlered (male), Rifle",rifle,1,75,,12,0,0,0,0,0,0,0,0,0,16.7,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Colorado,Bighorn sheep,C-M-S56-O1-R,"Desert bighorn, Unit S56, Antlered (male), Rifle",rifle,,1276,,1,0,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,,,,,,,,,,,,,,,,,,100,4,2026
+Colorado,Bighorn sheep,C-M-S62-O1-R,"Desert bighorn, Unit S62, Antlered (male), Rifle",rifle,,1325,,1,0,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,,2427,,1,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Colorado,Bighorn sheep,C-M-S63-O1-R,"Desert bighorn, Unit S63, Antlered (male), Rifle",rifle,,464,,1,0,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,,,,,,,,,,,,,,,,,,100,3,2026
+Colorado,Bighorn sheep,C-M-S64-O1-R,"Desert bighorn, Unit S64, Antlered (male), Rifle",rifle,,628,,1,0,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,,,,,,,,,,,,,,,,,,100,3,2026

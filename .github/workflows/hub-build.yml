@@ -4,7 +4,7 @@ name: Rebuild hub and national summaries
 on:
   push:
     branches: [main]
-    paths: ['data/*.json', 'data/harvest/**', 'data/fees/**', 'scripts/hub/**', 'scripts/national/**', 'tool/hfo.js']
+    paths: ['data/*.json', 'data/harvest/**', 'data/fees/**', 'scripts/hub/**', 'scripts/national/**', 'scripts/pages/**', 'tool/hfo.js']
   workflow_dispatch:
 permissions:
   contents: write
@@ -19,15 +19,16 @@ jobs:
         run: |
           python3 scripts/hub/build.py
           node scripts/national/build.js
+          node scripts/pages/build.js
       - name: Commit and purge
         run: |
-          git add -N data/hub data/national
-          if git diff --quiet -- data/hub data/national; then echo "No change"; exit 0; fi
+          git add -N data/hub data/national data/pages
+          if git diff --quiet -- data/hub data/national data/pages; then echo "No change"; exit 0; fi
           git config user.name "hub-build"
           git config user.email "actions@users.noreply.github.com"
-          git add data/hub data/national
+          git add data/hub data/national data/pages
           git commit -m "Rebuild hub and national summaries"
           git push
-          for f in $(git diff --name-only HEAD~1 HEAD -- data/hub data/national); do
+          for f in $(git diff --name-only HEAD~1 HEAD -- data/hub data/national data/pages); do
             curl -fsS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" >/dev/null || echo "purge failed for $f"
           done

@@ -1,0 +1,41 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Montana,Bighorn sheep,100-20,"HD 100, Bighorn Sheep License 100-20",other,2,662,,23,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,102-20,"HD 102, Bighorn Sheep License 102-20",other,1,259,,26,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,121-20,"HD 121, Bighorn Sheep License 121-20",other,2,817,,14,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,122-20,"HD 122, Bighorn Sheep License 122-20",other,1,546,,21,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,123-20,"HD 123, Bighorn Sheep License 123-20",other,1,339,,22,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,124-20,"HD 124, Bighorn Sheep License 124-20",other,6,1934,,10,0,0,0,0,0,0,0,0,1.5,0,2.6,0,1,1453,,23,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Montana,Bighorn sheep,124-30,"HD 124, Bighorn Sheep License 124-30, ADULT EWE",other,2,91,20,20,0,0,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,203-20,"HD 203, Bighorn Sheep License 203-20",other,3,1163,,12,0,0,0,0,0,0,0,0,0,2.4,3.8,0,1,1285,,24,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Montana,Bighorn sheep,210-20,"HD 210, Bighorn Sheep License 210-20",other,1,560,,24,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,214-60,"HD 214, Bighorn Sheep License 214-60",other,2,968,,15,0,0,0,0,0,0,0,0,0,0,4.8,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,250-20,"HD 250, Bighorn Sheep License 250-20",other,1,206,,9,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,261-20,"HD 261, Bighorn Sheep License 261-20",other,1,423,,24,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,270-20,"HD 270, Bighorn Sheep License 270-20",other,9,2531,,13,0,0,0,0,0,0,0,0,0,0,0,3.8,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,270-30,"HD 270, Bighorn Sheep License 270-30, ADULT EWE",other,12,107,9,4,0,0,0,0,15.4,28.6,40,33.3,100,100,100,100,1,66,,10,0,0,0,0,0,0,0,0,50,50,50,0,,,,2026
+Montana,Bighorn sheep,300-60,"HD 300, Bighorn Sheep License 300-60",other,,101,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,27,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,2026
+Montana,Bighorn sheep,301-20,"HD 301, Bighorn Sheep License 301-20",other,3,932,,11,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,302-20,"HD 302, Bighorn Sheep License 302-20",other,4,799,,21,0,0,0,0,0,0,0,0,0,0,0,0,1,497,,7,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Montana,Bighorn sheep,303-60,"HD 303, Bighorn Sheep License 303-60",other,,128,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,38,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,2026
+Montana,Bighorn sheep,304-20,"HD 304, Bighorn Sheep License 304-20",other,1,296,,24,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,305-10,"HD 305, Bighorn Sheep License 305-10",other,1,187,,13,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,330-10,"HD 330, Bighorn Sheep License 330-10",other,1,330,,10,0,0,0,0,0,0,0,0,9.1,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,340-20,"HD 340, Bighorn Sheep License 340-20",other,2,1137,,21,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,380-10,"HD 380, Bighorn Sheep License 380-10",other,1,993,,25,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,381-10,"HD 381, Bighorn Sheep License 381-10",other,1,285,,14,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,421-20,"HD 421, Bighorn Sheep License 421-20",other,1,220,,,0,0,0,0,0,0,0,0,0,0,0,0,1,639,,20,0,0,0,0,0,0,0,0,0,0,0,4.2,,,,2026
+Montana,Bighorn sheep,422-20,"HD 422, Bighorn Sheep License 422-20",other,4,989,,14,0,0,0,0,0,0,0,0,0,0,0,3.4,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,423-20,"HD 423, Bighorn Sheep License 423-20",other,2,364,,16,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,424-20,"HD 424, Bighorn Sheep License 424-20",other,1,749,,22,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,441-20,"HD 441, Bighorn Sheep License 441-20",other,2,418,,13,0,0,0,0,0,0,0,0,0,0,0,33.3,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,455-20,"HD 455, Bighorn Sheep License 455-20",other,2,861,,12,0,0,0,0,0,0,0,0,0,4.2,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,482-20,"HD 482, Bighorn Sheep License 482-20",other,5,5104,,12,0,0,0,0,0,0,0,0,0,0.6,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,482-30,"HD 482, Bighorn Sheep License 482-30, ADULT EWE",other,5,146,,4,0,0,0,0,16.7,0,5.9,0,0,0,0,0,1,30,,10,0,0,0,0,0,0,0,0,50,50,0,0,,,,2026
+Montana,Bighorn sheep,500-60,"HD 500, Bighorn Sheep License 500-60",other,,99,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,37,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,2026
+Montana,Bighorn sheep,501-60,"HD 501, Bighorn Sheep License 501-60",other,,132,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,55,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,2026
+Montana,Bighorn sheep,502-60,"HD 502, Bighorn Sheep License 502-60",other,,104,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,19,0,0,100,100,100,100,100,100,100,100,100,100,100,100,,,,2026
+Montana,Bighorn sheep,503-20,"HD 503, Bighorn Sheep License 503-20",other,3,766,,14,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,620-20,"HD 620, Bighorn Sheep License 620-20",other,3,1152,,5,0,0,0,0,0,1.8,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,680-20,"HD 680, Bighorn Sheep License 680-20",other,10,6338,,9,0,0,0,0,0,0,0,0,0,0,0,0.9,1,3559,,10,0,0,0,0,0,0,0,0,0.8,0,0,0,,,,2026
+Montana,Bighorn sheep,680-30,"HD 680, Bighorn Sheep License 680-30, ADULT EWE",other,1,117,,5,0,0,0,0,0,5.9,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Montana,Bighorn sheep,680-31,"HD 680, Bighorn Sheep License 680-31, ADULT EWE",other,1,70,,6,0,0,0,0,0,0,20,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026

@@ -240,6 +240,6 @@ $('hfo-st').addEventListener('change',function(e){S.st=e.target.value;S.hunt=nul
 $('hfo-sp').addEventListener('change',function(e){S.sp=e.target.value;S.hunt=null;S.unit='';S.uq='';S.limit=50;S.weapon='all';all()});
 [].forEach.call($('hfo-res').querySelectorAll('button'),function(b){b.addEventListener('click',function(){S.res=b.dataset.v;all()})});
 $('hfo-pts').addEventListener('input',function(e){var v=parseInt(e.target.value,10);S.pts=isNaN(v)?0:Math.max(0,Math.min(40,v));renderUnitKeep();renderBest();renderHunts();renderDetail()});
-var qs=new URLSearchParams(location.search);if(qs.get('state'))S.st=qs.get('state');if(qs.get('species'))S.sp=qs.get('species');if(qs.get('res'))S.res=qs.get('res')=='res'?'res':'nr';if(qs.get('unit'))S.unit=qs.get('unit');
+var qs=new URLSearchParams(location.search);if(qs.get('state'))S.st=qs.get('state');if(qs.get('species'))S.sp=qs.get('species');if(qs.get('res'))S.res=qs.get('res')=='res'?'res':'nr';if(qs.get('unit'))S.unit=qs.get('unit');if(qs.get('points')!=null&&/^\d{1,2}$/.test(qs.get('points')))S.pts=parseInt(qs.get('points'),10);
 all();go();
 })();

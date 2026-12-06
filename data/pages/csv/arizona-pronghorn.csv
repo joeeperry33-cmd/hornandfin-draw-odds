@@ -1,0 +1,69 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Arizona,Pronghorn,2001,"Unit 1, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,29,8414,32,2,0,0,0.1,0.1,0.2,0,0.4,0.5,0.3,0,0,0.9,3,966,,8,0,0,0,0,0,0,0,4.5,0,0,0,0,,100,32,2026
+Arizona,Pronghorn,2002,"Unit 2A, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,14,1949,,0,0.5,0,0,0,0,0,2,0,2.8,0,0,8,1,344,,21,0,0,0,0,0,0,0,0,0,0,0,0,,77,13,2026
+Arizona,Pronghorn,2003,"Unit 2C, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,5,1165,,6,0,0,0,0,0,0,1.7,0,0,0,0,0,0,137,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,10,2026
+Arizona,Pronghorn,2004,"Unit 3A, Buck pronghorn, General, Oct 2 - Oct 11, 2026",other,4,1364,30,10,0,0,0,0,0,0,0,0,2.1,0,0,0,0,174,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Arizona,Pronghorn,2005,"Unit 3C, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,3,1243,31,9,0,0,0,0,0,0,0,0,0,0,0,0,0,132,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Arizona,Pronghorn,2006,"Unit 4A, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,8,2080,32,2,0,0,0.7,0,0,0,0,0,1.1,1.4,1.8,0,1,791,,20,0,0,0,0,0,0,0,0,0,0,0,7.1,,100,9,2026
+Arizona,Pronghorn,2007,"Unit 4B, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,12,3236,31,5,0,0,0,0,0,0.8,0,0,0,0,1.3,0,1,652,,3,0,0,0,1.7,0,0,0,0,0,0,0,0,,100,5,2026
+Arizona,Pronghorn,2008,"Unit 5A, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,4,2575,,6,0,0,0,0,0,0,0.7,0,0,0,0,0,1,1318,,21,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Arizona,Pronghorn,2009,"Unit 5B, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,23,7851,33,3,0,0,0,0.4,0,0.4,0.5,0.9,0.6,0,0,0,2,3167,,26,0,0,0,0,0,0,0,0,0,0,0,0,,95,19,2026
+Arizona,Pronghorn,2010,"Unit 6A, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,11,2544,31,3,0,0,0,0.5,0,0.8,0.6,0,0,2.4,1.8,0,1,377,,1,0,2,0,0,0,0,0,0,0,0,0,0,,100,7,2026
+Arizona,Pronghorn,2011,"Unit 6B North (excluding Camp Navajo), Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,1,203,,3,0,0,0,6.3,0,0,0,0,0,0,0,0,0,24,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Arizona,Pronghorn,2012,"Unit 6B South, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,1,238,,27,0,0,0,0,0,0,0,0,0,0,0,0,0,20,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Arizona,Pronghorn,2013,"Unit 7, Buck pronghorn, General, Oct 2 - Oct 11, 2026",other,36,6119,31,2,0,0,0.2,0.6,0,0,0.6,0.6,0.4,0.5,2.4,2.5,4,2110,30,1,0,0.4,0,0,0,0,0,0,0,0,2.6,0,,93,30,2026
+Arizona,Pronghorn,2014,"Unit 8, Buck pronghorn, General, Oct 2 - Oct 11, 2026",other,3,941,,13,0,0,0,0,0,0,0,0,0,0,0,0,0,175,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Arizona,Pronghorn,2015,"Unit 9, Buck pronghorn, General, Oct 2 - Oct 11, 2026",other,23,3463,30,1,0,0.4,0,0,0,0,0,1.2,0.6,1.3,0,1.8,2,905,30,23,0,0,0,0,0,0,0,0,0,0,0,0,,100,18,2026
+Arizona,Pronghorn,2016,"Unit 10, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,54,8905,,1,0,0.2,0.1,0.1,0,0,1.5,0.4,0.6,0.3,0.9,0.8,6,3205,30,6,0,0,0,0,0,0,1,0,0,0,0,0,,85,52,2026
+Arizona,Pronghorn,2017,"Unit 12A and 12B, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,4,285,29,5,0,0,0,0,0,6.7,14.3,0,0,0,0,0,1,115,,9,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Arizona,Pronghorn,2018,"Unit 13A, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,14,679,25,2,0,0,1.4,1.9,0,0,0,0,0,0,0,0,1,447,,1,0,2.4,0,0,0,0,0,0,0,0,0,0,,79,14,2026
+Arizona,Pronghorn,2019,"Unit 13B, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,18,504,24,4,0,0,0,0,4.2,0,16.2,8.7,0,0,16.7,10,2,457,28,22,0,0,0,0,0,0,0,0,0,0,0,0,,74,19,2026
+Arizona,Pronghorn,2020,"Unit 17A, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,2,366,,23,0,0,0,0,0,0,0,0,0,0,0,0,0,102,,,0,0,0,0,0,0,0,0,0,0,0,0,,50,2,2026
+Arizona,Pronghorn,2021,"Unit 18A, Buck pronghorn, General, Sep 11 - Sep 17, 2026",other,5,970,,7,0,0,0,0,0,0,0,0,6.9,0,0,0,1,215,,19,0,0,0,0,0,0,0,0,0,0,0,0,,100,4,2026
+Arizona,Pronghorn,2022,"Unit 18B, Buck pronghorn, General, Sep 11 - Sep 17, 2026",other,3,452,29,16,0,0,0,0,0,0,0,0,0,0,0,0,0,119,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Arizona,Pronghorn,2023,"Unit 19A (part; east of Fain Rd), Buck pronghorn, General, Sep 4 - Sep 10, 2026",other,18,2659,30,3,0,0,0,0.4,0,0.7,0,0.8,2.9,1.4,0,0,2,659,,3,0,0,0,2.1,0,0,0,0,0,0,0,0,,94,18,2026
+Arizona,Pronghorn,2024,"Unit 19B, Buck pronghorn, General, Sep 11 - Sep 17, 2026",other,4,1249,31,14,0,0,0,0,0,0,0,0,0,0,0,7.1,1,401,,23,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Arizona,Pronghorn,2025,"Unit 21, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,5,655,29,3,0,0,0,2,0,0,0,0,0,0,0,0,0,33,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Arizona,Pronghorn,2026,"Unit 30A, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,4,667,,7,0,0,0,0,0,0,0,0,0,0,0,0,0,57,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,4,2026
+Arizona,Pronghorn,2027,"Unit 31 and 32, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,3,1245,33,11,0,0,0,0,0,0,0,0,0,0,0,0,0,44,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,4,2026
+Arizona,Pronghorn,2028,"Unit 35A (excluding Fort Huachuca) and 35B, Buck pronghorn, General, Sep 4 - Sep 13, 2026",other,2,885,30,10,0,0,0,0,0,0,0,0,3.1,0,0,0,0,17,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Arizona,Pronghorn,2029,"Unit 2B, Buck pronghorn, Muzzleloader, Sep 4 - Sep 13, 2026",muzzle,5,466,27,9,0,0,0,0,0,0,0,0,8,0,0,0,0,61,,,0,0,0,0,0,0,0,0,0,0,0,0,,67,9,2026
+Arizona,Pronghorn,2030,"Unit 3B, Buck pronghorn, Muzzleloader, Sep 4 - Sep 13, 2026",muzzle,4,679,29,8,0,0,0,0,0,0,0,2.5,0,0,0,0,1,50,,2,0,0,10,0,0,0,0,0,0,0,0,0,,67,3,2026
+Arizona,Pronghorn,2031,"Unit 8, Buck pronghorn, Muzzleloader, Sep 4 - Sep 13, 2026",muzzle,3,410,29,10,0,0,0,0,0,0,0,0,4.8,0,0,0,1,48,,3,0,0,0,50,0,0,0,0,0,0,0,0,,100,3,2026
+Arizona,Pronghorn,2032,"Unit 15A and 15B, Buck pronghorn, Muzzleloader, Sep 4 - Sep 13, 2026",muzzle,1,82,25,25,0,0,0,0,0,0,0,0,0,0,0,0,0,10,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Arizona,Pronghorn,2033,"Unit 17B and 19B, Buck pronghorn, Muzzleloader, Sep 4 - Sep 10, 2026",muzzle,5,334,,19,0,0,0,0,0,0,0,0,0,0,0,0,0,177,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,5,2026
+Arizona,Pronghorn,2034,"Unit 18A, Buck pronghorn, Muzzleloader, Sep 4 - Sep 10, 2026",muzzle,4,304,31,9,0,0,0,0,0,0,0,0,0,0,0,0,0,130,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,4,2026
+Arizona,Pronghorn,2035,"Unit 18B, Buck pronghorn, Muzzleloader, Sep 4 - Sep 10, 2026",muzzle,1,89,,18,0,0,0,0,0,0,0,0,0,0,0,0,0,12,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Arizona,Pronghorn,2036,"Unit 19A (part; east of Fain Rd), Buck pronghorn, Muzzleloader, Aug 28 - Sep 3, 2026",muzzle,4,432,,2,0,0,2.5,0,0,0,0,4.3,0,0,0,14.3,1,159,,2,0,0,12.5,0,0,0,0,0,0,0,0,0,,100,4,2026
+Arizona,Pronghorn,2037,"Unit 34A and 34B, Buck pronghorn, Muzzleloader, Sep 4 - Sep 13, 2026",muzzle,3,458,28,6,0,0,0,0,0,0,3.6,0,4.2,0,0,0,0,11,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Arizona,Pronghorn,2038,"Unit 1, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,27,930,21,2,0,0,1.4,1.4,0,3.4,1.6,3,4.2,0,0,0,3,220,,7,0,0,0,0,0,0,0,0,0,0,20,0,,23,26,2026
+Arizona,Pronghorn,2039,"Unit 3A, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,2,83,17,14,0,0,0,0,0,0,0,0,0,0,0,100,0,21,,,0,0,0,0,0,0,0,0,0,0,0,0,,40,5,2026
+Arizona,Pronghorn,2040,"Unit 3B, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,7,287,27,14,0,0,0,0,0,0,0,0,0,0,25,0,0,22,,,0,0,0,0,0,0,0,0,0,0,0,0,,67,6,2026
+Arizona,Pronghorn,2041,"Unit 4A, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,1,85,22,22,0,0,0,0,0,0,0,0,0,0,0,0,0,15,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Arizona,Pronghorn,2042,"Unit 4B, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,6,276,27,6,0,0,0,0,0,0,7.1,0,18.8,0,11.1,0,1,45,,9,0,0,0,0,0,0,0,0,0,0,0,0,,14,7,2026
+Arizona,Pronghorn,2043,"Unit 5A, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,2,122,22,2,0,0,7.7,0,0,0,0,0,0,0,0,0,0,32,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Arizona,Pronghorn,2044,"Unit 5B, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,7,483,27,2,0,0,2.7,0,0,0,0,3.8,4.8,0,0,0,1,275,,20,0,0,0,0,0,0,0,0,0,0,0,12.5,,13,8,2026
+Arizona,Pronghorn,2045,"Unit 6A, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,5,246,23,5,0,0,0,0,0,6.3,0,0,7.1,0,0,0,0,42,,,0,0,0,0,0,0,0,0,0,0,0,0,,0,5,2026
+Arizona,Pronghorn,2046,"Unit 6B North (excluding Camp Navajo), Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,4,104,,2,0,0,6.3,0,0,0,0,40,0,0,33.3,0,1,7,,6,0,0,0,0,0,0,50,50,50,50,50,50,,20,5,2026
+Arizona,Pronghorn,2047,"Unit 7, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,9,458,22,2,0,0,2.6,0,0,0,0,0,0,0,0,33.3,1,201,,16,0,0,0,0,0,0,0,0,0,0,0,0,,67,9,2026
+Arizona,Pronghorn,2048,"Unit 9, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,4,174,27,9,0,0,0,0,0,0,0,0,7.1,0,0,0,1,48,13,13,0,0,0,0,0,0,0,0,0,0,100,0,,25,4,2026
+Arizona,Pronghorn,2049,"Unit 10, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,27,832,20,2,0,0,5.6,0,3.2,0,1.6,4.2,1.8,0,7.7,100,3,368,24,5,0,0,0,0,0,4.3,0,0,0,0,0,0,,33,27,2026
+Arizona,Pronghorn,2050,"Unit 11M, Buck pronghorn, Archery-Only, Aug 21 - Sep 10, 2026",archery,4,183,31,8,0,0,0,0,0,0,0,6.7,0,0,20,0,1,23,,4,0,0,0,0,25,25,0,0,0,0,0,0,,60,5,2026
+Arizona,Pronghorn,2051,"Unit 12A and 12B, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,3,78,,7,0,0,0,0,0,0,0,25,0,0,0,25,0,23,,,0,0,0,0,0,0,0,0,0,0,0,0,,75,4,2026
+Arizona,Pronghorn,2052,"Unit 13A, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,5,85,17,0,25,0,0,0,0,0,0,25,0,0,0,100,0,27,,,0,0,0,0,0,0,0,0,0,0,0,0,,25,4,2026
+Arizona,Pronghorn,2053,"Unit 15A and 15B, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,1,30,,11,0,0,0,0,0,0,0,0,0,25,0,0,0,7,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Arizona,Pronghorn,2054,"Unit 17B and 19B, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,4,205,,19,0,0,0,0,0,0,0,0,0,0,0,0,1,74,,18,0,0,0,0,0,0,0,0,0,0,0,0,,80,5,2026
+Arizona,Pronghorn,2055,"Unit 18A, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,4,158,22,7,0,0,0,0,0,0,0,0,0,0,0,0,1,29,24,24,0,0,0,0,0,0,0,0,0,0,0,0,,75,4,2026
+Arizona,Pronghorn,2056,"Unit 19A (part; east of Robert Rd), Buck pronghorn, Archery-Only, Aug 21 - Aug 27, 2026",archery,7,342,22,2,0,0,3.2,0,0,0,0,3.6,0,0,0,0,0,132,,,0,0,0,0,0,0,0,0,0,0,0,0,,56,9,2026
+Arizona,Pronghorn,2057,"Unit 21, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,1,67,,13,0,0,0,0,0,0,0,0,0,0,0,0,0,6,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Arizona,Pronghorn,2058,"Unit 30A, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,1,31,,11,0,0,0,0,0,0,0,0,0,50,0,0,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Arizona,Pronghorn,2059,"Unit 31 and 32, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,2,140,22,2,0,0,9.1,0,0,0,0,0,0,0,0,0,0,8,,,0,0,0,0,0,0,0,0,0,0,0,0,,0,3,2026
+Arizona,Pronghorn,2060,"Unit 34A and 34B, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,3,296,25,4,0,0,0,0,10,0,0,0,0,0,0,0,0,10,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Arizona,Pronghorn,2061,"Unit 35A (excluding Fort Huachuca) and 35B, Buck pronghorn, Archery-Only, Aug 21 - Sep 3, 2026",archery,3,163,,6,0,0,0,0,0,0,9.1,0,14.3,0,0,50,0,12,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Arizona,Pronghorn,2801,"Hunt 2801, Pronghorn (special or landowner hunt; see regulations)",other,3,29,10,2,0,0,16.7,25,0,0,0,0,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Arizona,Pronghorn,2802,"Hunt 2802, Pronghorn (special or landowner hunt; see regulations)",other,3,52,7,1,0,7.7,0,0,0,20,20,100,0,0,0,0,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Arizona,Pronghorn,2803,"Hunt 2803, Pronghorn (special or landowner hunt; see regulations)",other,5,58,6,3,0,0,0,28.6,0,14.3,100,100,100,100,100,100,0,1,,,0,0,0,0,0,0,0,0,0,0,0,0,,,,2026
+Arizona,Pronghorn,2804,"Hunt 2804, Pronghorn (special or landowner hunt; see regulations)",other,1,2,1,1,100,100,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Arizona,Pronghorn,2805,"Hunt 2805, Pronghorn (special or landowner hunt; see regulations)",other,2,3,1,1,100,100,0,0,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,,,2026
+Arizona,Pronghorn,2806,"Hunt 2806, Pronghorn (special or landowner hunt; see regulations)",other,2,7,,2,0,0,50,50,50,50,50,50,50,50,50,50,,,,,,,,,,,,,,,,,,,,2026
+Arizona,Pronghorn,2901,"Hunt 2901, Pronghorn (special or landowner hunt; see regulations)",other,5,57,13,0,14.3,0,25,0,0,0,14.3,33.3,0,0,100,100,1,21,,4,0,0,0,0,25,25,25,0,0,0,0,0,,,,2026

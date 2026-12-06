@@ -1,0 +1,13 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+North Dakota,Elk,Elk E1E Any Elk,"Unit E1E, Any Elk",other,25,4222,,,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,,,,,,,,,,,,,,,,,,51.5,134,2026
+North Dakota,Elk,Elk E1E Antlerless Elk,"Unit E1E, Antlerless Elk",other,91,143,,,63.6,63.6,63.6,63.6,63.6,63.6,63.6,63.6,63.6,63.6,63.6,63.6,,,,,,,,,,,,,,,,,,51.5,134,2026
+North Dakota,Elk,Elk E1W Any Elk,"Unit E1W, Any Elk",other,30,2635,,,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,1.1,,,,,,,,,,,,,,,,,,55,191,2026
+North Dakota,Elk,Elk E1W Antlerless Elk,"Unit E1W, Antlerless Elk",other,125,125,,,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,55,191,2026
+North Dakota,Elk,Elk E2 Any Elk,"Unit E2, Any Elk",other,42,6745,,,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,0.6,,,,,,,,,,,,,,,,,,67.3,199,2026
+North Dakota,Elk,Elk E2 Antlerless Elk,"Unit E2, Antlerless Elk",other,148,148,,,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,67.3,199,2026
+North Dakota,Elk,Elk E3 Any Elk,"Unit E3, Any Elk",other,91,9304,,,1,1,1,1,1,1,1,1,1,1,1,1,,,,,,,,,,,,,,,,,,66.5,364,2026
+North Dakota,Elk,Elk E3 Antlerless Elk,"Unit E3, Antlerless Elk",other,228,228,,,100,100,100,100,100,100,100,100,100,100,100,100,,,,,,,,,,,,,,,,,,66.5,364,2026
+North Dakota,Elk,Elk E4 Any Elk,"Unit E4, Any Elk",other,10,1147,,,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,0.9,,,,,,,,,,,,,,,,,,86.4,22,2026
+North Dakota,Elk,Elk E6 Any Elk,"Unit E6, Any Elk",other,2,414,,,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,,,,,,,,,,,,,,,,,,23.1,13,2026
+North Dakota,Elk,Elk E6 Antlerless Elk,"Unit E6, Antlerless Elk",other,10,14,,,71.4,71.4,71.4,71.4,71.4,71.4,71.4,71.4,71.4,71.4,71.4,71.4,,,,,,,,,,,,,,,,,,23.1,13,2026
+North Dakota,Elk,Elk E7 Any Elk,"Unit E7, Any Elk",other,12,1143,,,1,1,1,1,1,1,1,1,1,1,1,1,,,,,,,,,,,,,,,,,,66.7,6,2026

@@ -1,0 +1,18 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Utah,Mountain goat,GO6800,"Beaver — Mountain Goat, Any Legal Weapon",rifle,6,1357,,3,0,0,0,1.2,0,0,0,0,0,0,0,0,2,3145,27,20,0,0,0,0,0,0,0,0,0,0,0,3.7,,100,10,2026
+Utah,Mountain goat,GO6801,"Beaver — Mountain Goat, Any Legal Weapon",rifle,9,1088,,15,0,0,0,0,0,0,0,0,0,0,5.4,5.6,,,,,,,,,,,,,,,,,,88.9,9,2026
+Utah,Mountain goat,GO6803,"Nebo — Mountain Goat, Any Legal Weapon",rifle,21,988,22,0,1,0,0,0,0,0,0,1.6,1.9,0,0,0,3,1500,27,14,0,0,0,0,0,0,0,0,0,0,0,0,,89.5,19,2026
+Utah,Mountain goat,GO6804,"High Uintas Kamas — Mountain Goat, Any Legal Weapon",rifle,1,186,,7,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Utah,Mountain goat,GO6805,"High Uintas Central — Mountain Goat, Any Legal Weapon",rifle,5,303,,11,0,0,0,0,0,0,0,0,0,5.3,0,60,,,,,,,,,,,,,,,,,,80,5,2026
+Utah,Mountain goat,GO6806,"High Uintas East — Mountain Goat, Any Legal Weapon",rifle,3,157,21,4,0,0,0,0,8.3,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,3,2026
+Utah,Mountain goat,GO6807,"High Uintas Leidy Peak — Mountain Goat, Any Legal Weapon",rifle,2,120,23,21,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Utah,Mountain goat,GO6808,"High Uintas West — Mountain Goat, Any Legal Weapon",rifle,9,531,,11,0,0,0,0,0,0,0,0,0,3.3,7.7,0,2,1137,26,4,0,0,0,0,2,0,0,0,0,0,0,0,,83.3,12,2026
+Utah,Mountain goat,GO6810,"Ogden, Willard Peak — Mountain Goat, Any Legal Weapon",rifle,1,878,,15,0,0,0,0,0,0,0,0,0,0,4.5,0,,,,,,,,,,,,,,,,,,100,1,2026
+Utah,Mountain goat,GO6813,"Wasatch Mtns, Provo Peak — Mountain Goat, Any Legal Weapon",rifle,5,206,21,5,0,0,0,0,0,5.6,0,0,0,0,0,33.3,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Mountain goat,GO6814,"Mt Dutton — Mountain Goat, Any Legal Weapon",rifle,2,215,,8,0,0,0,0,0,0,0,10,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Mountain goat,GO6817,"La Sal Mtns — Mountain Goat, Any Legal Weapon",rifle,10,404,22,8,0,0,0,0,0,0,0,6.3,0,7.7,0,0,2,1817,27,6,0,0,0,0,0,0,1,0,0,0,0,0,,91.7,12,2026
+Utah,Mountain goat,GO6818,"Wasatch Mtns, Box Elder Peak — Mountain Goat, Any Legal Weapon",rifle,3,124,22,17,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,3,2026
+Utah,Mountain goat,GO6819,"Wasatch Mtns, Lone Peak — Mountain Goat, Any Legal Weapon",rifle,1,93,,7,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,1,2026
+Utah,Mountain goat,GO6820,"Wasatch Mtns, Timpanogos — Mountain Goat, Any Legal Weapon",rifle,8,586,22,9,0,0,0,0,0,0,0,0,0,5.3,7.1,0,2,1232,27,20,0,0,0,0,0,0,0,0,0,0,0,12.5,,90,10,2026
+Utah,Mountain goat,GO6821,"Nebo — Mountain Goat, Archery",archery,11,422,19,1,0,3,0,0,0,0,3.3,5.6,0,5.3,0,100,,,,,,,,,,,,,,,,,,90.9,11,2026
+Utah,Mountain goat,GO6822,"Beaver — Mountain Goat, Archery",archery,2,179,21,8,0,0,0,0,0,0,0,5,0,0,0,0,,,,,,,,,,,,,,,,,,0,2,2026

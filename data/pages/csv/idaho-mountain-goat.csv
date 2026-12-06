@@ -1,0 +1,20 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Idaho,Mountain goat,6001,"Area 7, Mountain goat",other,1,50,,,2,2,2,2,2,2,2,2,2,2,2,2,0,2,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Idaho,Mountain goat,6002,"Area 10-1, Mountain goat",other,1,30,,,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,0,3,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Idaho,Mountain goat,6003,"Area 18, Mountain goat",other,2,108,,,1.9,1.9,1.9,1.9,1.9,1.9,1.9,1.9,1.9,1.9,1.9,1.9,1,35,,,2.9,2.9,2.9,2.9,2.9,2.9,2.9,2.9,2.9,2.9,2.9,2.9,,100,3,2026
+Idaho,Mountain goat,6004,"Area 22, Mountain goat",other,3,66,,,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,0,40,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,3,2026
+Idaho,Mountain goat,6005,"Area 27-2, Mountain goat",other,2,32,,,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,0,15,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Idaho,Mountain goat,6006,"Area 27-4, Mountain goat",other,1,19,,,5.3,5.3,5.3,5.3,5.3,5.3,5.3,5.3,5.3,5.3,5.3,5.3,0,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Idaho,Mountain goat,6007,"Area 27-5, Mountain goat",other,2,26,,,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,0,10,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Idaho,Mountain goat,6008,"Area 36-1, Mountain goat",other,2,41,,,4.9,4.9,4.9,4.9,4.9,4.9,4.9,4.9,4.9,4.9,4.9,4.9,0,17,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Idaho,Mountain goat,6009,"Area 36A-1, Mountain goat",other,1,16,,,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,0,7,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Idaho,Mountain goat,6010,"Area 36A-2, Mountain goat",other,1,11,,,9.1,9.1,9.1,9.1,9.1,9.1,9.1,9.1,9.1,9.1,9.1,9.1,0,6,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Idaho,Mountain goat,6011,"Area 36A-3, Mountain goat",other,1,41,,,2.4,2.4,2.4,2.4,2.4,2.4,2.4,2.4,2.4,2.4,2.4,2.4,1,24,,,4.2,4.2,4.2,4.2,4.2,4.2,4.2,4.2,4.2,4.2,4.2,4.2,,100,2,2026
+Idaho,Mountain goat,6012,"Area 36A-4, Mountain goat",other,2,32,,,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,6.3,0,18,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Idaho,Mountain goat,6013,"Area 36B, Mountain goat",other,2,47,,,4.3,4.3,4.3,4.3,4.3,4.3,4.3,4.3,4.3,4.3,4.3,4.3,0,26,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,2,2026
+Idaho,Mountain goat,6014,"Area 37A, Mountain goat",other,1,30,,,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,3.3,0,5,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Idaho,Mountain goat,6015,"Area 39, Mountain goat",other,1,21,,,4.8,4.8,4.8,4.8,4.8,4.8,4.8,4.8,4.8,4.8,4.8,4.8,0,4,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026
+Idaho,Mountain goat,6016,"Area 43, Mountain goat",other,6,107,,,5.6,5.6,5.6,5.6,5.6,5.6,5.6,5.6,5.6,5.6,5.6,5.6,0,21,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,6,2026
+Idaho,Mountain goat,6017,"Area 50, Mountain goat",other,5,139,,,3.6,3.6,3.6,3.6,3.6,3.6,3.6,3.6,3.6,3.6,3.6,3.6,1,22,,,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,4.5,,100,6,2026
+Idaho,Mountain goat,6018,"Area 51-1, Mountain goat",other,1,40,,,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,2.5,1,13,,,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,7.7,,100,2,2026
+Idaho,Mountain goat,6019,"Area 61-1, Mountain goat",other,1,29,,,3.4,3.4,3.4,3.4,3.4,3.4,3.4,3.4,3.4,3.4,3.4,3.4,0,6,,,0,0,0,0,0,0,0,0,0,0,0,0,,100,1,2026

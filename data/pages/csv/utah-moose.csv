@@ -1,0 +1,32 @@
+state,species,hunt_code,hunt,weapon,resident_tags,resident_applicants,resident_points_everyone_drew,resident_lowest_points_drew,resident_odds_pct_0_pts,resident_odds_pct_1_pts,resident_odds_pct_2_pts,resident_odds_pct_3_pts,resident_odds_pct_4_pts,resident_odds_pct_5_pts,resident_odds_pct_6_pts,resident_odds_pct_8_pts,resident_odds_pct_10_pts,resident_odds_pct_12_pts,resident_odds_pct_15_pts,resident_odds_pct_20_pts,nonresident_tags,nonresident_applicants,nonresident_points_everyone_drew,nonresident_lowest_points_drew,nonresident_odds_pct_0_pts,nonresident_odds_pct_1_pts,nonresident_odds_pct_2_pts,nonresident_odds_pct_3_pts,nonresident_odds_pct_4_pts,nonresident_odds_pct_5_pts,nonresident_odds_pct_6_pts,nonresident_odds_pct_8_pts,nonresident_odds_pct_10_pts,nonresident_odds_pct_12_pts,nonresident_odds_pct_15_pts,nonresident_odds_pct_20_pts,published_odds,hunter_success_pct,hunters,draw_year
+Utah,Moose,MB6000,"Cache — Bull Moose, Any Legal Weapon",rifle,14,3500,30,6,0,0,0,0,0,0,0.6,0,0,0,0,0,3,2534,29,10,0,0,0,0,0,0,0,0,1.1,0,0,0,,100,16,2026
+Utah,Moose,MB6001,"Chalk Creek — Bull Moose, Any Legal Weapon",rifle,4,1002,29,0,0.8,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,3,2026
+Utah,Moose,MB6002,"East Canyon — Bull Moose, Any Legal Weapon",rifle,5,754,29,19,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Moose,MB6003,"East Canyon, Morgan-Summit — Bull Moose, Any Legal Weapon",rifle,5,286,,3,0,0,0,7.7,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Moose,MB6004,"Kamas — Bull Moose, Any Legal Weapon",rifle,6,1098,,4,0,0,0,0,1.8,0,0,0,0,0,6.7,0,,,,,,,,,,,,,,,,,,80,5,2026
+Utah,Moose,MB6005,"Morgan-South Rich — Bull Moose, Any Legal Weapon",rifle,6,471,,8,0,0,0,0,0,0,0,6.3,0,0,0,0,,,,,,,,,,,,,,,,,,83.3,6,2026
+Utah,Moose,MB6006,"North Slope, Summit — Bull Moose, Any Legal Weapon",rifle,20,3389,29,4,0,0,0,0,0.6,0,0.8,0.8,0,0,0,2.1,3,2734,29,17,0,0,0,0,0,0,0,0,0,0,0,0,,96,25,2026
+Utah,Moose,MB6007,"North Slope, Three Corners/West Daggett — Bull Moose, Any Legal Weapon",rifle,6,1135,,8,0,0,0,0,0,0,0,2.2,0,3.2,0,0,2,1371,29,7,0,0,0,0,0,0,0,0,0,0,0,0,,100,8,2026
+Utah,Moose,MB6008,"Ogden — Bull Moose, Any Legal Weapon",rifle,7,1565,29,12,0,0,0,0,0,0,0,0,0,2.1,0,0,,,,,,,,,,,,,,,,,,100,7,2026
+Utah,Moose,MB6009,"Diamond Mtn/Vernal — Bull Moose, Any Legal Weapon",rifle,2,464,27,5,0,0,0,0,0,4.2,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,50,2,2026
+Utah,Moose,MB6010,"Yellowstone — Bull Moose, Any Legal Weapon",rifle,6,1156,,3,0,0,0,1.4,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Moose,MB6011,"Wasatch Mtns/Central Mtns — Bull Moose, Any Legal Weapon",rifle,18,8101,,3,0,0,0,0.2,0,0,0,0.3,0,0,0,0.6,2,2796,,6,0,0,0,0,0,0,0.7,0,0,0,0,0,,87,23,2026
+Utah,Moose,MB6012,"Box Elder — Bull Moose, Any Legal Weapon",rifle,2,311,,22,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Moose,MB6201,"Beaver Hollow — CWMU Bull Moose, Any Legal Weapon",rifle,1,84,,10,0,0,0,0,0,0,0,0,10,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Moose,MB6202,"Causey Spring — CWMU Bull Moose, CWMU",other,1,240,,16,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,4,2026
+Utah,Moose,MB6206,"Deseret — CWMU Bull Moose, CWMU",other,1,813,,29,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,3,2026
+Utah,Moose,MB6208,"East Fork Chalk Creek — CWMU Bull Moose, CWMU",other,2,145,27,19,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Moose,MB6211,"Grass Valley/Clark Canyon — CWMU Bull Moose, CWMU",other,4,311,29,19,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,8,2026
+Utah,Moose,MB6219,"Skull Crack — CWMU Bull Moose, CWMU",other,2,432,,24,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Moose,MB6222,"Strawberry Ridge — CWMU Bull Moose, CWMU",other,1,176,,17,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,3,2026
+Utah,Moose,MB6251,"Hardscrabble — CWMU Bull Moose, CWMU",other,1,81,,9,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Moose,MB6256,"Woodruff Creek South — CWMU Bull Moose, CWMU",other,1,121,,21,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,4,2026
+Utah,Moose,MB6258,"Jacob's Creek — CWMU Bull Moose, CWMU",other,1,146,,17,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Moose,MB6262,"Junction Valley — CWMU Bull Moose, CWMU",other,1,93,,15,0,0,0,0,0,0,0,0,0,0,25,0,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Moose,MB6265,"Little Pole Canyon — CWMU Bull Moose, Any Legal Weapon",rifle,1,79,,26,0,0,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
+Utah,Moose,MB6266,"Weber Florence Creek/Stillman Creek — CWMU Bull Moose, CWMU",other,3,145,,20,0,0,0,0,0,0,0,0,0,0,0,14.3,,,,,,,,,,,,,,,,,,100,8,2026
+Utah,Moose,MA1005,"Morgan-South Rich — Antlerless Moose, Any Legal Weapon",rifle,2,1281,,8,0,0,0,0,0,0,0,2.6,0,0,0,25,1,278,,15,0,0,0,0,0,0,0,0,0,0,33.3,0,,37.5,8,2026
+Utah,Moose,MA1007,"Morgan-South Rich — Antlerless Moose, Archery",archery,2,439,20,0,1.1,0,0,0,0,0,0,0,0,0,0,100,,,,,,,,,,,,,,,,,,100,2,2026
+Utah,Moose,MA1008,"Wasatch Mtns, Salt Lake-Timpanogos — Antlerless Moose, Any Legal Weapon",rifle,2,3217,,9,0,0,0,0,0,0,0,0,0,0,0,4,,,,,,,,,,,,,,,,,,100,5,2026
+Utah,Moose,MA1010,"Deseret — CWMU Antlerless Moose, CWMU",other,2,1249,,7,0,0,0,0,0,0,0,0,0,0,0,5,,,,,,,,,,,,,,,,,,100,3,2026
+Utah,Moose,MA1011,"Beaver Hollow — CWMU Antlerless Moose, CWMU",other,1,224,,1,0,3.8,0,0,0,0,0,0,0,0,0,0,,,,,,,,,,,,,,,,,,,,2026
