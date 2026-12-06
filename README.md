@@ -88,3 +88,7 @@ the harvest refresh rebuild them. The WordPress plugin "HF Draw Odds Tables" (pr
 draw-odds-tables/) renders them as plain pages at `/hunting-guides/draw-odds/<state>/<species>/`, prints a
 text answer on the calculator page for links like `?state=co&species=elk&res=nr&points=5`, and adds the
 pages to the sitemap and llms.txt. The tool also reads `points=` from the link now.
+
+## 2027 draw deadlines (data/deadlines/2027.json)
+
+Application open/close, points-only and draw results dates for the 2027 season, one row per date, each with the agency page it came from. `status` is `confirmed` when the agency has published the 2027 date and `estimated` when it comes from the 2026 date or the state's standing rule (check before relying on it). Used by the hf-odds-pages plugin (calendar page /hunting-guides/draw-application-deadlines/, "Applying in 2027" box on each odds page, state hub box). Only confirmed dates go into the Leftover Tag Alerts `deadlines` table that sends reminders. When a state publishes its 2027 dates, update the row, set `status` to `confirmed`, bump `updated`, and load it into the reminders table.
